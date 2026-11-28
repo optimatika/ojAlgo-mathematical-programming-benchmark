@@ -132,6 +132,11 @@ public abstract class AbstractBenchmark {
         public ParallelismSupplier parallelism = Parallelism.SIX;
         public String pathPrefix;
         public String pathSuffix;
+        /**
+         * Solve the LP relaxations rather than the models themselves: every variable's integer property is
+         * removed as soon as a model is parsed, before it is simplified. The bounds are kept.
+         */
+        public boolean relax = false;
         public final String[] solvers;
         /**
          * Expected (optimal) objective values, keyed by model name - from the model set's metadata, where
@@ -534,7 +539,7 @@ public abstract class AbstractBenchmark {
     /**
      * Where the results and console logs are written.
      */
-    static final String OUTPUT_DIR = "./src/main/resources/";
+    protected static final String OUTPUT_DIR = "./src/main/resources/";
     /**
      * The width of the console log's columns. Anything longer than WIDTH - 1 is cut. With the times and
      * values rounded (see {@link #toLogTime(double)} and {@link #toLogValue(double)}) only a few unusually
@@ -596,6 +601,10 @@ public abstract class AbstractBenchmark {
                 }
 
                 ExpressionsBasedModel parsed = ExpressionsBasedModel.parse(input, format);
+
+                if (configuration.relax) {
+                    parsed.relax();
+                }
 
                 ExpressionsBasedModel.Description description = parsed.describe();
 
@@ -806,7 +815,7 @@ public abstract class AbstractBenchmark {
         try {
 
             future = executor.execute(ForkedTask.DESCRIPTOR, workerOptions, path, modelSolverPair.solver, configuration.maxWaitTime, threadsPerWorker,
-                    maxSolves, configuration.libraries.getOrDefault(modelSolverPair.solver, ""), firstPass);
+                    maxSolves, configuration.libraries.getOrDefault(modelSolverPair.solver, ""), firstPass, configuration.relax);
 
             ReturnValue subResults = future.get(configuration.maxWaitTime, TimeUnit.MILLISECONDS);
 
@@ -956,7 +965,7 @@ public abstract class AbstractBenchmark {
         try {
 
             future = executor.execute(ForkedTask.DESCRIPTOR, workerOptions, configuration.path(model), solver, configuration.maxWaitTime, threadsPerWorker, 1,
-                    configuration.libraries.getOrDefault(solver, ""), true);
+                    configuration.libraries.getOrDefault(solver, ""), true, configuration.relax);
 
             ReturnValue returnValue = future.get(configuration.maxWaitTime, TimeUnit.MILLISECONDS);
 

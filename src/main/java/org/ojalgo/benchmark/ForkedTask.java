@@ -62,7 +62,7 @@ public abstract class ForkedTask {
     private static final double RESERVE = 0.1;
 
     static final MethodDescriptor DESCRIPTOR = MethodDescriptor.of(ForkedTask.class, "execute", String.class, String.class, long.class, int.class, int.class,
-            String.class, boolean.class);
+            String.class, boolean.class, boolean.class);
 
     /**
      * @param maxSolves   The number of times to solve the model. Anything less than 1 means "as many as fit
@@ -76,9 +76,11 @@ public abstract class ForkedTask {
      *                    meaningful on a pair's first pass - that is where capability is decided - and the
      *                    check walks every expression in BigDecimal, so it is not worth repeating while
      *                    stabilising times.
+     * @param relax       Whether to solve the model's LP relaxation - every variable's integer property
+     *                    removed before the model is simplified. Validation is then against the relaxation.
      */
     public static ReturnValue execute(final String modelFilePath, final String contenderSolverName, final long maxWaitTime, final int threads,
-            final int maxSolves, final String libraryPath, final boolean validate) {
+            final int maxSolves, final String libraryPath, final boolean validate, final boolean relax) {
 
         long start = System.nanoTime();
 
@@ -111,6 +113,10 @@ public abstract class ForkedTask {
         try (InputStream input = Thread.currentThread().getContextClassLoader().getResourceAsStream(classLoaderPath)) {
 
             ExpressionsBasedModel parsedMPS = ExpressionsBasedModel.parse(input, AbstractBenchmark.format(classLoaderPath));
+
+            if (relax) {
+                parsedMPS.relax();
+            }
 
             nbVariables = parsedMPS.countVariables();
             nbExpressions = parsedMPS.countExpressions();
