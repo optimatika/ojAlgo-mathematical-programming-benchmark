@@ -539,7 +539,7 @@ public abstract class AbstractBenchmark {
     /**
      * Where the results and console logs are written.
      */
-    protected static final String OUTPUT_DIR = "./src/main/resources/";
+    static final String OUTPUT_DIR = "./src/main/resources/";
     /**
      * The width of the console log's columns. Anything longer than WIDTH - 1 is cut. With the times and
      * values rounded (see {@link #toLogTime(double)} and {@link #toLogValue(double)}) only a few unusually

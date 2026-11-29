@@ -40,8 +40,8 @@ abstract class AbstractRelaxedMIPLIB extends AbstractBenchmark {
     private static final String SOLU = "miplib_lp.solu";
 
     /**
-     * "=opt=" lines are expected values, "=inf=" and "=unbd=" lines remove the model. Anything after a '#' is
-     * a comment.
+     * "=opt=" lines are expected values, "=inf=", "=unbd=" and "=unkn=" lines remove the model. Anything
+     * after a '#' is a comment.
      */
     private static void loadExpectedValues(final Configuration configuration) {
 
@@ -58,7 +58,7 @@ abstract class AbstractRelaxedMIPLIB extends AbstractBenchmark {
 
                     if (parts.length == 3 && "=opt=".equals(parts[0])) {
                         configuration.values.put(parts[1], new BigDecimal(parts[2]));
-                    } else if (parts.length == 2 && ("=inf=".equals(parts[0]) || "=unbd=".equals(parts[0]))) {
+                    } else if (parts.length == 2 && ("=inf=".equals(parts[0]) || "=unbd=".equals(parts[0]) || "=unkn=".equals(parts[0]))) {
                         configuration.models.remove(parts[1]);
                     }
                 }
@@ -71,7 +71,8 @@ abstract class AbstractRelaxedMIPLIB extends AbstractBenchmark {
 
     /**
      * All models listed in {@code MIPLIB.dat}, relaxed, except those {@code miplib_lp.solu} says have an
-     * infeasible or unbounded relaxation, with the values from {@code miplib_lp.solu} as expected values.
+     * infeasible or unbounded relaxation, or no known value, with the values from {@code miplib_lp.solu} as
+     * expected values.
      */
     static Configuration newConfiguration(final String... solvers) {
 
