@@ -23,7 +23,7 @@ The MiniZinc models are FlatZinc files, compiled with MiniZinc's linear library,
 
 ## Benchmark classes
 
-Each set has a `BenchmarkXYZ` class with its standard configuration. Only Netlib, Maros-Meszaros and MIPLIB are used for published results:
+Each set has a `BenchmarkXYZ` class with its standard configuration. Relaxed MIPLIB also has two `Evaluate` classes, without Hipparchus - too slow on the larger models - and with 3 workers. `EvaluateRelaxedMIPLIB1k` adds CPLEX, for the models up to 1k. Only Netlib, Maros-Meszaros and MIPLIB are used for published results:
 
 | Class | Published | Models | Solvers |
 |-------|-----------|--------|---------|
@@ -32,6 +32,9 @@ Each set has a `BenchmarkXYZ` class with its standard configuration. Only Netlib
 | `BenchmarkMIPLIB` | Yes | The "easy set" - 103 models up to 1k | ojAlgo-MIP, SSC-LP, SCIP, HiGHS |
 | `BenchmarkBurkardt` | No | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
 | `BenchmarkMeszaros` | No | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
+| `BenchmarkRelaxedMIPLIB` | No | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
+| `EvaluateRelaxedMIPLIB` | No | All, up to 10k | ojAlgo-LP, SCIP, HiGHS |
+| `EvaluateRelaxedMIPLIB1k` | No | All, up to 1k | ojAlgo-LP, CPLEX, SCIP, HiGHS |
 | `BenchmarkQPLIB` | No | Convex, continuous, linearly constrained QP, up to 10k | ojAlgo-QP, Hipparchus, Clarabel, HiGHS |
 
 Each line-up is ojAlgo, the best Java (open source) alternative, the best open source native alternative, and one more.
@@ -126,6 +129,8 @@ The three published sets each have the same three experiments:
 | `XYZNativeSolvers` | All other solvers - the best over all, without ojAlgo | HiGHS, SCIP, Gurobi, COPT, Xpress, Mosek, Clarabel | Clarabel, OSQP, HiGHS, SCIP, Gurobi, COPT, Xpress, Mosek | Gurobi, CPLEX, Xpress, COPT, SCIP, HiGHS, Mosek, CP-SAT |
 
 For Netlib and Maros-Meszaros they use the same models as the published benchmark. For MIPLIB only `BenchmarkMIPLIB` uses the "easy set" - the other MIPLIB classes use the full set with their own size limits. `MIPLIBNativeSolvers` is what defines the easy set: the models up to 1k that all of COPT, CPLEX, HiGHS, SCIP and Xpress solve.
+
+Relaxed MIPLIB, `org.ojalgo.benchmark.linear.miplib`, has `AbstractRelaxedMIPLIB` and `BenchmarkRelaxedMIPLIB`, and two experiments - `EvaluateRelaxedMIPLIB` and `EvaluateRelaxedMIPLIB1k`. The models are the MIPLIB files, read with `configuration.relax` set: every variable's integer property is removed, the bounds are kept.
 
 CPLEX is only included where the models are at most 1k variables and 1k constraints - the limits of its Community Edition. Beyond that it fails on every model, so it is left out of `NetlibNativeSolvers`, `MarosMeszarosNativeSolvers` and `MiniZincNativeSolvers`.
 
