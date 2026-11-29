@@ -11,6 +11,7 @@ All model files, and the metadata that comes with them, are provided by the `opt
 | [Netlib](https://www.netlib.org/lp/data/) | LP | `org.ojalgo.benchmark.linear.netlib` | `NETLIB.solu` |
 | [Burkardt](https://people.sc.fsu.edu/~jburkardt/datasets/mps/mps.html) | LP | `org.ojalgo.benchmark.linear.burkardt` | - |
 | Meszaros | LP | `org.ojalgo.benchmark.linear.meszaros` | - |
+| [MIPLIB](https://miplib.zib.de/), relaxed | LP (the MIPLIB models with the integer property removed) | `org.ojalgo.benchmark.linear.miplib` | `miplib_lp.solu` |
 | [Maros-Meszaros](https://www.doc.ic.ac.uk/~im/) | Convex QP | `org.ojalgo.benchmark.convex.marosmeszaros` | `00README.CSV` |
 | [QPLIB](https://qplib.zib.de/) | QP/QCQP, continuous and integer | `org.ojalgo.benchmark.qplib` | `instancedata.csv` |
 | [MIPLIB](https://miplib.zib.de/) | MIP | `org.ojalgo.benchmark.integer.miplib` | `miplib.solu` |
