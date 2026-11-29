@@ -36,8 +36,11 @@ import org.ojalgo.concurrent.Parallelism;
  * <li>Uses 3 workers rather than the default.
  * </ul>
  * Like {@link BenchmarkRelaxedMIPLIB} it lists the models {@code miplib_lp.solu} has no value for in
- * {@code EvaluateRelaxedMIPLIB_<workers>_computed.solu}, with a value where HiGHS and SCIP agree - lines to add
- * to {@code miplib_lp.solu}.
+ * {@code EvaluateRelaxedMIPLIB_<workers>_computed.solu}, with a value where HiGHS and SCIP agree - lines to
+ * add to {@code miplib_lp.solu}.
+ * <p>
+ * The models up to 10k variables and constraints. {@link EvaluateRelaxedMIPLIB1k} is the same for the models
+ * up to 1k, with CPLEX too.
  */
 public final class EvaluateRelaxedMIPLIB extends AbstractRelaxedMIPLIB {
 

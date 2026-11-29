@@ -25,17 +25,19 @@
 # neos-4477313-unzha, neos-4954357-bednja
 #           unbounded: the MIPs are unbounded (miplib.solu), and HiGHS and ojAlgo-LP say the relaxations are
 #           too. SCIP returns an invalid solution.
+# amaze22012-06-28i, cvrpsimple2i, fillomino7x7-0i, supportcase21i, supportcase27i, supportcase28i
+#           these have an INDICATORS section. ojAlgo's MPS reader turns each indicator constraint into
+#           constraints with a big-M, derived from the limits of the variables, and the value is for that
+#           model: written as MPS by ojAlgo, and solved by HiGHS and SCIP, which agree with ojAlgo-LP.
+#           Another formulation of the indicator constraints can have another LP relaxation.
+# disctom, neos-4382714-ruvuma
+#           solved with SCIP and ojAlgo-LP, which agree. HiGHS does not solve them within 5 minutes.
 #
 # Models still without a value:
 #
-# amaze22012-06-28i, cvrpsimple2i, fillomino7x7-0i, supportcase21i, supportcase27i, supportcase28i
-#           these have an INDICATORS section, which ojAlgo's MPS reader skips - the indicator constraints
-#           become ordinary constraints, and the relaxation is then infeasible although the MIP is not.
 # control20-5-10-5, control30-5-10-4
 #           coefficients up to 6e23 - HiGHS does not load them.
 # dell      HiGHS -2301.99, CPLEX -2275.51, SCIP and ojAlgo-LP infeasible.
-# disctom, neos-4382714-ruvuma
-#           HiGHS does not solve them within 5 minutes. SCIP and ojAlgo-LP agree: -5000 and 0.
 # breastcancer-regularized
 #           HiGHS 4.66562e-4, SCIP 4.66549e-4, CPLEX 4.70631e-4.
 
@@ -58,6 +60,7 @@
 =opt=	air05	25877.609	# 3.0
 =opt=	air06	4.9616363636E+04	# computed
 =opt=	aligninq	2.6547368022E+03	# computed
+=opt=	amaze22012-06-28i	0.0000000000E+00	# computed
 =opt=	app1-1	-2.2824355359E+01	# computed
 =opt=	app2-1	1.9294125000E+04	# computed
 =opt=	app2-2	2.1204035714E+05	# computed
@@ -107,6 +110,7 @@
 =opt=	csched007	269.251587	# 2010
 =opt=	csched008	171	# 2010
 =opt=	csched010	332.422727	# 2010
+=opt=	cvrpsimple2i	0.0000000000E+00	# computed
 =opt=	cvs08r139-94	-1.3900000000E+02	# computed
 =opt=	cvs16r106-72	-1.0600000000E+02	# computed
 =opt=	cvs16r128-89	-1.2800000000E+02	# computed
@@ -116,6 +120,7 @@
 =opt=	dcmulti	183975.5397	# 3.0
 =opt=	dfn-gwin-UUM	27467.257235	# 2010
 =opt=	diamond	-1.0000000000E+00	# computed
+=opt=	disctom	-5.0000000000E+03	# computed
 =opt=	dsbmip	-305.19817501	# 3.0
 =opt=	egout	149.589	# 3.0
 =opt=	eil33-2	811.278996	# 2010
@@ -143,6 +148,7 @@
 =opt=	fhnw-binpack4-48	0.0000000000E+00	# computed
 =opt=	fhnw-binpack4-77	0.0000000000E+00	# computed
 =opt=	fiber	156082.51759	# 3.0
+=opt=	fillomino7x7-0i	0.0000000000E+00	# computed
 =opt=	fixnet3	4.0717018000E+04	# computed
 =opt=	fixnet4	4.2579660000E+03	# computed
 =opt=	fixnet6	1200.88	# 3.0
@@ -317,6 +323,7 @@
 =opt=	neos-4333464-siret	6.7270600000E+00	# computed
 =opt=	neos-4333596-skien	-1.4653956915E+07	# computed
 =opt=	neos-4338804-snowy	1.4470000000E+03	# computed
+=opt=	neos-4382714-ruvuma	0.0000000000E+00	# computed
 =opt=	neos-4387871-tavua	1.0143845395E+01	# computed
 =opt=	neos-4393408-tinui	3.2692443412E+02	# computed
 =unbd=	neos-4477313-unzha	# computed
@@ -499,8 +506,11 @@
 =opt=	supportcase16	2.7200000000E+02	# computed
 =opt=	supportcase17	0.0000000000E+00	# computed
 =opt=	supportcase20	2.4421440119E+03	# computed
+=opt=	supportcase21i	6.2500000000E-02	# computed
 =opt=	supportcase25	3.6932439634E-02	# computed
 =opt=	supportcase26	1.2881021611E+03	# computed
+=opt=	supportcase27i	0.0000000000E+00	# computed
+=opt=	supportcase28i	6.6666666667E-02	# computed
 =opt=	supportcase4	0.0000000000E+00	# computed
 =opt=	swath	334.4968581	# 3.0
 =opt=	swath1	3.3449685810E+02	# computed
