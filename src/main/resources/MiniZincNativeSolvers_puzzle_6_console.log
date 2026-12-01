@@ -1,0 +1,1049 @@
+
+Environment: 12GB/18threads aarch64 [48GB/18threads, 2MB/18threads, 256kB/1thread, 64kB/1thread]
+Workers: 6, threads per worker: 3, max heap per worker: 6144m
+Models: 65 of 65 within size limits (0 not shipped), solvers: 3
+
+
+Reference values for 8 models without an expected value 2026-12-01T13:48:39.081522Z
+Model               Solver              Status              Value               
+--------------------------------------------------------------------------------
+solbat__sb_12_12_5_ SCIP                Reference           0.0                 
+solbat__sb_12_12_5_ SCIP                Reference           0.0                 
+nmseq__099          SCIP                Reference           0.0                 
+amaze__2012-04-27   SCIP                Reference           466.0               
+amaze__2012-07-27   SCIP                Reference           899.0               
+quasigroup7__09     SCIP                Reference           0.0                 
+fillomino__7x7_0    SCIP                TIMEOUT             
+quasigroup7__12     SCIP                TIMEOUT             
+
+Iteration 1 with 195 model/solver pairs remaining 2026-12-01T13:53:39.093625Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+QCP__qcp-10-67-0_ex SCIP                Solved              19.2806ms           19.2806ms           0.0ms               0.0                 
+latin-squares__03   CP-SAT              Solved              3.21263ms           3.21263ms           0.0ms               0.0                 
+nmseq__020          HiGHS               Solved              41.075ms            41.075ms            0.0ms               0.0                 
+latin-squares__15   CP-SAT              Solved              78.1906ms           78.1906ms           0.0ms               0.0                 
+queens__020         SCIP                Solved              275.046ms           275.046ms           0.0ms               0.0                 
+magicseq__005       SCIP                Solved              1.95542ms           1.95542ms           0.0ms               0.0                 
+knights__08_14      HiGHS               Solved              379.514ms           379.514ms           0.0ms               0.0                 
+fillomino__16       CP-SAT              Solved              25.569ms            25.569ms            0.0ms               0.0                 
+magicseq__030       HiGHS               Solved              86.4096ms           86.4096ms           0.0ms               0.0                 
+tents__tents_1      HiGHS               Solved              0.020166ms          0.020166ms          0.0ms               0.0                 
+solbat__sb_12_12_6_ CP-SAT              Solved              151.736ms           151.736ms           0.0ms               0.0                 
+quasigroup7__09     CP-SAT              Solved              154.162ms           154.162ms           0.0ms               0.0                 
+magicseq__005       CP-SAT              Solved              2.08329ms           2.08329ms           0.0ms               0.0                 
+nmseq__060          CP-SAT              Solved              487.782ms           487.782ms           0.0ms               0.0                 
+QCP__qcp-10-67-0_ex CP-SAT              Solved              9.69054ms           9.69054ms           0.0ms               0.0                 
+latin-squares__03   SCIP                Solved              2.04533ms           2.04533ms           0.0ms               0.0                 
+latin-squares__15   SCIP                Solved              1003.9ms            1003.9ms            0.0ms               0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Solved              3.57888ms           3.57888ms           0.0ms               0.0                 
+nonogram__dom_12    CP-SAT              Solved              320.85ms            320.85ms            0.0ms               0.0                 
+mqueens__n12        SCIP                Solved              30115.5ms           30115.5ms           0.0ms               7.0                 
+mqueens__n12        CP-SAT              Solved              11884.1ms           11884.1ms           0.0ms               7.0                 
+magicseq__040       SCIP                Solved              729.828ms           729.828ms           0.0ms               0.0                 
+tents__tents_2      HiGHS               Solved              0.648417ms          0.648417ms          0.0ms               0.0                 
+QCP__qcp-20-187-9_e CP-SAT              Solved              76.6402ms           76.6402ms           0.0ms               0.0                 
+nmseq__099          SCIP                Solved              46121.4ms           46121.4ms           0.0ms               0.0                 
+knights__08_10      SCIP                Solved              298.384ms           298.384ms           0.0ms               0.0                 
+knights__08_04      HiGHS               Solved              2.07412ms           2.07412ms           0.0ms               0.0                 
+magicseq__020       HiGHS               Solved              20.4601ms           20.4601ms           0.0ms               0.0                 
+fillomino__7x7_0    HiGHS               Solved              216893.0ms          216893.0ms          0.0ms               0.0                 
+fillomino__16       SCIP                Solved              438.979ms           438.979ms           0.0ms               0.0                 
+QCP__qcp-15-120-0_e SCIP                Solved              76.9262ms           76.9262ms           0.0ms               0.0                 
+nmseq__040          SCIP                Solved              825.813ms           825.813ms           0.0ms               0.0                 
+alpha__alpha        CP-SAT              Solved              20.4841ms           20.4841ms           0.0ms               0.0                 
+mqueens__n11        CP-SAT              Solved              1358.66ms           1358.66ms           0.0ms               5.0                 
+tents__tents_3      HiGHS               Solved              6.37679ms           6.37679ms           0.0ms               0.0                 
+areas__3_3_3        CP-SAT              Solved              3.75521ms           3.75521ms           0.0ms               0.0                 
+nonogram__dom_08    HiGHS               Solved              107.657ms           107.657ms           0.0ms               0.0                 
+solbat__sb_12_12_5_ CP-SAT              Solved              205.654ms           205.654ms           0.0ms               0.0                 
+pentominoes__01     HiGHS               Solved              2197.76ms           2197.76ms           0.0ms               0.0                 
+queens__020         CP-SAT              Solved              40.9841ms           40.9841ms           0.0ms               0.0                 
+QCP__qcp-25-264-9_e HiGHS               Solved              36047.2ms           36047.2ms           0.0ms               0.0                 
+nonogram__dom_10    CP-SAT              Solved              211.433ms           211.433ms           0.0ms               0.0                 
+fillomino__01       SCIP                Solved              25.103ms            25.103ms            0.0ms               0.0                 
+fillomino__11       CP-SAT              Solved              28.6588ms           28.6588ms           0.0ms               0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              3.52508ms           3.52508ms           0.0ms               0.0                 
+latin-squares__07   CP-SAT              Solved              8.298ms             8.298ms             0.0ms               0.0                 
+solbat__sb_12_12_6_ SCIP                Solved              839.384ms           839.384ms           0.0ms               0.0                 
+nmseq__040          HiGHS               Solved              604.022ms           604.022ms           0.0ms               0.0                 
+latin-squares__10   HiGHS               Solved              39.4815ms           39.4815ms           0.0ms               0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              1.24042ms           1.24042ms           0.0ms               0.0                 
+areas__5_5_9        HiGHS               Solved              3.14871ms           3.14871ms           0.0ms               0.0                 
+solbat__sb_12_12_5_ CP-SAT              Solved              363.584ms           363.584ms           0.0ms               0.0                 
+magicseq__040       CP-SAT              Solved              24.803ms            24.803ms            0.0ms               0.0                 
+nonogram__dom_08    SCIP                Solved              165.77ms            165.77ms            0.0ms               0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              89.503ms            89.503ms            0.0ms               0.0                 
+kakuro__kakuro_8_8_ CP-SAT              Solved              2.65867ms           2.65867ms           0.0ms               0.0                 
+amaze__2012-04-27   HiGHS               Solved              283359.0ms          283359.0ms          0.0ms               466.0               
+nmseq__040          CP-SAT              Solved              123.198ms           123.198ms           0.0ms               0.0                 
+amaze__2012-03-15   CP-SAT              Solved              125.336ms           125.336ms           0.0ms               1429.0              
+amaze__2012-07-27   HiGHS               TIMEOUT             
+nmseq__099          HiGHS               Solved              17940.5ms           17940.5ms           0.0ms               0.0                 
+quasigroup7__05     CP-SAT              Solved              10.0596ms           10.0596ms           0.0ms               0.0                 
+knights__08_10      HiGHS               Solved              205.191ms           205.191ms           0.0ms               0.0                 
+solbat__sb_12_12_5_ CP-SAT              Solved              138.251ms           138.251ms           0.0ms               0.0                 
+nonogram__dom_10    HiGHS               Solved              187.417ms           187.417ms           0.0ms               0.0                 
+quasigroup7__12     HiGHS               TIMEOUT             
+queens__004         HiGHS               Solved              5.23517ms           5.23517ms           0.0ms               0.0                 
+amaze__amaze        SCIP                Solved              30.1743ms           30.1743ms           0.0ms               12.0                
+fillomino__01       CP-SAT              Solved              16.6425ms           16.6425ms           0.0ms               0.0                 
+fillomino__16       HiGHS               Solved              546.96ms            546.96ms            0.0ms               0.0                 
+latin-squares__07   SCIP                Solved              8.60546ms           8.60546ms           0.0ms               0.0                 
+nmseq__099          CP-SAT              Solved              3327.91ms           3327.91ms           0.0ms               0.0                 
+kakuro__kakuro_8_8_ CP-SAT              Solved              2.1265ms            2.1265ms            0.0ms               0.0                 
+QCP__qcp-20-187-0_e SCIP                Solved              4912.71ms           4912.71ms           0.0ms               0.0                 
+nonogram__dom_06    SCIP                Solved              46.0079ms           46.0079ms           0.0ms               0.0                 
+amaze__2012-04-27   CP-SAT              Solved              118.487ms           118.487ms           0.0ms               466.0               
+QCP__qcp-10-67-0_ex HiGHS               Solved              403.971ms           403.971ms           0.0ms               0.0                 
+solbat__sb_12_12_5_ HiGHS               Solved              6619.72ms           6619.72ms           0.0ms               0.0                 
+quasigroup7__05     HiGHS               Solved              20.4643ms           20.4643ms           0.0ms               0.0                 
+knights__08_12      HiGHS               Solved              268.077ms           268.077ms           0.0ms               0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              3.30021ms           3.30021ms           0.0ms               0.0                 
+nmseq__060          SCIP                Solved              3983.06ms           3983.06ms           0.0ms               0.0                 
+magicseq__040       HiGHS               Solved              273.318ms           273.318ms           0.0ms               0.0                 
+mqueens__n11        SCIP                Solved              9616.71ms           9616.71ms           0.0ms               5.0                 
+knights__08_10      CP-SAT              Solved              23.714ms            23.714ms            0.0ms               0.0                 
+solbat__sb_12_12_5_ HiGHS               Solved              1675.4ms            1675.4ms            0.0ms               0.0                 
+amaze__2012-04-27   SCIP                Solved              28322.0ms           28322.0ms           0.0ms               466.0               
+fillomino__11       SCIP                Solved              376.119ms           376.119ms           0.0ms               0.0                 
+pentominoes__01     CP-SAT              Solved              439.484ms           439.484ms           0.0ms               0.0                 
+magicseq__010       SCIP                Solved              4.94404ms           4.94404ms           0.0ms               0.0                 
+solbat__sb_12_12_6_ HiGHS               Solved              1412.87ms           1412.87ms           0.0ms               0.0                 
+quasigroup7__05     SCIP                Solved              10.8972ms           10.8972ms           0.0ms               0.0                 
+nmseq__060          HiGHS               Solved              2801.46ms           2801.46ms           0.0ms               0.0                 
+tents__tents_3      SCIP                Solved              5.68892ms           5.68892ms           0.0ms               0.0                 
+magicseq__020       CP-SAT              Solved              5.05013ms           5.05013ms           0.0ms               0.0                 
+alpha__alpha        HiGHS               Solved              54.8852ms           54.8852ms           0.0ms               0.0                 
+QCP__qcp-20-187-9_e HiGHS               Solved              3441.01ms           3441.01ms           0.0ms               0.0                 
+knights__08_04      SCIP                Solved              3.32963ms           3.32963ms           0.0ms               0.0                 
+fillomino__20       SCIP                Solved              568.884ms           568.884ms           0.0ms               0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.241333ms          0.241333ms          0.0ms               0.0                 
+amaze__2012-07-04   HiGHS               TIMEOUT             
+latin-squares__10   SCIP                Solved              16.4156ms           16.4156ms           0.0ms               0.0                 
+queens__004         SCIP                Solved              2.16242ms           2.16242ms           0.0ms               0.0                 
+latin-squares__03   HiGHS               Solved              3.25867ms           3.25867ms           0.0ms               0.0                 
+areas__3_3_3        HiGHS               Solved              6.61587ms           6.61587ms           0.0ms               0.0                 
+latin-squares__15   HiGHS               Solved              3880.15ms           3880.15ms           0.0ms               0.0                 
+nmseq__020          CP-SAT              Solved              14.7024ms           14.7024ms           0.0ms               0.0                 
+knights__08_12      CP-SAT              Solved              33.6177ms           33.6177ms           0.0ms               0.0                 
+fillomino__20       CP-SAT              Solved              42.5997ms           42.5997ms           0.0ms               0.0                 
+amaze__2012-03-15   HiGHS               Solved              78561.6ms           78561.6ms           0.0ms               1429.0              
+mqueens__n11        HiGHS               Solved              7800.65ms           7800.65ms           0.0ms               5.0                 
+nonogram__dom_08    CP-SAT              Solved              94.2606ms           94.2606ms           0.0ms               0.0                 
+magicseq__005       HiGHS               Solved              0.422ms             0.422ms             0.0ms               0.0                 
+solbat__sb_12_12_5_ HiGHS               Solved              16200.2ms           16200.2ms           0.0ms               0.0                 
+latin-squares__12   HiGHS               Solved              539.161ms           539.161ms           0.0ms               0.0                 
+queens__008         HiGHS               Solved              5.49971ms           5.49971ms           0.0ms               0.0                 
+nonogram__non_micro SCIP                Solved              1.93842ms           1.93842ms           0.0ms               0.0                 
+tents__tents_2      CP-SAT              Solved              2.78475ms           2.78475ms           0.0ms               0.0                 
+amaze__2012-03-15   SCIP                Solved              139125.0ms          139125.0ms          0.0ms               1429.0              
+amaze__2012-07-04   CP-SAT              Solved              160.612ms           160.612ms           0.0ms               481.0               
+magicseq__030       CP-SAT              Solved              11.8035ms           11.8035ms           0.0ms               0.0                 
+solbat__sb_12_12_5_ SCIP                Solved              1960.87ms           1960.87ms           0.0ms               0.0                 
+fillomino__7x7_0    CP-SAT              Solved              638.732ms           638.732ms           0.0ms               0.0                 
+nmseq__83           SCIP                Solved              19556.0ms           19556.0ms           0.0ms               0.0                 
+fillomino__01       HiGHS               Solved              38.5228ms           38.5228ms           0.0ms               0.0                 
+mqueens__n12        HiGHS               Solved              14452.5ms           14452.5ms           0.0ms               7.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              2.16217ms           2.16217ms           0.0ms               0.0                 
+tents__tents_1      CP-SAT              Solved              0.002834ms          0.002834ms          0.0ms               0.0                 
+queens__004         CP-SAT              Solved              2.6335ms            2.6335ms            0.0ms               0.0                 
+areas__5_5_9        CP-SAT              Solved              3.49433ms           3.49433ms           0.0ms               0.0                 
+kakuro__kakuro_6_6_ HiGHS               Solved              1.30812ms           1.30812ms           0.0ms               0.0                 
+latin-squares__10   CP-SAT              Solved              21.0953ms           21.0953ms           0.0ms               0.0                 
+QCP__qcp-25-264-9_e CP-SAT              Solved              1536.42ms           1536.42ms           0.0ms               0.0                 
+knights__08_14      CP-SAT              Solved              39.0367ms           39.0367ms           0.0ms               0.0                 
+amaze__2012-07-27   CP-SAT              Solved              129.174ms           129.174ms           0.0ms               899.0               
+nonogram__dom_12    HiGHS               Solved              293.098ms           293.098ms           0.0ms               0.0                 
+queens__050         HiGHS               Solved              3046.4ms            3046.4ms            0.0ms               0.0                 
+QCP__qcp-20-187-0_e HiGHS               Solved              5958.08ms           5958.08ms           0.0ms               0.0                 
+nonogram__dom_12    SCIP                Solved              889.095ms           889.095ms           0.0ms               0.0                 
+nonogram__dom_06    CP-SAT              Solved              62.8195ms           62.8195ms           0.0ms               0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              3.00771ms           3.00771ms           0.0ms               0.0                 
+fillomino__7x7_0    SCIP                TIMEOUT             
+magicseq__030       SCIP                Solved              197.894ms           197.894ms           0.0ms               0.0                 
+nmseq__83           CP-SAT              Solved              2365.41ms           2365.41ms           0.0ms               0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Solved              3.4905ms            3.4905ms            0.0ms               0.0                 
+amaze__2012-07-04   SCIP                Solved              244011.0ms          244011.0ms          0.0ms               481.0               
+amaze__amaze        CP-SAT              Solved              14.1572ms           14.1572ms           0.0ms               12.0                
+knights__08_12      SCIP                Solved              425.674ms           425.674ms           0.0ms               0.0                 
+QCP__qcp-15-120-0_e CP-SAT              Solved              25.0994ms           25.0994ms           0.0ms               0.0                 
+amaze__amaze        HiGHS               Solved              13.9879ms           13.9879ms           0.0ms               12.0                
+magicseq__010       HiGHS               Solved              2.33883ms           2.33883ms           0.0ms               0.0                 
+queens__008         SCIP                Solved              14.408ms            14.408ms            0.0ms               0.0                 
+fillomino__11       HiGHS               Solved              406.9ms             406.9ms             0.0ms               0.0                 
+latin-squares__12   CP-SAT              Solved              36.4738ms           36.4738ms           0.0ms               0.0                 
+tents__tents_3      CP-SAT              Solved              4.76267ms           4.76267ms           0.0ms               0.0                 
+queens__050         CP-SAT              Solved              340.904ms           340.904ms           0.0ms               0.0                 
+nonogram__dom_06    HiGHS               Solved              40.5096ms           40.5096ms           0.0ms               0.0                 
+solbat__sb_12_12_5_ SCIP                Solved              6403.09ms           6403.09ms           0.0ms               0.0                 
+nonogram__non_micro HiGHS               Solved              4.454ms             4.454ms             0.0ms               0.0                 
+latin-squares__07   HiGHS               Solved              9.17929ms           9.17929ms           0.0ms               0.0                 
+knights__08_04      CP-SAT              Solved              3.25804ms           3.25804ms           0.0ms               0.0                 
+fillomino__20       HiGHS               Solved              719.43ms            719.43ms            0.0ms               0.0                 
+nonogram__dom_10    SCIP                Solved              394.102ms           394.102ms           0.0ms               0.0                 
+queens__020         HiGHS               Solved              117.584ms           117.584ms           0.0ms               0.0                 
+magicseq__020       SCIP                Solved              40.5917ms           40.5917ms           0.0ms               0.0                 
+kakuro__kakuro_6_6_ HiGHS               Solved              0.876083ms          0.876083ms          0.0ms               0.0                 
+areas__3_3_3        SCIP                Solved              3.24175ms           3.24175ms           0.0ms               0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              2.09888ms           2.09888ms           0.0ms               0.0                 
+magicseq__010       CP-SAT              Solved              1.45263ms           1.45263ms           0.0ms               0.0                 
+tents__tents_1      SCIP                Solved              0.011292ms          0.011292ms          0.0ms               0.0                 
+quasigroup7__12     SCIP                TIMEOUT             
+knights__08_14      SCIP                Solved              470.072ms           470.072ms           0.0ms               0.0                 
+solbat__sb_12_12_6_ SCIP                Solved              3774.01ms           3774.01ms           0.0ms               0.0                 
+kakuro__kakuro_6_6_ HiGHS               Solved              1.64017ms           1.64017ms           0.0ms               0.0                 
+solbat__sb_12_12_6_ CP-SAT              Solved              85.6125ms           85.6125ms           0.0ms               0.0                 
+pentominoes__01     SCIP                Solved              2490.27ms           2490.27ms           0.0ms               0.0                 
+QCP__qcp-15-120-0_e HiGHS               Solved              857.553ms           857.553ms           0.0ms               0.0                 
+nmseq__83           HiGHS               Solved              10166.0ms           10166.0ms           0.0ms               0.0                 
+solbat__sb_12_12_6_ HiGHS               Solved              391.697ms           391.697ms           0.0ms               0.0                 
+latin-squares__12   SCIP                Solved              27.2451ms           27.2451ms           0.0ms               0.0                 
+nmseq__020          SCIP                Solved              36.241ms            36.241ms            0.0ms               0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Solved              2.712ms             2.712ms             0.0ms               0.0                 
+queens__008         CP-SAT              Solved              6.32375ms           6.32375ms           0.0ms               0.0                 
+solbat__sb_12_12_5_ SCIP                Solved              29909.0ms           29909.0ms           0.0ms               0.0                 
+QCP__qcp-20-187-9_e SCIP                Solved              3976.6ms            3976.6ms            0.0ms               0.0                 
+alpha__alpha        SCIP                Solved              115.046ms           115.046ms           0.0ms               0.0                 
+nonogram__non_micro CP-SAT              Solved              2.81833ms           2.81833ms           0.0ms               0.0                 
+tents__tents_2      SCIP                Solved              1.25658ms           1.25658ms           0.0ms               0.0                 
+areas__5_5_9        SCIP                Solved              5.21442ms           5.21442ms           0.0ms               0.0                 
+quasigroup7__09     HiGHS               Solved              162941.0ms          162941.0ms          0.0ms               0.0                 
+quasigroup7__12     CP-SAT              TIMEOUT             
+quasigroup7__09     SCIP                Solved              254447.0ms          254447.0ms          0.0ms               0.0                 
+QCP__qcp-25-264-9_e SCIP                Solved              44659.3ms           44659.3ms           0.0ms               0.0                 
+amaze__2012-07-27   SCIP                Solved              209828.0ms          209828.0ms          0.0ms               899.0               
+queens__050         SCIP                TIMEOUT             
+
+Iteration 2 with 188 model/solver pairs remaining 2026-12-01T14:09:28.970584Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+QCP__qcp-10-67-0_ex SCIP                Solved              14.2874ms           16.784ms            4.99321ms           0.0                 
+latin-squares__03   CP-SAT              Solved              1.68938ms           2.451ms             1.52325ms           0.0                 
+nmseq__020          HiGHS               Solved              41.0085ms           41.0417ms           0.066459ms          0.0                 
+latin-squares__15   CP-SAT              Solved              67.8715ms           73.0311ms           10.3191ms           0.0                 
+queens__020         SCIP                Solved              257.617ms           266.332ms           17.429ms            0.0                 
+magicseq__005       SCIP                Solved              1.45713ms           1.70627ms           0.498292ms          0.0                 
+fillomino__16       CP-SAT              Solved              24.1445ms           24.8567ms           1.4245ms            0.0                 
+knights__08_14      HiGHS               Solved              379.431ms           379.472ms           0.083167ms          0.0                 
+magicseq__030       HiGHS               Solved              80.3917ms           83.4006ms           6.01787ms           0.0                 
+tents__tents_1      HiGHS               Solved              0.018166ms          0.019166ms          0.002ms             0.0                 
+solbat__sb_12_12_6_ CP-SAT              Solved              133.472ms           142.604ms           18.2642ms           0.0                 
+quasigroup7__09     CP-SAT              Solved              142.908ms           148.535ms           11.2543ms           0.0                 
+magicseq__005       CP-SAT              Solved              2.24063ms           2.16196ms           0.157333ms          0.0                 
+nmseq__060          CP-SAT              Solved              449.635ms           468.708ms           38.1475ms           0.0                 
+QCP__qcp-10-67-0_ex CP-SAT              Solved              9.02358ms           9.35706ms           0.666959ms          0.0                 
+latin-squares__03   SCIP                Solved              1.63088ms           1.8381ms            0.414458ms          0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Solved              3.22825ms           3.40356ms           0.350625ms          0.0                 
+nonogram__dom_12    CP-SAT              Solved              318.903ms           319.876ms           1.94704ms           0.0                 
+latin-squares__15   SCIP                Solved              987.392ms           995.644ms           16.5041ms           0.0                 
+magicseq__040       SCIP                Solved              752.306ms           741.067ms           22.4772ms           0.0                 
+tents__tents_2      HiGHS               Solved              0.889417ms          0.768917ms          0.241ms             0.0                 
+QCP__qcp-20-187-9_e CP-SAT              Solved              86.7914ms           81.7158ms           10.1512ms           0.0                 
+mqueens__n12        CP-SAT              Solved              11769.1ms           11826.6ms           115.01ms            7.0                 
+knights__08_10      SCIP                Solved              265.572ms           281.978ms           32.811ms            0.0                 
+knights__08_04      HiGHS               Solved              1.68996ms           1.88204ms           0.384167ms          0.0                 
+magicseq__020       HiGHS               Solved              18.6329ms           19.5465ms           1.82721ms           0.0                 
+fillomino__16       SCIP                Solved              435.512ms           437.245ms           3.46696ms           0.0                 
+QCP__qcp-15-120-0_e SCIP                Solved              75.3699ms           76.1481ms           1.55633ms           0.0                 
+nmseq__040          SCIP                Solved              752.228ms           789.021ms           73.585ms            0.0                 
+alpha__alpha        CP-SAT              Solved              18.631ms            19.5576ms           1.85308ms           0.0                 
+mqueens__n11        CP-SAT              Solved              1097.48ms           1228.07ms           261.182ms           5.0                 
+tents__tents_3      HiGHS               Solved              6.35521ms           6.366ms             0.021582ms          0.0                 
+areas__3_3_3        CP-SAT              Solved              3.62425ms           3.68973ms           0.130958ms          0.0                 
+nonogram__dom_08    HiGHS               Solved              98.1766ms           102.917ms           9.48071ms           0.0                 
+solbat__sb_12_12_5_ CP-SAT              Solved              214.622ms           210.138ms           8.96829ms           0.0                 
+pentominoes__01     HiGHS               Solved              2372.42ms           2285.09ms           174.656ms           0.0                 
+queens__020         CP-SAT              Solved              39.8125ms           40.3983ms           1.17154ms           0.0                 
+solbat__sb_12_12_6_ SCIP                Solved              850.769ms           845.076ms           11.3844ms           0.0                 
+nonogram__dom_10    CP-SAT              Solved              207.055ms           209.244ms           4.37754ms           0.0                 
+fillomino__01       SCIP                Solved              24.8083ms           24.9556ms           0.294792ms          0.0                 
+fillomino__11       CP-SAT              Solved              27.1052ms           27.882ms            1.55363ms           0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              3.49783ms           3.51146ms           0.027249ms          0.0                 
+latin-squares__07   CP-SAT              Solved              8.40912ms           8.35356ms           0.111125ms          0.0                 
+mqueens__n12        SCIP                Solved              29874.2ms           29994.8ms           241.273ms           7.0                 
+nmseq__040          HiGHS               Solved              642.464ms           623.243ms           38.4417ms           0.0                 
+latin-squares__10   HiGHS               Solved              41.0983ms           40.2899ms           1.61679ms           0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              1.82817ms           1.53429ms           0.587749ms          0.0                 
+areas__5_5_9        HiGHS               Solved              3.73454ms           3.44163ms           0.585834ms          0.0                 
+solbat__sb_12_12_5_ CP-SAT              Solved              380.29ms            371.937ms           16.7061ms           0.0                 
+magicseq__040       CP-SAT              Solved              26.2376ms           25.5203ms           1.43467ms           0.0                 
+nonogram__dom_08    SCIP                Solved              162.976ms           164.373ms           2.79408ms           0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              93.8785ms           91.6908ms           4.37546ms           0.0                 
+kakuro__kakuro_8_8_ CP-SAT              Solved              3.74275ms           3.20071ms           1.08408ms           0.0                 
+QCP__qcp-25-264-9_e HiGHS               Solved              35900.6ms           35973.9ms           146.6ms             0.0                 
+nmseq__040          CP-SAT              Solved              119.518ms           121.358ms           3.67992ms           0.0                 
+amaze__2012-03-15   CP-SAT              Solved              126.659ms           125.997ms           1.32358ms           1429.0              
+nmseq__099          SCIP                Solved              46043.6ms           46082.5ms           77.798ms            0.0                 
+solbat__sb_12_12_5_ CP-SAT              Solved              145.999ms           142.125ms           7.74721ms           0.0                 
+quasigroup7__05     CP-SAT              Solved              9.71262ms           9.88612ms           0.347ms             0.0                 
+knights__08_10      HiGHS               Solved              203.454ms           204.322ms           1.7365ms            0.0                 
+nonogram__dom_10    HiGHS               Solved              192.775ms           190.096ms           5.35829ms           0.0                 
+nmseq__099          CP-SAT              Solved              3344.84ms           3336.38ms           16.9268ms           0.0                 
+queens__004         HiGHS               Solved              4.21808ms           4.72663ms           1.01708ms           0.0                 
+amaze__amaze        SCIP                Solved              29.5525ms           29.8634ms           0.621709ms          12.0                
+fillomino__01       CP-SAT              Solved              15.1035ms           15.873ms            1.53896ms           0.0                 
+fillomino__16       HiGHS               Solved              547.151ms           547.056ms           0.190709ms          0.0                 
+latin-squares__07   SCIP                Solved              7.65663ms           8.13104ms           0.948833ms          0.0                 
+nmseq__099          HiGHS               Solved              17993.8ms           17967.1ms           53.319ms            0.0                 
+kakuro__kakuro_8_8_ CP-SAT              Solved              1.92979ms           2.02815ms           0.196708ms          0.0                 
+QCP__qcp-20-187-0_e SCIP                Solved              4919.04ms           4915.88ms           6.32583ms           0.0                 
+nonogram__dom_06    SCIP                Solved              45.9469ms           45.9774ms           0.061041ms          0.0                 
+amaze__2012-04-27   CP-SAT              Solved              118.259ms           118.373ms           0.227833ms          466.0               
+QCP__qcp-10-67-0_ex HiGHS               Solved              426.977ms           415.474ms           23.0065ms           0.0                 
+solbat__sb_12_12_5_ HiGHS               Solved              6607.13ms           6613.42ms           12.5895ms           0.0                 
+quasigroup7__05     HiGHS               Solved              20.5417ms           20.503ms            0.077376ms          0.0                 
+knights__08_12      HiGHS               Solved              264.339ms           266.208ms           3.73804ms           0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              3.6045ms            3.45235ms           0.304291ms          0.0                 
+nmseq__060          SCIP                Solved              4065.43ms           4024.25ms           82.3688ms           0.0                 
+magicseq__040       HiGHS               Solved              293.725ms           283.522ms           20.4065ms           0.0                 
+knights__08_10      CP-SAT              Solved              24.9652ms           24.3396ms           1.25125ms           0.0                 
+solbat__sb_12_12_5_ HiGHS               Solved              1714.77ms           1695.08ms           39.3727ms           0.0                 
+fillomino__11       SCIP                Solved              382.894ms           379.507ms           6.77467ms           0.0                 
+solbat__sb_12_12_6_ HiGHS               Solved              1431.83ms           1422.35ms           18.9566ms           0.0                 
+pentominoes__01     CP-SAT              Solved              449.667ms           444.576ms           10.1827ms           0.0                 
+magicseq__010       SCIP                Solved              4.96467ms           4.95435ms           0.020624ms          0.0                 
+nmseq__060          HiGHS               Solved              2894.8ms            2848.13ms           93.3352ms           0.0                 
+quasigroup7__05     SCIP                Solved              10.339ms            10.6181ms           0.55825ms           0.0                 
+mqueens__n11        SCIP                Solved              9726.27ms           9671.49ms           109.565ms           5.0                 
+tents__tents_3      SCIP                Solved              5.72808ms           5.7085ms            0.039167ms          0.0                 
+magicseq__020       CP-SAT              Solved              5.79542ms           5.42277ms           0.745291ms          0.0                 
+alpha__alpha        HiGHS               Solved              54.2406ms           54.5629ms           0.644666ms          0.0                 
+amaze__2012-04-27   SCIP                Solved              28762.5ms           28542.2ms           440.467ms           466.0               
+knights__08_04      SCIP                Solved              2.59475ms           2.96219ms           0.734875ms          0.0                 
+fillomino__20       SCIP                Solved              584.356ms           576.62ms            15.4724ms           0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.309667ms          0.2755ms            0.068334ms          0.0                 
+fillomino__7x7_0    HiGHS               Solved              212171.0ms          214532.0ms          4722.2ms            0.0                 
+latin-squares__10   SCIP                Solved              17.9988ms           17.2072ms           1.58321ms           0.0                 
+queens__004         SCIP                Solved              2.46329ms           2.31285ms           0.300876ms          0.0                 
+latin-squares__03   HiGHS               Solved              2.80046ms           3.02956ms           0.458209ms          0.0                 
+areas__3_3_3        HiGHS               Solved              5.99054ms           6.30321ms           0.625333ms          0.0                 
+QCP__qcp-20-187-9_e HiGHS               Solved              3508.23ms           3474.62ms           67.2125ms           0.0                 
+nmseq__020          CP-SAT              Solved              16.4196ms           15.561ms            1.71721ms           0.0                 
+knights__08_12      CP-SAT              Solved              34.8176ms           34.2176ms           1.19992ms           0.0                 
+fillomino__20       CP-SAT              Solved              40.656ms            41.6279ms           1.94367ms           0.0                 
+latin-squares__15   HiGHS               Solved              3969.46ms           3924.8ms            89.3102ms           0.0                 
+mqueens__n11        HiGHS               Solved              8036.19ms           7918.42ms           235.542ms           5.0                 
+nonogram__dom_08    CP-SAT              Solved              93.9218ms           94.0912ms           0.338875ms          0.0                 
+magicseq__005       HiGHS               Solved              0.307042ms          0.364521ms          0.114958ms          0.0                 
+solbat__sb_12_12_5_ HiGHS               Solved              16662.2ms           16431.2ms           461.972ms           0.0                 
+latin-squares__12   HiGHS               Solved              545.424ms           542.293ms           6.26317ms           0.0                 
+queens__008         HiGHS               Solved              5.63033ms           5.56502ms           0.130624ms          0.0                 
+nonogram__non_micro SCIP                Solved              2.24896ms           2.09369ms           0.310542ms          0.0                 
+tents__tents_2      CP-SAT              Solved              2.08504ms           2.4349ms            0.699708ms          0.0                 
+amaze__2012-07-04   CP-SAT              Solved              160.39ms            160.501ms           0.221749ms          481.0               
+magicseq__030       CP-SAT              Solved              11.7175ms           11.7605ms           0.085917ms          0.0                 
+solbat__sb_12_12_5_ SCIP                Solved              1864.9ms            1912.88ms           95.9605ms           0.0                 
+fillomino__7x7_0    CP-SAT              Solved              636.27ms            637.501ms           2.46246ms           0.0                 
+amaze__2012-04-27   HiGHS               Solved              278138.0ms          280748.0ms          5220.76ms           466.0               
+fillomino__01       HiGHS               Solved              38.487ms            38.5049ms           0.03575ms           0.0                 
+QCP__qcp-25-264-9_e CP-SAT              Solved              710.431ms           1123.43ms           825.989ms           0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              3.235ms             2.69858ms           1.07283ms           0.0                 
+tents__tents_1      CP-SAT              Solved              0.014417ms          0.0086255ms         0.011583ms          0.0                 
+queens__004         CP-SAT              Solved              3.00317ms           2.81833ms           0.369667ms          0.0                 
+areas__5_5_9        CP-SAT              Solved              3.06854ms           3.28144ms           0.425791ms          0.0                 
+kakuro__kakuro_6_6_ HiGHS               Solved              1.24158ms           1.27485ms           0.066541ms          0.0                 
+latin-squares__10   CP-SAT              Solved              23.0404ms           22.0679ms           1.94512ms           0.0                 
+QCP__qcp-20-187-0_e HiGHS               Solved              5885.46ms           5921.77ms           72.6177ms           0.0                 
+knights__08_14      CP-SAT              Solved              42.4595ms           40.7481ms           3.42279ms           0.0                 
+amaze__2012-07-27   CP-SAT              Solved              136.611ms           132.893ms           7.43742ms           899.0               
+nonogram__dom_12    HiGHS               Solved              318.825ms           305.962ms           25.7271ms           0.0                 
+nmseq__83           SCIP                Solved              18532.4ms           19044.2ms           1023.6ms            0.0                 
+queens__050         HiGHS               Solved              2959.06ms           3002.73ms           87.3319ms           0.0                 
+mqueens__n12        HiGHS               Solved              13655.7ms           14054.1ms           796.859ms           7.0                 
+nonogram__dom_06    CP-SAT              Solved              59.2098ms           61.0147ms           3.60975ms           0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              2.75225ms           2.87998ms           0.255458ms          0.0                 
+nonogram__dom_12    SCIP                Solved              861.69ms            875.393ms           27.4047ms           0.0                 
+magicseq__030       SCIP                Solved              185.308ms           191.601ms           12.5867ms           0.0                 
+amaze__2012-03-15   HiGHS               Solved              79481.8ms           79021.7ms           920.189ms           1429.0              
+kakuro__kakuro_6_6_ CP-SAT              Solved              2.923ms             3.20675ms           0.5675ms            0.0                 
+nmseq__83           CP-SAT              Solved              2122.23ms           2243.82ms           243.18ms            0.0                 
+amaze__amaze        CP-SAT              Solved              12.8755ms           13.5163ms           1.28171ms           12.0                
+knights__08_12      SCIP                Solved              371.897ms           398.786ms           53.7773ms           0.0                 
+QCP__qcp-15-120-0_e CP-SAT              Solved              23.4962ms           24.2978ms           1.60321ms           0.0                 
+amaze__amaze        HiGHS               Solved              12.5705ms           13.2792ms           1.41738ms           12.0                
+magicseq__010       HiGHS               Solved              1.71521ms           2.02702ms           0.623625ms          0.0                 
+queens__008         SCIP                Solved              11.1196ms           12.7638ms           3.28833ms           0.0                 
+fillomino__11       HiGHS               Solved              373.031ms           389.965ms           33.8686ms           0.0                 
+latin-squares__12   CP-SAT              Solved              35.4057ms           35.9398ms           1.068ms             0.0                 
+tents__tents_3      CP-SAT              Solved              5.57833ms           5.1705ms            0.815668ms          0.0                 
+queens__050         CP-SAT              Solved              330.604ms           335.754ms           10.3ms              0.0                 
+nonogram__dom_06    HiGHS               Solved              37.6306ms           39.0701ms           2.87904ms           0.0                 
+solbat__sb_12_12_5_ SCIP                Solved              6173.7ms            6288.4ms            229.391ms           0.0                 
+nonogram__non_micro HiGHS               Solved              4.116ms             4.285ms             0.338ms             0.0                 
+latin-squares__07   HiGHS               Solved              8.547ms             8.86315ms           0.632292ms          0.0                 
+knights__08_04      CP-SAT              Solved              3.34346ms           3.30075ms           0.085417ms          0.0                 
+fillomino__20       HiGHS               Solved              717.064ms           718.247ms           2.36596ms           0.0                 
+nonogram__dom_10    SCIP                Solved              358.232ms           376.167ms           35.8698ms           0.0                 
+queens__020         HiGHS               Solved              114.006ms           115.795ms           3.57783ms           0.0                 
+magicseq__020       SCIP                Solved              36.4527ms           38.5222ms           4.13896ms           0.0                 
+kakuro__kakuro_6_6_ HiGHS               Solved              0.467208ms          0.671646ms          0.408875ms          0.0                 
+areas__3_3_3        SCIP                Solved              3.00813ms           3.12494ms           0.233625ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              1.59083ms           1.84485ms           0.508041ms          0.0                 
+magicseq__010       CP-SAT              Solved              2.62171ms           2.03717ms           1.16908ms           0.0                 
+tents__tents_1      SCIP                Solved              0.005125ms          0.0082085ms         0.006167ms          0.0                 
+amaze__2012-03-15   SCIP                Solved              142184.0ms          140654.0ms          3059.39ms           1429.0              
+solbat__sb_12_12_6_ SCIP                Solved              3256.96ms           3515.49ms           517.053ms           0.0                 
+knights__08_14      SCIP                Solved              419.949ms           445.011ms           50.1232ms           0.0                 
+kakuro__kakuro_6_6_ HiGHS               Solved              1.72287ms           1.68152ms           0.082708ms          0.0                 
+solbat__sb_12_12_6_ CP-SAT              Solved              82.3042ms           83.9583ms           3.30833ms           0.0                 
+QCP__qcp-15-120-0_e HiGHS               Solved              879.731ms           868.642ms           22.1785ms           0.0                 
+pentominoes__01     SCIP                Solved              2174.1ms            2332.18ms           316.174ms           0.0                 
+solbat__sb_12_12_6_ HiGHS               Solved              393.232ms           392.464ms           1.5355ms            0.0                 
+latin-squares__12   SCIP                Solved              24.5848ms           25.915ms            2.66033ms           0.0                 
+nmseq__020          SCIP                Solved              33.6939ms           34.9674ms           2.54708ms           0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Solved              2.40687ms           2.55944ms           0.305125ms          0.0                 
+queens__008         CP-SAT              Solved              5.91979ms           6.12177ms           0.403958ms          0.0                 
+nmseq__83           HiGHS               Solved              9521.13ms           9843.56ms           644.86ms            0.0                 
+QCP__qcp-20-187-9_e SCIP                Solved              3709.33ms           3842.97ms           267.269ms           0.0                 
+alpha__alpha        SCIP                Solved              103.031ms           109.038ms           12.0143ms           0.0                 
+nonogram__non_micro CP-SAT              Solved              2.45696ms           2.63765ms           0.361374ms          0.0                 
+tents__tents_2      SCIP                Solved              1.17317ms           1.21488ms           0.083416ms          0.0                 
+areas__5_5_9        SCIP                Solved              5.67546ms           5.44494ms           0.461042ms          0.0                 
+solbat__sb_12_12_5_ SCIP                Solved              28385.5ms           29147.3ms           1523.48ms           0.0                 
+amaze__2012-07-04   SCIP                Solved              238420.0ms          241215.0ms          5591.0ms            481.0               
+quasigroup7__09     HiGHS               Solved              155914.0ms          159427.0ms          7027.22ms           0.0                 
+QCP__qcp-25-264-9_e SCIP                Solved              42417.0ms           43538.1ms           2242.32ms           0.0                 
+quasigroup7__09     SCIP                Solved              239505.0ms          246976.0ms          14942.8ms           0.0                 
+amaze__2012-07-27   SCIP                Solved              200780.0ms          205304.0ms          9048.17ms           899.0               
+
+Iteration 3 with 188 model/solver pairs remaining 2026-12-01T14:18:46.922486Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+QCP__qcp-10-67-0_ex SCIP                Solved              14.6687ms           14.6687ms           4.99321ms           0.0                 
+latin-squares__15   CP-SAT              Stable              67.0729ms           67.8715ms           11.1178ms           0.0                 
+nmseq__020          HiGHS               Solved              32.1714ms           41.0085ms           8.90354ms           0.0                 
+latin-squares__03   CP-SAT              Solved              1.43258ms           1.68938ms           1.78004ms           0.0                 
+queens__020         SCIP                Stable              247.069ms           257.617ms           27.9774ms           0.0                 
+magicseq__005       SCIP                Solved              1.75496ms           1.75496ms           0.498292ms          0.0                 
+knights__08_14      HiGHS               Stable              359.274ms           379.431ms           20.2394ms           0.0                 
+fillomino__16       CP-SAT              Stable              24.3358ms           24.3358ms           1.4245ms            0.0                 
+magicseq__030       HiGHS               Stable              89.508ms            86.4096ms           9.11629ms           0.0                 
+tents__tents_1      HiGHS               Stable              0.020666ms          0.020166ms          0.0025ms            0.0                 
+solbat__sb_12_12_6_ CP-SAT              Stable              146.22ms            146.22ms            18.2642ms           0.0                 
+nmseq__060          CP-SAT              Stable              462.938ms           462.938ms           38.1475ms           0.0                 
+magicseq__005       CP-SAT              Stable              2.12117ms           2.12117ms           0.157333ms          0.0                 
+quasigroup7__09     CP-SAT              Stable              142.279ms           142.908ms           11.8836ms           0.0                 
+QCP__qcp-10-67-0_ex CP-SAT              Stable              9.66729ms           9.66729ms           0.666959ms          0.0                 
+latin-squares__03   SCIP                Solved              1.82937ms           1.82937ms           0.414458ms          0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Stable              3.45667ms           3.45667ms           0.350625ms          0.0                 
+nonogram__dom_12    CP-SAT              Stable              310.076ms           318.903ms           10.7738ms           0.0                 
+latin-squares__15   SCIP                Stable              1017.29ms           1003.9ms            29.8959ms           0.0                 
+magicseq__040       SCIP                Stable              789.145ms           752.306ms           59.3164ms           0.0                 
+tents__tents_2      HiGHS               Solved              0.683333ms          0.683333ms          0.241ms             0.0                 
+QCP__qcp-20-187-9_e CP-SAT              Solved              112.16ms            86.7914ms           35.5195ms           0.0                 
+mqueens__n12        CP-SAT              Stable              10677.0ms           11769.1ms           1207.04ms           7.0                 
+knights__08_10      SCIP                Stable              261.346ms           265.572ms           37.0374ms           0.0                 
+knights__08_04      HiGHS               Solved              1.56633ms           1.68996ms           0.507791ms          0.0                 
+magicseq__020       HiGHS               Stable              19.8739ms           19.8739ms           1.82721ms           0.0                 
+fillomino__16       SCIP                Stable              446.259ms           438.979ms           10.7475ms           0.0                 
+QCP__qcp-15-120-0_e SCIP                Stable              76.8153ms           76.8153ms           1.55633ms           0.0                 
+nmseq__040          SCIP                Stable              755.197ms           755.197ms           73.585ms            0.0                 
+alpha__alpha        CP-SAT              Stable              18.7676ms           18.7676ms           1.85308ms           0.0                 
+mqueens__n11        CP-SAT              Solved              1119.58ms           1119.58ms           261.182ms           5.0                 
+tents__tents_3      HiGHS               Stable              6.74875ms           6.37679ms           0.393541ms          0.0                 
+areas__3_3_3        CP-SAT              Stable              3.832ms             3.75521ms           0.20775ms           0.0                 
+nonogram__dom_08    HiGHS               Stable              98.7911ms           98.7911ms           9.48071ms           0.0                 
+solbat__sb_12_12_5_ CP-SAT              Stable              201.571ms           205.654ms           13.0515ms           0.0                 
+pentominoes__01     HiGHS               Stable              2273.05ms           2273.05ms           174.656ms           0.0                 
+queens__020         CP-SAT              Stable              40.0973ms           40.0973ms           1.17154ms           0.0                 
+solbat__sb_12_12_6_ SCIP                Stable              886.017ms           850.769ms           46.6327ms           0.0                 
+nonogram__dom_10    CP-SAT              Solved              347.478ms           211.433ms           140.423ms           0.0                 
+fillomino__01       SCIP                Stable              28.4353ms           25.103ms            3.62704ms           0.0                 
+fillomino__11       CP-SAT              Stable              30.6355ms           28.6588ms           3.53029ms           0.0                 
+kakuro__kakuro_6_6_ SCIP                Stable              2.91454ms           3.49783ms           0.610541ms          0.0                 
+latin-squares__07   CP-SAT              Stable              9.37442ms           8.40912ms           1.07642ms           0.0                 
+mqueens__n12        SCIP                Stable              29896.7ms           29896.7ms           241.273ms           7.0                 
+nmseq__040          HiGHS               Stable              634.24ms            634.24ms            38.4417ms           0.0                 
+latin-squares__10   HiGHS               Stable              41.4817ms           41.0983ms           2.00025ms           0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              1.34771ms           1.34771ms           0.587749ms          0.0                 
+areas__5_5_9        HiGHS               Stable              3.10988ms           3.14871ms           0.624667ms          0.0                 
+solbat__sb_12_12_5_ CP-SAT              Stable              356.739ms           363.584ms           23.5506ms           0.0                 
+magicseq__040       CP-SAT              Stable              24.2774ms           24.803ms            1.96025ms           0.0                 
+nonogram__dom_08    SCIP                Stable              168.699ms           165.77ms            5.72271ms           0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              145.924ms           93.8785ms           56.421ms            0.0                 
+kakuro__kakuro_8_8_ CP-SAT              Solved              3.61183ms           3.61183ms           1.08408ms           0.0                 
+QCP__qcp-25-264-9_e HiGHS               Stable              35700.1ms           35900.6ms           347.105ms           0.0                 
+nmseq__040          CP-SAT              Stable              114.876ms           119.518ms           8.32146ms           0.0                 
+amaze__2012-03-15   CP-SAT              Stable              121.522ms           125.336ms           5.13679ms           1429.0              
+nmseq__099          SCIP                Stable              45240.5ms           46043.6ms           880.983ms           0.0                 
+solbat__sb_12_12_5_ CP-SAT              Stable              143.93ms            143.93ms            7.74721ms           0.0                 
+quasigroup7__05     CP-SAT              Stable              9.73596ms           9.73596ms           0.347ms             0.0                 
+knights__08_10      HiGHS               Stable              198.757ms           203.454ms           6.434ms             0.0                 
+nonogram__dom_10    HiGHS               Stable              193.182ms           192.775ms           5.76587ms           0.0                 
+nmseq__099          CP-SAT              Stable              3348.92ms           3344.84ms           21.0025ms           0.0                 
+queens__004         HiGHS               Solved              4.60337ms           4.60337ms           1.01708ms           0.0                 
+amaze__amaze        SCIP                Stable              31.2203ms           30.1743ms           1.66775ms           12.0                
+fillomino__01       CP-SAT              Stable              16.4008ms           16.4008ms           1.53896ms           0.0                 
+nmseq__099          HiGHS               Stable              17887.1ms           17940.5ms           106.717ms           0.0                 
+latin-squares__07   SCIP                Solved              6.15621ms           7.65663ms           2.44925ms           0.0                 
+fillomino__16       HiGHS               Stable              557.024ms           547.151ms           10.0643ms           0.0                 
+kakuro__kakuro_8_8_ CP-SAT              Solved              1.05462ms           1.92979ms           1.07188ms           0.0                 
+QCP__qcp-20-187-0_e SCIP                Stable              5001.85ms           4919.04ms           89.1383ms           0.0                 
+nonogram__dom_06    SCIP                Stable              40.0957ms           45.9469ms           5.91221ms           0.0                 
+amaze__2012-04-27   CP-SAT              Stable              108.574ms           118.259ms           9.91275ms           466.0               
+QCP__qcp-10-67-0_ex HiGHS               Stable              418.715ms           418.715ms           23.0065ms           0.0                 
+solbat__sb_12_12_5_ HiGHS               Stable              6669.69ms           6619.72ms           62.5647ms           0.0                 
+quasigroup7__05     HiGHS               Stable              19.7346ms           20.4643ms           0.807084ms          0.0                 
+knights__08_12      HiGHS               Stable              273.787ms           268.077ms           9.44771ms           0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              4.25346ms           3.6045ms            0.953249ms          0.0                 
+nmseq__060          SCIP                Stable              4165.68ms           4065.43ms           182.613ms           0.0                 
+magicseq__040       HiGHS               Stable              289.058ms           289.058ms           20.4065ms           0.0                 
+knights__08_10      CP-SAT              Stable              24.3965ms           24.3965ms           1.25125ms           0.0                 
+solbat__sb_12_12_5_ HiGHS               Stable              1729.23ms           1714.77ms           53.8287ms           0.0                 
+fillomino__11       SCIP                Stable              387.121ms           382.894ms           11.002ms            0.0                 
+solbat__sb_12_12_6_ HiGHS               Stable              1433.85ms           1431.83ms           20.977ms            0.0                 
+pentominoes__01     CP-SAT              Stable              455.412ms           449.667ms           15.9277ms           0.0                 
+magicseq__010       SCIP                Stable              4.63912ms           4.94404ms           0.325541ms          0.0                 
+nmseq__060          HiGHS               Stable              2878.07ms           2878.07ms           93.3352ms           0.0                 
+quasigroup7__05     SCIP                Stable              10.5805ms           10.5805ms           0.55825ms           0.0                 
+mqueens__n11        SCIP                Stable              9914.42ms           9726.27ms           297.71ms            5.0                 
+tents__tents_3      SCIP                Stable              5.40787ms           5.68892ms           0.320208ms          0.0                 
+magicseq__020       CP-SAT              Solved              4.37758ms           5.05013ms           1.41783ms           0.0                 
+alpha__alpha        HiGHS               Stable              53.8158ms           54.2406ms           1.06942ms           0.0                 
+amaze__2012-04-27   SCIP                Stable              28961.4ms           28762.5ms           639.345ms           466.0               
+knights__08_04      SCIP                Solved              2.75592ms           2.75592ms           0.734875ms          0.0                 
+fillomino__20       SCIP                Stable              563.195ms           568.884ms           21.1607ms           0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.452292ms          0.309667ms          0.210959ms          0.0                 
+QCP__qcp-20-187-9_e HiGHS               Stable              3461.03ms           3461.03ms           67.2125ms           0.0                 
+latin-squares__10   SCIP                Stable              16.1247ms           16.4156ms           1.87413ms           0.0                 
+queens__004         SCIP                Stable              2.02188ms           2.16242ms           0.441417ms          0.0                 
+latin-squares__03   HiGHS               Stable              2.93104ms           2.93104ms           0.458209ms          0.0                 
+areas__3_3_3        HiGHS               Stable              6.25171ms           6.25171ms           0.625333ms          0.0                 
+fillomino__7x7_0    HiGHS               Stable              212106.0ms          212171.0ms          4787.38ms           0.0                 
+nmseq__020          CP-SAT              Stable              14.4775ms           14.7024ms           1.94208ms           0.0                 
+knights__08_12      CP-SAT              Stable              30.6481ms           33.6177ms           4.1695ms            0.0                 
+fillomino__20       CP-SAT              Stable              36.4226ms           40.656ms            6.17713ms           0.0                 
+latin-squares__15   HiGHS               Stable              3911.26ms           3911.26ms           89.3102ms           0.0                 
+mqueens__n11        HiGHS               Stable              8046.99ms           8036.19ms           246.346ms           5.0                 
+nonogram__dom_08    CP-SAT              Stable              93.1744ms           93.9218ms           1.08621ms           0.0                 
+magicseq__005       HiGHS               Solved              0.311ms             0.311ms             0.114958ms          0.0                 
+solbat__sb_12_12_5_ HiGHS               Stable              16679.8ms           16662.2ms           479.564ms           0.0                 
+latin-squares__12   HiGHS               Stable              543.697ms           543.697ms           6.26317ms           0.0                 
+queens__008         HiGHS               Stable              5.47713ms           5.49971ms           0.153208ms          0.0                 
+nonogram__non_micro SCIP                Solved              1.76767ms           1.93842ms           0.481291ms          0.0                 
+tents__tents_2      CP-SAT              Solved              1.96308ms           2.08504ms           0.821667ms          0.0                 
+amaze__2012-07-04   CP-SAT              Stable              156.805ms           160.39ms            3.80671ms           481.0               
+magicseq__030       CP-SAT              Stable              10.8547ms           11.7175ms           0.948749ms          0.0                 
+solbat__sb_12_12_5_ SCIP                Stable              1913.91ms           1913.91ms           95.9605ms           0.0                 
+fillomino__7x7_0    CP-SAT              Stable              607.619ms           636.27ms            31.1136ms           0.0                 
+amaze__2012-04-27   HiGHS               Stable              278097.0ms          278138.0ms          5261.15ms           466.0               
+fillomino__01       HiGHS               Stable              39.2628ms           38.5228ms           0.775749ms          0.0                 
+QCP__qcp-25-264-9_e CP-SAT              Solved              1149.5ms            1149.5ms            825.989ms           0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              2.28337ms           2.28337ms           1.07283ms           0.0                 
+tents__tents_1      CP-SAT              Solved              0.004625ms          0.004625ms          0.011583ms          0.0                 
+queens__004         CP-SAT              Stable              2.64446ms           2.64446ms           0.369667ms          0.0                 
+areas__5_5_9        CP-SAT              Stable              3.65187ms           3.49433ms           0.583333ms          0.0                 
+kakuro__kakuro_6_6_ HiGHS               Stable              1.14192ms           1.24158ms           0.166209ms          0.0                 
+latin-squares__10   CP-SAT              Stable              22.002ms            22.002ms            1.94512ms           0.0                 
+amaze__2012-03-15   HiGHS               Stable              79926.5ms           79481.8ms           1364.91ms           1429.0              
+knights__08_14      CP-SAT              Stable              37.455ms            39.0367ms           5.00454ms           0.0                 
+amaze__2012-07-27   CP-SAT              Stable              128.31ms            129.174ms           8.30163ms           899.0               
+nmseq__83           SCIP                Stable              18773.6ms           18773.6ms           1023.6ms            0.0                 
+nonogram__dom_12    HiGHS               Stable              288.733ms           293.098ms           30.0921ms           0.0                 
+QCP__qcp-20-187-0_e HiGHS               Stable              5932.36ms           5932.36ms           72.6177ms           0.0                 
+mqueens__n12        HiGHS               Stable              13776.1ms           13776.1ms           796.859ms           7.0                 
+nonogram__dom_06    CP-SAT              Stable              60.5813ms           60.5813ms           3.60975ms           0.0                 
+kakuro__kakuro_8_8_ HiGHS               Stable              2.726ms             2.75225ms           0.281708ms          0.0                 
+queens__050         HiGHS               Stable              3026.0ms            3026.0ms            87.3319ms           0.0                 
+magicseq__030       SCIP                Stable              179.927ms           185.308ms           17.9674ms           0.0                 
+nonogram__dom_12    SCIP                Stable              855.166ms           861.69ms            33.9293ms           0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Solved              2.52054ms           2.923ms             0.969958ms          0.0                 
+nmseq__83           CP-SAT              Stable              2022.65ms           2122.23ms           342.764ms           0.0                 
+amaze__amaze        CP-SAT              Stable              13.4319ms           13.4319ms           1.28171ms           12.0                
+knights__08_12      SCIP                Stable              382.257ms           382.257ms           53.7773ms           0.0                 
+QCP__qcp-15-120-0_e CP-SAT              Stable              23.0208ms           23.4962ms           2.07863ms           0.0                 
+amaze__amaze        HiGHS               Stable              12.196ms            12.5705ms           1.79192ms           12.0                
+magicseq__010       HiGHS               Solved              1.57325ms           1.71521ms           0.765583ms          0.0                 
+queens__008         SCIP                Solved              10.8283ms           11.1196ms           3.57963ms           0.0                 
+fillomino__11       HiGHS               Stable              365.445ms           373.031ms           41.4546ms           0.0                 
+latin-squares__12   CP-SAT              Stable              31.7585ms           35.4057ms           4.71525ms           0.0                 
+tents__tents_3      CP-SAT              Solved              4.34433ms           4.76267ms           1.234ms             0.0                 
+queens__050         CP-SAT              Stable              315.978ms           330.604ms           24.9254ms           0.0                 
+nonogram__dom_06    HiGHS               Stable              38.3947ms           38.3947ms           2.87904ms           0.0                 
+solbat__sb_12_12_5_ SCIP                Stable              6025.75ms           6173.7ms            377.337ms           0.0                 
+nonogram__non_micro HiGHS               Stable              4.36458ms           4.36458ms           0.338ms             0.0                 
+latin-squares__07   HiGHS               Stable              7.75771ms           8.547ms             1.42158ms           0.0                 
+knights__08_04      CP-SAT              Stable              3.00179ms           3.25804ms           0.341666ms          0.0                 
+fillomino__20       HiGHS               Stable              689.31ms            717.064ms           30.12ms             0.0                 
+nonogram__dom_10    SCIP                Stable              374.152ms           374.152ms           35.8698ms           0.0                 
+queens__020         HiGHS               Stable              118.688ms           117.584ms           4.68179ms           0.0                 
+magicseq__020       SCIP                Stable              39.5545ms           39.5545ms           4.13896ms           0.0                 
+kakuro__kakuro_6_6_ HiGHS               Solved              0.518542ms          0.518542ms          0.408875ms          0.0                 
+areas__3_3_3        SCIP                Stable              2.89529ms           3.00813ms           0.346458ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              1.74337ms           1.74337ms           0.508041ms          0.0                 
+magicseq__010       CP-SAT              Solved              2.52338ms           2.52338ms           1.16908ms           0.0                 
+tents__tents_1      SCIP                Solved              0.004ms             0.005125ms          0.007292ms          0.0                 
+solbat__sb_12_12_6_ SCIP                Stable              3253.29ms           3256.96ms           520.724ms           0.0                 
+knights__08_14      SCIP                Stable              400.027ms           419.949ms           70.0456ms           0.0                 
+amaze__2012-03-15   SCIP                Stable              142059.0ms          142059.0ms          3059.39ms           1429.0              
+kakuro__kakuro_6_6_ HiGHS               Stable              1.55963ms           1.64017ms           0.16325ms           0.0                 
+solbat__sb_12_12_6_ CP-SAT              Stable              80.4907ms           82.3042ms           5.12183ms           0.0                 
+QCP__qcp-15-120-0_e HiGHS               Stable              898.221ms           879.731ms           40.668ms            0.0                 
+pentominoes__01     SCIP                Stable              2186.15ms           2186.15ms           316.174ms           0.0                 
+solbat__sb_12_12_6_ HiGHS               Stable              383.839ms           391.697ms           9.39358ms           0.0                 
+latin-squares__12   SCIP                Stable              25.4762ms           25.4762ms           2.66033ms           0.0                 
+nmseq__020          SCIP                Stable              36.3462ms           36.241ms            2.65229ms           0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Stable              2.22725ms           2.40687ms           0.48475ms           0.0                 
+queens__008         CP-SAT              Stable              5.95167ms           5.95167ms           0.403958ms          0.0                 
+nmseq__83           HiGHS               Stable              9527.76ms           9527.76ms           644.86ms            0.0                 
+QCP__qcp-20-187-9_e SCIP                Stable              3746.69ms           3746.69ms           267.269ms           0.0                 
+alpha__alpha        SCIP                Stable              102.124ms           103.031ms           12.9221ms           0.0                 
+nonogram__non_micro CP-SAT              Stable              2.70417ms           2.70417ms           0.361374ms          0.0                 
+tents__tents_2      SCIP                Stable              1.21567ms           1.21567ms           0.083416ms          0.0                 
+areas__5_5_9        SCIP                Stable              5.58329ms           5.58329ms           0.461042ms          0.0                 
+solbat__sb_12_12_5_ SCIP                Stable              28672.1ms           28672.1ms           1523.48ms           0.0                 
+amaze__2012-07-04   SCIP                Stable              239322.0ms          239322.0ms          5591.0ms            481.0               
+quasigroup7__09     HiGHS               Stable              156247.0ms          156247.0ms          7027.22ms           0.0                 
+QCP__qcp-25-264-9_e SCIP                Stable              42375.9ms           42417.0ms           2283.41ms           0.0                 
+quasigroup7__09     SCIP                Stable              242700.0ms          242700.0ms          14942.8ms           0.0                 
+amaze__2012-07-27   SCIP                Stable              200707.0ms          200780.0ms          9121.64ms           899.0               
+
+Iteration 4 with 34 model/solver pairs remaining 2026-12-01T14:28:04.086441Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+latin-squares__03   CP-SAT              Solved              2.43913ms           1.68938ms           1.00654ms           0.0                 
+QCP__qcp-10-67-0_ex SCIP                Stable              14.0535ms           14.2874ms           0.61525ms           0.0                 
+knights__08_04      HiGHS               Solved              1.31146ms           1.56633ms           0.378499ms          0.0                 
+nmseq__020          HiGHS               Solved              30.5418ms           32.1714ms           10.4667ms           0.0                 
+magicseq__005       SCIP                Solved              3.68617ms           1.75496ms           2.22904ms           0.0                 
+tents__tents_2      HiGHS               Solved              1.54621ms           0.889417ms          0.862875ms          0.0                 
+latin-squares__03   SCIP                Stable              1.857ms             1.82937ms           0.226125ms          0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              2.69475ms           1.82817ms           1.34704ms           0.0                 
+queens__004         HiGHS               Stable              4.12158ms           4.21808ms           0.481791ms          0.0                 
+latin-squares__07   SCIP                Solved              7.95558ms           7.65663ms           1.79937ms           0.0                 
+kakuro__kakuro_8_8_ CP-SAT              Solved              4.78075ms           3.74275ms           1.16892ms           0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              6.01979ms           4.25346ms           2.41529ms           0.0                 
+magicseq__020       CP-SAT              Solved              6.82671ms           5.79542ms           2.44913ms           0.0                 
+knights__08_04      SCIP                Solved              4.60525ms           2.75592ms           2.0105ms            0.0                 
+kakuro__kakuro_8_8_ CP-SAT              Solved              2.48971ms           1.92979ms           1.43508ms           0.0                 
+magicseq__005       HiGHS               Solved              0.690333ms          0.311ms             0.383291ms          0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.937833ms          0.452292ms          0.628166ms          0.0                 
+nonogram__non_micro SCIP                Solved              2.23825ms           2.23825ms           0.481291ms          0.0                 
+tents__tents_2      CP-SAT              Solved              1.38633ms           1.96308ms           0.698709ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              1.90562ms           2.28337ms           1.32937ms           0.0                 
+tents__tents_1      CP-SAT              Solved              0.01925ms           0.014417ms          0.014625ms          0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Solved              1.82729ms           2.52054ms           1.09571ms           0.0                 
+magicseq__010       HiGHS               Solved              1.99167ms           1.71521ms           0.418417ms          0.0                 
+queens__008         SCIP                Stable              13.0005ms           11.1196ms           2.17217ms           0.0                 
+tents__tents_3      CP-SAT              Solved              3.749ms             4.34433ms           1.82933ms           0.0                 
+kakuro__kakuro_6_6_ HiGHS               Solved              0.916958ms          0.518542ms          0.44975ms           0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              1.96183ms           1.74337ms           0.370999ms          0.0                 
+magicseq__010       CP-SAT              Stable              2.85442ms           2.62171ms           0.331042ms          0.0                 
+tents__tents_1      SCIP                Solved              0.016458ms          0.005125ms          0.012458ms          0.0                 
+QCP__qcp-20-187-9_e CP-SAT              Solved              53.7518ms           86.7914ms           58.4079ms           0.0                 
+nonogram__dom_10    CP-SAT              Solved              287.822ms           287.822ms           140.423ms           0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              138.431ms           138.431ms           52.0455ms           0.0                 
+mqueens__n11        CP-SAT              Stable              987.705ms           1097.48ms           131.88ms            5.0                 
+QCP__qcp-25-264-9_e CP-SAT              Solved              592.595ms           710.431ms           556.903ms           0.0                 
+
+Iteration 5 with 28 model/solver pairs remaining 2026-12-01T14:28:16.572407Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+tents__tents_2      HiGHS               Solved              0.492333ms          0.683333ms          1.05388ms           0.0                 
+knights__08_04      HiGHS               Solved              2.04937ms           1.56633ms           0.737916ms          0.0                 
+magicseq__005       SCIP                Solved              1.78704ms           1.78704ms           1.93121ms           0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              1.82417ms           1.82417ms           1.34704ms           0.0                 
+latin-squares__03   CP-SAT              Solved              2.77129ms           2.43913ms           1.33871ms           0.0                 
+kakuro__kakuro_8_8_ CP-SAT              Solved              4.57308ms           4.57308ms           1.16892ms           0.0                 
+kakuro__kakuro_8_8_ CP-SAT              Solved              2.53896ms           2.48971ms           1.48433ms           0.0                 
+latin-squares__07   SCIP                Solved              9.26763ms           7.95558ms           3.11142ms           0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              5.54725ms           5.54725ms           1.76633ms           0.0                 
+knights__08_04      SCIP                Solved              4.05696ms           4.05696ms           1.84933ms           0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.394292ms          0.452292ms          0.543541ms          0.0                 
+magicseq__005       HiGHS               Solved              0.629375ms          0.629375ms          0.379333ms          0.0                 
+magicseq__020       CP-SAT              Solved              5.96762ms           5.96762ms           2.44913ms           0.0                 
+nmseq__020          HiGHS               Solved              37.2897ms           32.1714ms           6.74792ms           0.0                 
+nonogram__non_micro SCIP                Solved              2.71687ms           2.23825ms           0.949208ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              2.57975ms           2.28337ms           0.674125ms          0.0                 
+tents__tents_1      CP-SAT              Solved              0.009375ms          0.009375ms          0.014625ms          0.0                 
+tents__tents_2      CP-SAT              Solved              2.44912ms           1.96308ms           1.06279ms           0.0                 
+magicseq__010       HiGHS               Solved              2.82875ms           1.99167ms           1.2555ms            0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Solved              1.65725ms           1.82729ms           0.863292ms          0.0                 
+kakuro__kakuro_6_6_ HiGHS               Solved              0.711459ms          0.711459ms          0.398416ms          0.0                 
+tents__tents_3      CP-SAT              Solved              4.87375ms           4.34433ms           1.12475ms           0.0                 
+tents__tents_1      SCIP                Solved              0.012916ms          0.012916ms          0.012458ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              2.486ms             1.96183ms           0.742625ms          0.0                 
+QCP__qcp-20-187-9_e CP-SAT              Solved              73.382ms            73.382ms            58.4079ms           0.0                 
+nonogram__dom_10    CP-SAT              Solved              204.873ms           287.822ms           142.605ms           0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              178.72ms            145.924ms           40.2887ms           0.0                 
+QCP__qcp-25-264-9_e CP-SAT              Solved              902.854ms           902.854ms           556.903ms           0.0                 
+
+Iteration 6 with 28 model/solver pairs remaining 2026-12-01T14:28:24.914793Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+tents__tents_2      HiGHS               Solved              0.975125ms          0.975125ms          1.05388ms           0.0                 
+magicseq__005       SCIP                Solved              1.85004ms           1.85004ms           1.89913ms           0.0                 
+knights__08_04      HiGHS               Solved              1.94158ms           1.94158ms           0.737916ms          0.0                 
+latin-squares__03   CP-SAT              Stable              2.47538ms           2.47538ms           0.332167ms          0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              1.64692ms           1.82417ms           1.04783ms           0.0                 
+kakuro__kakuro_8_8_ CP-SAT              Stable              3.96475ms           4.57308ms           0.816ms             0.0                 
+latin-squares__07   SCIP                Solved              6.49258ms           7.95558ms           2.77504ms           0.0                 
+kakuro__kakuro_8_8_ CP-SAT              Stable              2.1535ms            2.48971ms           0.385458ms          0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              3.72279ms           5.54725ms           2.297ms             0.0                 
+magicseq__020       CP-SAT              Solved              5.30392ms           5.96762ms           1.52279ms           0.0                 
+knights__08_04      SCIP                Solved              3.02229ms           4.05696ms           1.58296ms           0.0                 
+magicseq__005       HiGHS               Solved              0.330334ms          0.629375ms          0.359999ms          0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.35675ms           0.394292ms          0.581083ms          0.0                 
+nonogram__non_micro SCIP                Stable              2.25379ms           2.25379ms           0.478625ms          0.0                 
+tents__tents_2      CP-SAT              Solved              2.39217ms           2.39217ms           1.06279ms           0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              1.84775ms           1.90562ms           0.732ms             0.0                 
+tents__tents_1      CP-SAT              Solved              0.007833ms          0.009375ms          0.011417ms          0.0                 
+nmseq__020          HiGHS               Stable              34.0965ms           34.0965ms           6.74792ms           0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Solved              2.63362ms           1.82729ms           0.976375ms          0.0                 
+magicseq__010       HiGHS               Solved              2.451ms             2.451ms             0.837083ms          0.0                 
+kakuro__kakuro_6_6_ HiGHS               Solved              0.601291ms          0.711459ms          0.315667ms          0.0                 
+tents__tents_3      CP-SAT              Solved              4.73696ms           4.73696ms           1.12475ms           0.0                 
+tents__tents_1      SCIP                Solved              0.00575ms           0.012916ms          0.010708ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              2.9655ms            2.486ms             1.00367ms           0.0                 
+QCP__qcp-20-187-9_e CP-SAT              Solved              82.11ms             73.382ms            28.3582ms           0.0                 
+nonogram__dom_10    CP-SAT              Solved              211.646ms           211.646ms           82.9491ms           0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              146.195ms           146.195ms           40.2887ms           0.0                 
+QCP__qcp-25-264-9_e CP-SAT              Solved              613.603ms           613.603ms           310.259ms           0.0                 
+
+Iteration 7 with 23 model/solver pairs remaining 2026-12-01T14:28:40.963079Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+magicseq__005       SCIP                Stable              1.79388ms           1.79388ms           0.062999ms          0.0                 
+tents__tents_2      HiGHS               Solved              0.70425ms           0.70425ms           0.482792ms          0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              1.40208ms           1.64692ms           0.422083ms          0.0                 
+knights__08_04      HiGHS               Solved              1.37204ms           1.94158ms           0.677333ms          0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              4.19325ms           4.19325ms           1.82446ms           0.0                 
+magicseq__020       CP-SAT              Stable              5.02408ms           5.30392ms           0.943542ms          0.0                 
+knights__08_04      SCIP                Solved              3.68538ms           3.68538ms           1.03467ms           0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.18075ms           0.35675ms           0.213542ms          0.0                 
+latin-squares__07   SCIP                Solved              8.77075ms           8.77075ms           2.77504ms           0.0                 
+magicseq__005       HiGHS               Solved              0.682375ms          0.629375ms          0.352041ms          0.0                 
+tents__tents_2      CP-SAT              Stable              2.27796ms           2.39217ms           0.171166ms          0.0                 
+tents__tents_1      CP-SAT              Solved              0.004291ms          0.007833ms          0.005084ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              2.26963ms           2.26963ms           0.732ms             0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Solved              2.57613ms           2.57613ms           0.976375ms          0.0                 
+magicseq__010       HiGHS               Solved              2.22054ms           2.451ms             0.608208ms          0.0                 
+kakuro__kakuro_6_6_ HiGHS               Stable              0.58825ms           0.601291ms          0.123209ms          0.0                 
+tents__tents_3      CP-SAT              Solved              3.35308ms           4.73696ms           1.52067ms           0.0                 
+tents__tents_1      SCIP                Solved              0.00425ms           0.00575ms           0.008666ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              2.15025ms           2.486ms             0.81525ms           0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              121.516ms           146.195ms           57.2044ms           0.0                 
+QCP__qcp-20-187-9_e CP-SAT              Stable              70.9815ms           73.382ms            11.1285ms           0.0                 
+QCP__qcp-25-264-9_e CP-SAT              Solved              655.459ms           655.459ms           289.251ms           0.0                 
+nonogram__dom_10    CP-SAT              Stable              210.812ms           210.812ms           6.773ms             0.0                 
+
+Iteration 8 with 17 model/solver pairs remaining 2026-12-01T14:28:44.861289Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+tents__tents_2      HiGHS               Solved              0.690167ms          0.70425ms           0.284958ms          0.0                 
+knights__08_04      HiGHS               Solved              1.72933ms           1.72933ms           0.569541ms          0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              1.77092ms           1.64692ms           0.368834ms          0.0                 
+magicseq__005       HiGHS               Solved              0.437792ms          0.437792ms          0.352041ms          0.0                 
+knights__08_04      SCIP                Stable              3.28563ms           3.28563ms           0.663083ms          0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              4.77158ms           4.19325ms           1.04879ms           0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.503625ms          0.35675ms           0.322875ms          0.0                 
+tents__tents_1      CP-SAT              Solved              0.005916ms          0.005916ms          0.003542ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              1.52679ms           1.84775ms           0.742833ms          0.0                 
+latin-squares__07   SCIP                Solved              7.02333ms           7.02333ms           2.27817ms           0.0                 
+magicseq__010       HiGHS               Stable              2.21488ms           2.22054ms           0.236125ms          0.0                 
+tents__tents_1      SCIP                Solved              0.005584ms          0.005584ms          0.0015ms            0.0                 
+kakuro__kakuro_6_6_ CP-SAT              Stable              2.70204ms           2.63362ms           0.125916ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              1.97513ms           2.15025ms           0.990375ms          0.0                 
+tents__tents_3      CP-SAT              Solved              4.56283ms           4.56283ms           1.38388ms           0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              159.647ms           146.195ms           38.1318ms           0.0                 
+QCP__qcp-25-264-9_e CP-SAT              Stable              611.835ms           613.603ms           43.6238ms           0.0                 
+
+Iteration 9 with 13 model/solver pairs remaining 2026-12-01T14:28:51.045295Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+tents__tents_2      HiGHS               Stable              0.673458ms          0.690167ms          0.030792ms          0.0                 
+knights__08_04      HiGHS               Solved              2.02375ms           1.72933ms           0.651708ms          0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.516542ms          0.503625ms          0.335792ms          0.0                 
+magicseq__005       HiGHS               Solved              0.469583ms          0.469583ms          0.244583ms          0.0                 
+kakuro__kakuro_8_8_ SCIP                Stable              4.94571ms           4.77158ms           0.752458ms          0.0                 
+tents__tents_1      CP-SAT              Solved              0.003834ms          0.004291ms          0.002082ms          0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              1.495ms             1.495ms             0.368834ms          0.0                 
+tents__tents_1      SCIP                Solved              0.003125ms          0.00425ms           0.002459ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              2.25354ms           2.25354ms           0.742833ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Stable              2.11146ms           2.11146ms           0.175125ms          0.0                 
+tents__tents_3      CP-SAT              Solved              4.56171ms           4.56171ms           1.20975ms           0.0                 
+latin-squares__07   SCIP                Solved              6.51654ms           7.02333ms           2.25421ms           0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              165.636ms           159.647ms           44.1204ms           0.0                 
+
+Iteration 10 with 10 model/solver pairs remaining 2026-12-01T14:28:52.136283Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+magicseq__005       HiGHS               Solved              0.217917ms          0.437792ms          0.251666ms          0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.719041ms          0.516542ms          0.215416ms          0.0                 
+tents__tents_1      CP-SAT              Solved              0.004167ms          0.004167ms          0.002082ms          0.0                 
+knights__08_04      HiGHS               Stable              1.73629ms           1.73629ms           0.294416ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Solved              1.82746ms           1.82746ms           0.72675ms           0.0                 
+tents__tents_1      SCIP                Solved              0.005917ms          0.005584ms          0.002792ms          0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              1.37825ms           1.495ms             0.392667ms          0.0                 
+latin-squares__07   SCIP                Stable              6.65033ms           6.65033ms           0.506792ms          0.0                 
+tents__tents_3      CP-SAT              Stable              4.71054ms           4.56283ms           0.148834ms          0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              88.3374ms           159.647ms           77.2986ms           0.0                 
+
+Iteration 11 with 7 model/solver pairs remaining 2026-12-01T14:28:57.545138Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+tents__tents_1      CP-SAT              Solved              0.003042ms          0.003834ms          0.001125ms          0.0                 
+tents__tents_1      SCIP                Solved              0.003792ms          0.003792ms          0.002792ms          0.0                 
+magicseq__005       HiGHS               Solved              0.220791ms          0.220791ms          0.251666ms          0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.275917ms          0.516542ms          0.443124ms          0.0                 
+kakuro__kakuro_6_6_ SCIP                Stable              2.19512ms           2.19512ms           0.426084ms          0.0                 
+kakuro__kakuro_8_8_ SCIP                Solved              1.19175ms           1.37825ms           0.30325ms           0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              165.326ms           165.326ms           77.2986ms           0.0                 
+
+Iteration 12 with 6 model/solver pairs remaining 2026-12-01T14:28:58.443134Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+tents__tents_1      SCIP                Solved              0.002875ms          0.003792ms          0.003042ms          0.0                 
+tents__tents_1      CP-SAT              Solved              0.004209ms          0.004167ms          0.001167ms          0.0                 
+magicseq__005       HiGHS               Solved              0.291042ms          0.220791ms          0.073125ms          0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.435791ms          0.435791ms          0.443124ms          0.0                 
+kakuro__kakuro_8_8_ SCIP                Stable              1.212ms             1.212ms             0.1865ms            0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              116.601ms           116.601ms           76.9888ms           0.0                 
+
+Iteration 13 with 5 model/solver pairs remaining 2026-12-01T14:28:59.465839Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+tents__tents_1      SCIP                Solved              0.003709ms          0.003709ms          9.17E-4ms           0.0                 
+tents__tents_1      CP-SAT              Solved              0.003208ms          0.003208ms          0.001167ms          0.0                 
+magicseq__005       HiGHS               Solved              0.329416ms          0.291042ms          0.108625ms          0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.280292ms          0.280292ms          0.159874ms          0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              80.566ms            116.601ms           84.7602ms           0.0                 
+
+Iteration 14 with 5 model/solver pairs remaining 2026-12-01T14:29:00.381478Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+tents__tents_1      SCIP                Solved              0.003375ms          0.003375ms          8.34E-4ms           0.0                 
+tents__tents_1      CP-SAT              Solved              0.003166ms          0.003208ms          0.001043ms          0.0                 
+magicseq__005       HiGHS               Stable              0.2985ms            0.2985ms            0.038374ms          0.0                 
+kakuro__kakuro_8_8_ HiGHS               Solved              0.303917ms          0.303917ms          0.155499ms          0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Solved              79.4487ms           80.566ms            37.1522ms           0.0                 
+
+Iteration 15 with 4 model/solver pairs remaining 2026-12-01T14:29:00.628692Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+tents__tents_1      SCIP                Stable              0.003166ms          0.003375ms          5.43E-4ms           0.0                 
+tents__tents_1      CP-SAT              Solved              0.004916ms          0.003208ms          0.00175ms           0.0                 
+kakuro__kakuro_8_8_ HiGHS               Stable              0.332584ms          0.303917ms          0.052292ms          0.0                 
+QCP__qcp-20-187-0_e CP-SAT              Stable              79.6792ms           79.6792ms           1.11729ms           0.0                 
+
+Iteration 16 with 1 model/solver pairs remaining 2026-12-01T14:29:02.563993Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+tents__tents_1      CP-SAT              Solved              0.003167ms          0.003167ms          0.00175ms           0.0                 
+
+Iteration 17 with 1 model/solver pairs remaining 2026-12-01T14:29:02.564934Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+tents__tents_1      CP-SAT              Solved              0.003208ms          0.003208ms          0.001749ms          0.0                 
+
+Iteration 18 with 1 model/solver pairs remaining 2026-12-01T14:29:02.565719Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+tents__tents_1      CP-SAT              Stable              0.003083ms          0.003167ms          1.25E-4ms           0.0                 
+
+Final Results
+Model               Solver              Status              Time                
+================================================================================
+QCP__qcp-10-67-0_ex CP-SAT              OPTIMAL             9.66729ms           
+QCP__qcp-10-67-0_ex HiGHS               OPTIMAL             418.715ms           
+QCP__qcp-10-67-0_ex SCIP                OPTIMAL             14.2874ms           
+QCP__qcp-15-120-0_e CP-SAT              OPTIMAL             23.4962ms           
+QCP__qcp-15-120-0_e HiGHS               OPTIMAL             879.731ms           
+QCP__qcp-15-120-0_e SCIP                OPTIMAL             76.8153ms           
+QCP__qcp-20-187-0_e CP-SAT              OPTIMAL             79.6792ms           
+QCP__qcp-20-187-0_e HiGHS               OPTIMAL             5932.36ms           
+QCP__qcp-20-187-0_e SCIP                OPTIMAL             4919.04ms           
+QCP__qcp-20-187-9_e CP-SAT              OPTIMAL             73.382ms            
+QCP__qcp-20-187-9_e HiGHS               OPTIMAL             3461.03ms           
+QCP__qcp-20-187-9_e SCIP                OPTIMAL             3746.69ms           
+QCP__qcp-25-264-9_e CP-SAT              OPTIMAL             613.603ms           
+QCP__qcp-25-264-9_e HiGHS               OPTIMAL             35900.6ms           
+QCP__qcp-25-264-9_e SCIP                OPTIMAL             42417.0ms           
+alpha__alpha        CP-SAT              OPTIMAL             18.7676ms           
+alpha__alpha        HiGHS               OPTIMAL             54.2406ms           
+alpha__alpha        SCIP                OPTIMAL             103.031ms           
+amaze__2012-03-15   CP-SAT              OPTIMAL             125.336ms           
+amaze__2012-03-15   HiGHS               OPTIMAL             79481.8ms           
+amaze__2012-03-15   SCIP                OPTIMAL             142059.0ms          
+amaze__2012-04-27   CP-SAT              OPTIMAL             118.259ms           
+amaze__2012-04-27   HiGHS               OPTIMAL             278138.0ms          
+amaze__2012-04-27   SCIP                OPTIMAL             28762.5ms           
+amaze__2012-07-04   CP-SAT              OPTIMAL             160.39ms            
+amaze__2012-07-04   HiGHS               TIMEOUT             
+amaze__2012-07-04   SCIP                OPTIMAL             239322.0ms          
+amaze__2012-07-27   CP-SAT              OPTIMAL             129.174ms           
+amaze__2012-07-27   HiGHS               TIMEOUT             
+amaze__2012-07-27   SCIP                OPTIMAL             200780.0ms          
+amaze__amaze        CP-SAT              OPTIMAL             13.4319ms           
+amaze__amaze        HiGHS               OPTIMAL             12.5705ms           
+amaze__amaze        SCIP                OPTIMAL             30.1743ms           
+areas__3_3_3        CP-SAT              OPTIMAL             3.75521ms           
+areas__3_3_3        HiGHS               OPTIMAL             6.25171ms           
+areas__3_3_3        SCIP                OPTIMAL             3.00813ms           
+areas__5_5_9        CP-SAT              OPTIMAL             3.49433ms           
+areas__5_5_9        HiGHS               OPTIMAL             3.14871ms           
+areas__5_5_9        SCIP                OPTIMAL             5.58329ms           
+fillomino__01       CP-SAT              OPTIMAL             16.4008ms           
+fillomino__01       HiGHS               OPTIMAL             38.5228ms           
+fillomino__01       SCIP                OPTIMAL             25.103ms            
+fillomino__11       CP-SAT              OPTIMAL             28.6588ms           
+fillomino__11       HiGHS               OPTIMAL             373.031ms           
+fillomino__11       SCIP                OPTIMAL             382.894ms           
+fillomino__16       CP-SAT              OPTIMAL             24.3358ms           
+fillomino__16       HiGHS               OPTIMAL             547.151ms           
+fillomino__16       SCIP                OPTIMAL             438.979ms           
+fillomino__20       CP-SAT              OPTIMAL             40.656ms            
+fillomino__20       HiGHS               OPTIMAL             717.064ms           
+fillomino__20       SCIP                OPTIMAL             568.884ms           
+fillomino__7x7_0    CP-SAT              OPTIMAL             636.27ms            
+fillomino__7x7_0    HiGHS               OPTIMAL             212171.0ms          
+fillomino__7x7_0    SCIP                TIMEOUT             
+kakuro__kakuro_6_6_ CP-SAT              OPTIMAL             2.63362ms           
+kakuro__kakuro_6_6_ HiGHS               OPTIMAL             1.24158ms           
+kakuro__kakuro_6_6_ SCIP                OPTIMAL             2.11146ms           
+kakuro__kakuro_6_6_ CP-SAT              OPTIMAL             2.40687ms           
+kakuro__kakuro_6_6_ HiGHS               OPTIMAL             0.601291ms          
+kakuro__kakuro_6_6_ SCIP                OPTIMAL             2.19512ms           
+kakuro__kakuro_6_6_ CP-SAT              OPTIMAL             3.45667ms           
+kakuro__kakuro_6_6_ HiGHS               OPTIMAL             1.64017ms           
+kakuro__kakuro_6_6_ SCIP                OPTIMAL             3.49783ms           
+kakuro__kakuro_8_8_ CP-SAT              OPTIMAL             2.48971ms           
+kakuro__kakuro_8_8_ HiGHS               OPTIMAL             0.303917ms          
+kakuro__kakuro_8_8_ SCIP                OPTIMAL             1.212ms             
+kakuro__kakuro_8_8_ CP-SAT              OPTIMAL             4.57308ms           
+kakuro__kakuro_8_8_ HiGHS               OPTIMAL             2.75225ms           
+kakuro__kakuro_8_8_ SCIP                OPTIMAL             4.77158ms           
+knights__08_04      CP-SAT              OPTIMAL             3.25804ms           
+knights__08_04      HiGHS               OPTIMAL             1.73629ms           
+knights__08_04      SCIP                OPTIMAL             3.28563ms           
+knights__08_10      CP-SAT              OPTIMAL             24.3965ms           
+knights__08_10      HiGHS               OPTIMAL             203.454ms           
+knights__08_10      SCIP                OPTIMAL             265.572ms           
+knights__08_12      CP-SAT              OPTIMAL             33.6177ms           
+knights__08_12      HiGHS               OPTIMAL             268.077ms           
+knights__08_12      SCIP                OPTIMAL             382.257ms           
+knights__08_14      CP-SAT              OPTIMAL             39.0367ms           
+knights__08_14      HiGHS               OPTIMAL             379.431ms           
+knights__08_14      SCIP                OPTIMAL             419.949ms           
+latin-squares__03   CP-SAT              OPTIMAL             2.47538ms           
+latin-squares__03   HiGHS               OPTIMAL             2.93104ms           
+latin-squares__03   SCIP                OPTIMAL             1.82937ms           
+latin-squares__07   CP-SAT              OPTIMAL             8.40912ms           
+latin-squares__07   HiGHS               OPTIMAL             8.547ms             
+latin-squares__07   SCIP                OPTIMAL             6.65033ms           
+latin-squares__10   CP-SAT              OPTIMAL             22.002ms            
+latin-squares__10   HiGHS               OPTIMAL             41.0983ms           
+latin-squares__10   SCIP                OPTIMAL             16.4156ms           
+latin-squares__12   CP-SAT              OPTIMAL             35.4057ms           
+latin-squares__12   HiGHS               OPTIMAL             543.697ms           
+latin-squares__12   SCIP                OPTIMAL             25.4762ms           
+latin-squares__15   CP-SAT              OPTIMAL             67.8715ms           
+latin-squares__15   HiGHS               OPTIMAL             3911.26ms           
+latin-squares__15   SCIP                OPTIMAL             1003.9ms            
+magicseq__005       CP-SAT              OPTIMAL             2.12117ms           
+magicseq__005       HiGHS               OPTIMAL             0.2985ms            
+magicseq__005       SCIP                OPTIMAL             1.79388ms           
+magicseq__010       CP-SAT              OPTIMAL             2.62171ms           
+magicseq__010       HiGHS               OPTIMAL             2.22054ms           
+magicseq__010       SCIP                OPTIMAL             4.94404ms           
+magicseq__020       CP-SAT              OPTIMAL             5.30392ms           
+magicseq__020       HiGHS               OPTIMAL             19.8739ms           
+magicseq__020       SCIP                OPTIMAL             39.5545ms           
+magicseq__030       CP-SAT              OPTIMAL             11.7175ms           
+magicseq__030       HiGHS               OPTIMAL             86.4096ms           
+magicseq__030       SCIP                OPTIMAL             185.308ms           
+magicseq__040       CP-SAT              OPTIMAL             24.803ms            
+magicseq__040       HiGHS               OPTIMAL             289.058ms           
+magicseq__040       SCIP                OPTIMAL             752.306ms           
+mqueens__n11        CP-SAT              OPTIMAL             1097.48ms           
+mqueens__n11        HiGHS               OPTIMAL             8036.19ms           
+mqueens__n11        SCIP                OPTIMAL             9726.27ms           
+mqueens__n12        CP-SAT              OPTIMAL             11769.1ms           
+mqueens__n12        HiGHS               OPTIMAL             13776.1ms           
+mqueens__n12        SCIP                OPTIMAL             29896.7ms           
+nmseq__020          CP-SAT              OPTIMAL             14.7024ms           
+nmseq__020          HiGHS               OPTIMAL             34.0965ms           
+nmseq__020          SCIP                OPTIMAL             36.241ms            
+nmseq__040          CP-SAT              OPTIMAL             119.518ms           
+nmseq__040          HiGHS               OPTIMAL             634.24ms            
+nmseq__040          SCIP                OPTIMAL             755.197ms           
+nmseq__060          CP-SAT              OPTIMAL             462.938ms           
+nmseq__060          HiGHS               OPTIMAL             2878.07ms           
+nmseq__060          SCIP                OPTIMAL             4065.43ms           
+nmseq__099          CP-SAT              OPTIMAL             3344.84ms           
+nmseq__099          HiGHS               OPTIMAL             17940.5ms           
+nmseq__099          SCIP                OPTIMAL             46043.6ms           
+nmseq__83           CP-SAT              OPTIMAL             2122.23ms           
+nmseq__83           HiGHS               OPTIMAL             9527.76ms           
+nmseq__83           SCIP                OPTIMAL             18773.6ms           
+nonogram__dom_06    CP-SAT              OPTIMAL             60.5813ms           
+nonogram__dom_06    HiGHS               OPTIMAL             38.3947ms           
+nonogram__dom_06    SCIP                OPTIMAL             45.9469ms           
+nonogram__dom_08    CP-SAT              OPTIMAL             93.9218ms           
+nonogram__dom_08    HiGHS               OPTIMAL             98.7911ms           
+nonogram__dom_08    SCIP                OPTIMAL             165.77ms            
+nonogram__dom_10    CP-SAT              OPTIMAL             210.812ms           
+nonogram__dom_10    HiGHS               OPTIMAL             192.775ms           
+nonogram__dom_10    SCIP                OPTIMAL             374.152ms           
+nonogram__dom_12    CP-SAT              OPTIMAL             318.903ms           
+nonogram__dom_12    HiGHS               OPTIMAL             293.098ms           
+nonogram__dom_12    SCIP                OPTIMAL             861.69ms            
+nonogram__non_micro CP-SAT              OPTIMAL             2.70417ms           
+nonogram__non_micro HiGHS               OPTIMAL             4.36458ms           
+nonogram__non_micro SCIP                OPTIMAL             2.25379ms           
+pentominoes__01     CP-SAT              OPTIMAL             449.667ms           
+pentominoes__01     HiGHS               OPTIMAL             2273.05ms           
+pentominoes__01     SCIP                OPTIMAL             2186.15ms           
+quasigroup7__05     CP-SAT              OPTIMAL             9.73596ms           
+quasigroup7__05     HiGHS               OPTIMAL             20.4643ms           
+quasigroup7__05     SCIP                OPTIMAL             10.5805ms           
+quasigroup7__09     CP-SAT              OPTIMAL             142.908ms           
+quasigroup7__09     HiGHS               OPTIMAL             156247.0ms          
+quasigroup7__09     SCIP                OPTIMAL             242700.0ms          
+quasigroup7__12     CP-SAT              TIMEOUT             
+quasigroup7__12     HiGHS               TIMEOUT             
+quasigroup7__12     SCIP                TIMEOUT             
+queens__004         CP-SAT              OPTIMAL             2.64446ms           
+queens__004         HiGHS               OPTIMAL             4.21808ms           
+queens__004         SCIP                OPTIMAL             2.16242ms           
+queens__008         CP-SAT              OPTIMAL             5.95167ms           
+queens__008         HiGHS               OPTIMAL             5.49971ms           
+queens__008         SCIP                OPTIMAL             11.1196ms           
+queens__020         CP-SAT              OPTIMAL             40.0973ms           
+queens__020         HiGHS               OPTIMAL             117.584ms           
+queens__020         SCIP                OPTIMAL             257.617ms           
+queens__050         CP-SAT              OPTIMAL             330.604ms           
+queens__050         HiGHS               OPTIMAL             3026.0ms            
+queens__050         SCIP                TIMEOUT             
+solbat__sb_12_12_5_ CP-SAT              OPTIMAL             143.93ms            
+solbat__sb_12_12_5_ HiGHS               OPTIMAL             1714.77ms           
+solbat__sb_12_12_5_ SCIP                OPTIMAL             1913.91ms           
+solbat__sb_12_12_5_ CP-SAT              OPTIMAL             363.584ms           
+solbat__sb_12_12_5_ HiGHS               OPTIMAL             6619.72ms           
+solbat__sb_12_12_5_ SCIP                OPTIMAL             28672.1ms           
+solbat__sb_12_12_5_ CP-SAT              OPTIMAL             205.654ms           
+solbat__sb_12_12_5_ HiGHS               OPTIMAL             16662.2ms           
+solbat__sb_12_12_5_ SCIP                OPTIMAL             6173.7ms            
+solbat__sb_12_12_6_ CP-SAT              OPTIMAL             146.22ms            
+solbat__sb_12_12_6_ HiGHS               OPTIMAL             1431.83ms           
+solbat__sb_12_12_6_ SCIP                OPTIMAL             3256.96ms           
+solbat__sb_12_12_6_ CP-SAT              OPTIMAL             82.3042ms           
+solbat__sb_12_12_6_ HiGHS               OPTIMAL             391.697ms           
+solbat__sb_12_12_6_ SCIP                OPTIMAL             850.769ms           
+tents__tents_1      CP-SAT              DISTINCT            0.003167ms          
+tents__tents_1      HiGHS               DISTINCT            0.020166ms          
+tents__tents_1      SCIP                DISTINCT            0.003375ms          
+tents__tents_2      CP-SAT              OPTIMAL             2.39217ms           
+tents__tents_2      HiGHS               OPTIMAL             0.690167ms          
+tents__tents_2      SCIP                OPTIMAL             1.21567ms           
+tents__tents_3      CP-SAT              OPTIMAL             4.56283ms           
+tents__tents_3      HiGHS               OPTIMAL             6.37679ms           
+tents__tents_3      SCIP                OPTIMAL             5.68892ms           
+
+Models Solved
+Solver              Solved / Total      Share               
+============================================================
+CP-SAT              64 / 65             98%                 
+HiGHS               62 / 65             95%                 
+SCIP                62 / 65             95%                 

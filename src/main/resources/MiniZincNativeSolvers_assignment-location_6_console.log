@@ -1,0 +1,613 @@
+
+Environment: 12GB/18threads aarch64 [48GB/18threads, 2MB/18threads, 256kB/1thread, 64kB/1thread]
+Workers: 6, threads per worker: 3, max heap per worker: 6144m
+Models: 42 of 42 within size limits (0 not shipped), solvers: 3
+
+
+Reference values for 7 models without an expected value 2026-12-01T11:43:08.740852Z
+Model               Solver              Status              Value               
+--------------------------------------------------------------------------------
+city-position__city CPLEX               Reference           10477.0             
+depot-placement__ul SCIP                Reference           2886.0              
+celar__CELAR7-SUB3  SCIP                TIMEOUT             
+depot-placement__ul SCIP                TIMEOUT             
+celar__CELAR6-SUB3  SCIP                TIMEOUT             
+celar__CELAR6-SUB4  SCIP                TIMEOUT             
+celar__CELAR6-SUB2  SCIP                TIMEOUT             
+
+Iteration 1 with 126 model/solver pairs remaining 2026-12-01T11:48:27.666265Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+photo__photo1       CP-SAT              Solved              49.3501ms           49.3501ms           0.0ms               10.0                
+table-layout__en-12 CP-SAT              Solved              44.6439ms           44.6439ms           0.0ms               2970.0              
+hrc__exp1-1-5670    HiGHS               Solved              812.677ms           812.677ms           0.0ms               2.0                 
+mapping__ring_2     SCIP                Solved              2273.98ms           2273.98ms           0.0ms               1940.0              
+radiation__01       CP-SAT              Solved              22.97ms             22.97ms             0.0ms               370.0               
+depot-placement__at CP-SAT              Solved              6819.61ms           6819.61ms           0.0ms               13995.0             
+fast-food__ff32     SCIP                Solved              8.40575ms           8.40575ms           0.0ms               5708.0              
+radiation__07       HiGHS               Solved              398.213ms           398.213ms           0.0ms               487.0               
+photo__photo1       HiGHS               Solved              2729.43ms           2729.43ms           0.0ms               10.0                
+celar__CELAR6-SUB4  CP-SAT              Solved              14221.7ms           14221.7ms           0.0ms               3230.0              
+city-position__city CP-SAT              Solved              7.07338ms           7.07338ms           0.0ms               31.0                
+fast-food__ff65     HiGHS               Solved              6627.87ms           6627.87ms           0.0ms               63.0                
+fast-food__ff3      SCIP                Solved              24197.5ms           24197.5ms           0.0ms               1330.0              
+depot-placement__st SCIP                Solved              26060.6ms           26060.6ms           0.0ms               145.0               
+radiation__i7-15    HiGHS               Solved              4813.41ms           4813.41ms           0.0ms               1308.0              
+table-layout__en-12 CP-SAT              Solved              65.4802ms           65.4802ms           0.0ms               2345.0              
+mapping__mesh3x3_2  CP-SAT              Solved              3289.45ms           3289.45ms           0.0ms               900.0               
+photo__photo2       CP-SAT              Solved              114.175ms           114.175ms           0.0ms               12.0                
+depot-placement__ul CP-SAT              Solved              1620.55ms           1620.55ms           0.0ms               5169.0              
+table-layout__en-10 CP-SAT              Solved              21.1082ms           21.1082ms           0.0ms               1040.0              
+table-layout__en-10 HiGHS               Solved              88.0621ms           88.0621ms           0.0ms               4501.0              
+city-position__city SCIP                Solved              63.6217ms           63.6217ms           0.0ms               31.0                
+radiation__i6-11    HiGHS               Solved              516.974ms           516.974ms           0.0ms               895.0               
+celar__CELAR7-SUB3  CP-SAT              Solved              22523.0ms           22523.0ms           0.0ms               203460.0            
+mapping__mesh3x3_mp SCIP                Solved              14039.3ms           14039.3ms           0.0ms               933.0               
+fast-food__ff32     HiGHS               Solved              11.0132ms           11.0132ms           0.0ms               5708.0              
+city-position__city HiGHS               Solved              3755.04ms           3755.04ms           0.0ms               2850.0              
+mapping__mesh3x3_2  HiGHS               Solved              625.166ms           625.166ms           0.0ms               900.0               
+table-layout__en-12 CP-SAT              Solved              36.7329ms           36.7329ms           0.0ms               1707.0              
+mapping__mesh2x2_1  HiGHS               Solved              452.852ms           452.852ms           0.0ms               1000.0              
+photo__photo2       SCIP                Solved              59470.0ms           59470.0ms           0.0ms               12.0                
+city-position__city CP-SAT              Solved              26778.3ms           26778.3ms           0.0ms               3493.0              
+city-position__city HiGHS               Solved              36.4053ms           36.4053ms           0.0ms               31.0                
+fast-food__ff65     CP-SAT              Solved              644.044ms           644.044ms           0.0ms               63.0                
+celar__CELAR6-SUB4  HiGHS               TIMEOUT             
+fast-food__ff86     SCIP                Solved              4793.99ms           4793.99ms           0.0ms               413.0               
+celar__CELAR6-SUB2  CP-SAT              Solved              12038.8ms           12038.8ms           0.0ms               2746.0              
+table-layout__en-10 SCIP                Solved              203.343ms           203.343ms           0.0ms               4501.0              
+radiation__i6-11    CP-SAT              Solved              170.265ms           170.265ms           0.0ms               895.0               
+city-position__city SCIP                TIMEOUT             
+city-position__city HiGHS               Solved              6356.63ms           6356.63ms           0.0ms               3493.0              
+city-position__city CP-SAT              TIMEOUT             
+celar__CELAR6-SUB3  HiGHS               TIMEOUT             
+table-layout__en-12 HiGHS               Solved              208.302ms           208.302ms           0.0ms               2970.0              
+depot-placement__st HiGHS               Solved              5968.61ms           5968.61ms           0.0ms               145.0               
+radiation__01       SCIP                Solved              86.6031ms           86.6031ms           0.0ms               370.0               
+hrc__exp2-1-5180    SCIP                TIMEOUT             
+table-layout__en-12 HiGHS               Solved              94.4166ms           94.4166ms           0.0ms               2345.0              
+hrc__exp2-1-4795    SCIP                Solved              35857.9ms           35857.9ms           0.0ms               5.0                 
+city-position__city CP-SAT              Solved              1968.13ms           1968.13ms           0.0ms               2850.0              
+fast-food__ff6      SCIP                Solved              3732.09ms           3732.09ms           0.0ms               2.0                 
+mapping__ring_2     CP-SAT              Solved              730.412ms           730.412ms           0.0ms               1940.0              
+fast-food__ff3      HiGHS               Solved              9862.55ms           9862.55ms           0.0ms               1330.0              
+radiation__i7-15    CP-SAT              Solved              2200.33ms           2200.33ms           0.0ms               1308.0              
+mapping__mesh3x3_mp SCIP                Solved              63094.1ms           63094.1ms           0.0ms               905.0               
+radiation__04       CP-SAT              Solved              53.9375ms           53.9375ms           0.0ms               636.0               
+celar__CELAR7-SUB3  HiGHS               TIMEOUT             
+photo__photo1       SCIP                Solved              7795.47ms           7795.47ms           0.0ms               10.0                
+depot-placement__ul CP-SAT              Solved              428.625ms           428.625ms           0.0ms               2886.0              
+depot-placement__at HiGHS               TIMEOUT             
+fast-food__ff86     HiGHS               Solved              2406.61ms           2406.61ms           0.0ms               413.0               
+depot-placement__ul HiGHS               TIMEOUT             
+depot-placement__ra CP-SAT              Solved              239.571ms           239.571ms           0.0ms               105.0               
+hrc__exp1-0-10      HiGHS               Solved              3.25767ms           3.25767ms           0.0ms               8.0                 
+mapping__mesh3x3_mp HiGHS               Solved              9900.54ms           9900.54ms           0.0ms               905.0               
+city-position__city CP-SAT              Solved              127358.0ms          127358.0ms          0.0ms               2930.0              
+city-position__city SCIP                Solved              11540.4ms           11540.4ms           0.0ms               3493.0              
+table-layout__en-10 SCIP                Solved              186.621ms           186.621ms           0.0ms               1040.0              
+hrc__exp1-1-945     CP-SAT              Solved              102.719ms           102.719ms           0.0ms               11.0                
+radiation__i7-15    SCIP                Solved              7626.54ms           7626.54ms           0.0ms               1308.0              
+celar__CELAR6-SUB0  CP-SAT              Solved              590.988ms           590.988ms           0.0ms               159.0               
+radiation__i6-11    SCIP                Solved              340.447ms           340.447ms           0.0ms               895.0               
+table-layout__en-12 HiGHS               Solved              196.789ms           196.789ms           0.0ms               1707.0              
+hrc__exp1-1-945     HiGHS               Solved              1061.45ms           1061.45ms           0.0ms               11.0                
+fast-food__ff3      CP-SAT              Solved              1008.42ms           1008.42ms           0.0ms               1330.0              
+depot-placement__ra HiGHS               Solved              7853.74ms           7853.74ms           0.0ms               105.0               
+celar__CELAR6-SUB3  CP-SAT              Solved              20547.8ms           20547.8ms           0.0ms               3079.0              
+fast-food__ff86     CP-SAT              Solved              126.316ms           126.316ms           0.0ms               413.0               
+hrc__exp2-1-4795    HiGHS               Solved              5213.89ms           5213.89ms           0.0ms               5.0                 
+mapping__mesh3x3_mp CP-SAT              Solved              1288.65ms           1288.65ms           0.0ms               933.0               
+radiation__07       SCIP                Solved              526.812ms           526.812ms           0.0ms               487.0               
+hrc__exp1-0-10      CP-SAT              Solved              4.32867ms           4.32867ms           0.0ms               8.0                 
+mapping__mesh2x2_1  SCIP                Solved              112.559ms           112.559ms           0.0ms               1000.0              
+celar__CELAR6-SUB0  HiGHS               Solved              114052.0ms          114052.0ms          0.0ms               159.0               
+celar__CELAR6-SUB0  SCIP                TIMEOUT             
+depot-placement__st CP-SAT              Solved              187.781ms           187.781ms           0.0ms               145.0               
+hrc__exp2-1-5180    HiGHS               Solved              18216.0ms           18216.0ms           0.0ms               5.0                 
+radiation__04       HiGHS               Solved              259.095ms           259.095ms           0.0ms               636.0               
+hrc__exp1-1-5670    SCIP                Solved              1254.79ms           1254.79ms           0.0ms               2.0                 
+mapping__ring_2     HiGHS               Solved              2414.38ms           2414.38ms           0.0ms               1940.0              
+city-position__city HiGHS               Solved              23655.8ms           23655.8ms           0.0ms               2930.0              
+mapping__mesh2x2_1  CP-SAT              Solved              32.2845ms           32.2845ms           0.0ms               1000.0              
+table-layout__en-12 SCIP                Solved              263.724ms           263.724ms           0.0ms               2970.0              
+photo__photo2       HiGHS               Solved              15331.8ms           15331.8ms           0.0ms               12.0                
+depot-placement__ul HiGHS               Solved              23691.3ms           23691.3ms           0.0ms               2886.0              
+fast-food__ff6      CP-SAT              Solved              117.882ms           117.882ms           0.0ms               2.0                 
+celar__CELAR6-SUB3  SCIP                TIMEOUT             
+fast-food__ff6      HiGHS               Solved              415.642ms           415.642ms           0.0ms               2.0                 
+radiation__01       HiGHS               Solved              146.218ms           146.218ms           0.0ms               370.0               
+radiation__04       SCIP                Solved              100.694ms           100.694ms           0.0ms               636.0               
+hrc__exp1-1-5670    CP-SAT              Solved              74.4402ms           74.4402ms           0.0ms               2.0                 
+table-layout__en-12 SCIP                Solved              73.729ms            73.729ms            0.0ms               2345.0              
+hrc__exp1-0-10      SCIP                Solved              3.50308ms           3.50308ms           0.0ms               8.0                 
+radiation__07       CP-SAT              Solved              43.429ms            43.429ms            0.0ms               487.0               
+city-position__city SCIP                Solved              43348.6ms           43348.6ms           0.0ms               2930.0              
+depot-placement__ul SCIP                TIMEOUT             
+depot-placement__ra SCIP                Solved              30265.4ms           30265.4ms           0.0ms               105.0               
+mapping__mesh3x3_2  SCIP                Solved              1688.75ms           1688.75ms           0.0ms               900.0               
+table-layout__en-10 HiGHS               Solved              92.6305ms           92.6305ms           0.0ms               1040.0              
+celar__CELAR6-SUB2  SCIP                TIMEOUT             
+hrc__exp1-1-945     SCIP                Solved              2056.34ms           2056.34ms           0.0ms               11.0                
+hrc__exp2-1-4795    CP-SAT              Solved              320.457ms           320.457ms           0.0ms               5.0                 
+city-position__city HiGHS               Solved              241709.0ms          241709.0ms          0.0ms               10477.0             
+city-position__city SCIP                Solved              4437.11ms           4437.11ms           0.0ms               2850.0              
+mapping__mesh3x3_mp HiGHS               Solved              882.066ms           882.066ms           0.0ms               933.0               
+table-layout__en-10 CP-SAT              Solved              50.2705ms           50.2705ms           0.0ms               4501.0              
+fast-food__ff32     CP-SAT              Solved              10.3078ms           10.3078ms           0.0ms               5708.0              
+hrc__exp2-1-5180    CP-SAT              Solved              555.157ms           555.157ms           0.0ms               5.0                 
+depot-placement__at SCIP                TIMEOUT             
+table-layout__en-12 SCIP                Solved              273.851ms           273.851ms           0.0ms               1707.0              
+fast-food__ff65     SCIP                Solved              16203.5ms           16203.5ms           0.0ms               63.0                
+mapping__mesh3x3_mp CP-SAT              Solved              9097.78ms           9097.78ms           0.0ms               905.0               
+depot-placement__ul SCIP                Solved              117301.0ms          117301.0ms          0.0ms               2886.0              
+celar__CELAR6-SUB2  HiGHS               TIMEOUT             
+celar__CELAR7-SUB3  SCIP                TIMEOUT             
+celar__CELAR6-SUB4  SCIP                TIMEOUT             
+
+Iteration 2 with 110 model/solver pairs remaining 2026-12-01T12:13:23.630931Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+photo__photo1       CP-SAT              Solved              47.562ms            48.456ms            1.78808ms           10.0                
+table-layout__en-12 CP-SAT              Solved              42.0993ms           43.3716ms           2.54458ms           2970.0              
+hrc__exp1-1-5670    HiGHS               Solved              808.692ms           810.685ms           3.98542ms           2.0                 
+mapping__ring_2     SCIP                Solved              2236.05ms           2255.01ms           37.9321ms           1940.0              
+radiation__01       CP-SAT              Solved              22.281ms            22.6255ms           0.689001ms          370.0               
+fast-food__ff32     SCIP                Solved              6.88129ms           7.64352ms           1.52446ms           5708.0              
+radiation__07       HiGHS               Solved              389.544ms           393.878ms           8.66925ms           487.0               
+photo__photo1       HiGHS               Solved              2721.22ms           2725.33ms           8.21404ms           10.0                
+fast-food__ff3      SCIP                Solved              24960.8ms           24579.2ms           763.304ms           1330.0              
+city-position__city CP-SAT              Solved              7.45212ms           7.26275ms           0.37875ms           31.0                
+depot-placement__st SCIP                Solved              26941.7ms           26501.2ms           881.093ms           145.0               
+celar__CELAR6-SUB4  CP-SAT              Solved              13328.4ms           13775.0ms           893.389ms           3230.0              
+fast-food__ff65     HiGHS               Solved              7342.86ms           6985.37ms           714.984ms           63.0                
+table-layout__en-12 CP-SAT              Solved              67.4575ms           66.4689ms           1.97733ms           2345.0              
+depot-placement__ul CP-SAT              Solved              1730.35ms           1675.45ms           109.796ms           5169.0              
+photo__photo2       CP-SAT              Solved              133.471ms           123.823ms           19.2961ms           12.0                
+table-layout__en-10 CP-SAT              Solved              22.5653ms           21.8368ms           1.45712ms           1040.0              
+table-layout__en-10 HiGHS               Solved              96.0657ms           92.0639ms           8.00358ms           4501.0              
+city-position__city SCIP                Solved              65.7363ms           64.679ms            2.11467ms           31.0                
+radiation__i6-11    HiGHS               Solved              533.812ms           525.393ms           16.8376ms           895.0               
+radiation__i7-15    HiGHS               Solved              4954.6ms            4884.01ms           141.19ms            1308.0              
+fast-food__ff32     HiGHS               Solved              10.7927ms           10.903ms            0.220583ms          5708.0              
+city-position__city HiGHS               Solved              3898.86ms           3826.95ms           143.822ms           2850.0              
+mapping__mesh3x3_2  HiGHS               Solved              621.642ms           623.404ms           3.52429ms           900.0               
+table-layout__en-12 CP-SAT              Solved              35.6535ms           36.1932ms           1.07937ms           1707.0              
+mapping__mesh2x2_1  HiGHS               Solved              456.941ms           454.896ms           4.08937ms           1000.0              
+mapping__mesh3x3_mp SCIP                Solved              15375.0ms           14707.1ms           1335.71ms           933.0               
+city-position__city HiGHS               Solved              40.2849ms           38.3451ms           3.87958ms           31.0                
+fast-food__ff65     CP-SAT              Solved              617.518ms           630.781ms           26.527ms            63.0                
+fast-food__ff86     SCIP                Solved              5359.03ms           5076.51ms           565.042ms           413.0               
+photo__photo2       SCIP                Solved              62072.8ms           60771.4ms           2602.76ms           12.0                
+table-layout__en-10 SCIP                Solved              228.01ms            215.677ms           24.6671ms           4501.0              
+radiation__i6-11    CP-SAT              Solved              199.01ms            184.638ms           28.7454ms           895.0               
+depot-placement__at CP-SAT              Solved              9684.49ms           8252.05ms           2864.88ms           13995.0             
+city-position__city HiGHS               Solved              7634.35ms           6995.49ms           1277.71ms           3493.0              
+celar__CELAR6-SUB2  CP-SAT              Solved              13177.4ms           12608.1ms           1138.68ms           2746.0              
+table-layout__en-12 HiGHS               Solved              225.771ms           217.037ms           17.4684ms           2970.0              
+radiation__01       SCIP                Solved              100.255ms           93.429ms            13.6519ms           370.0               
+depot-placement__st HiGHS               Solved              6645.81ms           6307.21ms           677.205ms           145.0               
+table-layout__en-12 HiGHS               Solved              94.0833ms           94.25ms             0.333251ms          2345.0              
+mapping__mesh3x3_2  CP-SAT              Solved              3259.72ms           3274.59ms           29.7282ms           900.0               
+celar__CELAR7-SUB3  CP-SAT              Solved              35596.5ms           29059.8ms           13073.5ms           203460.0            
+fast-food__ff6      SCIP                Solved              4044.34ms           3888.21ms           312.258ms           2.0                 
+city-position__city CP-SAT              Solved              1959.06ms           1963.59ms           9.0715ms            2850.0              
+mapping__ring_2     CP-SAT              Solved              455.385ms           592.898ms           275.027ms           1940.0              
+radiation__i7-15    CP-SAT              Solved              2385.09ms           2292.71ms           184.757ms           1308.0              
+radiation__04       CP-SAT              Solved              51.14ms             52.5388ms           2.7975ms            636.0               
+fast-food__ff3      HiGHS               Solved              10156.0ms           10009.3ms           293.453ms           1330.0              
+hrc__exp2-1-4795    SCIP                Solved              41535.6ms           38696.8ms           5677.64ms           5.0                 
+photo__photo1       SCIP                Solved              7684.92ms           7740.19ms           110.55ms            10.0                
+depot-placement__ul CP-SAT              Solved              410.941ms           419.783ms           17.684ms            2886.0              
+fast-food__ff86     HiGHS               Solved              2414.88ms           2410.74ms           8.26792ms           413.0               
+city-position__city CP-SAT              Solved              9765.99ms           18272.1ms           17012.3ms           3493.0              
+depot-placement__ra CP-SAT              Solved              240.069ms           239.82ms            0.497958ms          105.0               
+hrc__exp1-0-10      HiGHS               Solved              1.89538ms           2.57652ms           1.36229ms           8.0                 
+mapping__mesh3x3_mp HiGHS               Solved              10201.0ms           10050.8ms           300.493ms           905.0               
+city-position__city SCIP                Solved              11104.2ms           11322.3ms           436.221ms           3493.0              
+mapping__mesh3x3_mp SCIP                Solved              66763.4ms           64928.7ms           3669.37ms           905.0               
+table-layout__en-10 SCIP                Solved              204.048ms           195.334ms           17.4273ms           1040.0              
+hrc__exp1-1-945     CP-SAT              Solved              110.21ms            106.465ms           7.491ms             11.0                
+celar__CELAR6-SUB0  CP-SAT              Solved              615.547ms           603.268ms           24.5591ms           159.0               
+radiation__i6-11    SCIP                Solved              373.344ms           356.895ms           32.8971ms           895.0               
+table-layout__en-12 HiGHS               Solved              210.461ms           203.625ms           13.6723ms           1707.0              
+hrc__exp1-1-945     HiGHS               Solved              1121.25ms           1091.35ms           59.7948ms           11.0                
+fast-food__ff3      CP-SAT              Solved              1182.66ms           1095.54ms           174.244ms           1330.0              
+radiation__i7-15    SCIP                Solved              8403.86ms           8015.2ms            777.32ms            1308.0              
+fast-food__ff86     CP-SAT              Solved              145.86ms            136.088ms           19.5448ms           413.0               
+depot-placement__ra HiGHS               Solved              8619.06ms           8236.4ms            765.327ms           105.0               
+hrc__exp2-1-4795    HiGHS               Solved              5921.88ms           5567.88ms           707.992ms           5.0                 
+radiation__07       SCIP                Solved              612.683ms           569.748ms           85.871ms            487.0               
+hrc__exp1-0-10      CP-SAT              Solved              4.44787ms           4.38827ms           0.119209ms          8.0                 
+mapping__mesh2x2_1  SCIP                Solved              137.409ms           124.984ms           24.8503ms           1000.0              
+city-position__city CP-SAT              Solved              95228.0ms           111293.0ms          32130.3ms           2930.0              
+depot-placement__st CP-SAT              Solved              193.54ms            190.66ms            5.75825ms           145.0               
+hrc__exp2-1-5180    HiGHS               Solved              21500.8ms           19858.4ms           3284.78ms           5.0                 
+radiation__04       HiGHS               Solved              286.652ms           272.874ms           27.5568ms           636.0               
+hrc__exp1-1-5670    SCIP                Solved              1420.48ms           1337.64ms           165.685ms           2.0                 
+mapping__mesh3x3_mp CP-SAT              Solved              1155.77ms           1222.21ms           132.875ms           933.0               
+mapping__ring_2     HiGHS               Solved              2636.16ms           2525.27ms           221.788ms           1940.0              
+mapping__mesh2x2_1  CP-SAT              Solved              34.9675ms           33.626ms            2.683ms             1000.0              
+table-layout__en-12 SCIP                Solved              285.13ms            274.427ms           21.4068ms           2970.0              
+city-position__city HiGHS               Solved              29144.2ms           26400.0ms           5488.42ms           2930.0              
+fast-food__ff6      CP-SAT              Solved              121.397ms           119.639ms           3.51438ms           2.0                 
+celar__CELAR6-SUB3  CP-SAT              Solved              25762.3ms           23155.1ms           5214.46ms           3079.0              
+fast-food__ff6      HiGHS               Solved              435.234ms           425.438ms           19.592ms            2.0                 
+radiation__01       HiGHS               Solved              147.617ms           146.918ms           1.39967ms           370.0               
+radiation__04       SCIP                Solved              101.877ms           101.285ms           1.18321ms           636.0               
+hrc__exp1-1-5670    CP-SAT              Solved              70.5043ms           72.4722ms           3.93587ms           2.0                 
+table-layout__en-12 SCIP                Solved              70.665ms            72.197ms            3.064ms             2345.0              
+hrc__exp1-0-10      SCIP                Solved              3.71304ms           3.60806ms           0.209959ms          8.0                 
+radiation__07       CP-SAT              Solved              47.6553ms           45.5421ms           4.22629ms           487.0               
+photo__photo2       HiGHS               Solved              16195.0ms           15763.4ms           863.141ms           12.0                
+mapping__mesh3x3_2  SCIP                Solved              1791.49ms           1740.12ms           102.741ms           900.0               
+table-layout__en-10 HiGHS               Solved              98.8349ms           95.7327ms           6.20442ms           1040.0              
+celar__CELAR6-SUB0  HiGHS               Solved              117099.0ms          115576.0ms          3046.39ms           159.0               
+hrc__exp1-1-945     SCIP                Solved              1950.89ms           2003.61ms           105.443ms           11.0                
+hrc__exp2-1-4795    CP-SAT              Solved              294.616ms           307.536ms           25.8411ms           5.0                 
+depot-placement__ul HiGHS               Solved              25035.2ms           24363.3ms           1343.94ms           2886.0              
+city-position__city SCIP                Solved              4448.15ms           4442.63ms           11.0428ms           2850.0              
+mapping__mesh3x3_mp HiGHS               Solved              887.712ms           884.889ms           5.64617ms           933.0               
+table-layout__en-10 CP-SAT              Solved              50.42ms             50.3452ms           0.149499ms          4501.0              
+fast-food__ff32     CP-SAT              Solved              10.5825ms           10.4452ms           0.274708ms          5708.0              
+hrc__exp2-1-5180    CP-SAT              Solved              525.953ms           540.555ms           29.2044ms           5.0                 
+table-layout__en-12 SCIP                Solved              267.1ms             270.475ms           6.75067ms           1707.0              
+depot-placement__ra SCIP                Solved              30904.7ms           30585.1ms           639.264ms           105.0               
+city-position__city SCIP                Solved              45354.8ms           44351.7ms           2006.15ms           2930.0              
+fast-food__ff65     SCIP                Solved              15086.2ms           15644.8ms           1117.31ms           63.0                
+city-position__city HiGHS               Solved              242516.0ms          242112.0ms          806.79ms            10477.0             
+depot-placement__ul SCIP                Solved              109259.0ms          113280.0ms          8042.29ms           2886.0              
+mapping__mesh3x3_mp CP-SAT              Solved              11054.0ms           10075.9ms           1956.2ms            905.0               
+
+Iteration 3 with 110 model/solver pairs remaining 2026-12-01T12:27:36.221783Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+photo__photo1       CP-SAT              Stable              48.5572ms           48.5572ms           1.78808ms           10.0                
+table-layout__en-12 CP-SAT              Stable              51.0699ms           44.6439ms           8.97058ms           2970.0              
+hrc__exp1-1-5670    HiGHS               Stable              825.841ms           812.677ms           17.1487ms           2.0                 
+mapping__ring_2     SCIP                Stable              2261.11ms           2261.11ms           37.9321ms           1940.0              
+radiation__01       CP-SAT              Stable              23.1817ms           22.97ms             0.900709ms          370.0               
+fast-food__ff32     SCIP                Solved              7.51208ms           7.51208ms           1.52446ms           5708.0              
+radiation__07       HiGHS               Stable              402.103ms           398.213ms           12.56ms             487.0               
+photo__photo1       HiGHS               Stable              2769.74ms           2729.43ms           48.517ms            10.0                
+depot-placement__at CP-SAT              Solved              8292.05ms           8292.05ms           2864.88ms           13995.0             
+city-position__city CP-SAT              Stable              6.84871ms           7.07338ms           0.603417ms          31.0                
+celar__CELAR6-SUB4  CP-SAT              Stable              12624.6ms           13328.4ms           1597.14ms           3230.0              
+mapping__mesh3x3_2  CP-SAT              Solved              1307.6ms            3259.72ms           1981.85ms           900.0               
+fast-food__ff65     HiGHS               Stable              6456.86ms           6627.87ms           885.995ms           63.0                
+table-layout__en-12 CP-SAT              Solved              53.2627ms           65.4802ms           14.1949ms           2345.0              
+radiation__i7-15    HiGHS               Stable              4580.3ms            4813.41ms           374.304ms           1308.0              
+depot-placement__ul CP-SAT              Stable              1571.52ms           1620.55ms           158.824ms           5169.0              
+table-layout__en-10 CP-SAT              Stable              19.7847ms           21.1082ms           2.78063ms           1040.0              
+table-layout__en-10 HiGHS               Stable              87.9093ms           88.0621ms           8.15637ms           4501.0              
+city-position__city SCIP                Stable              63.6616ms           63.6616ms           2.11467ms           31.0                
+photo__photo2       CP-SAT              Stable              130.875ms           130.875ms           19.2961ms           12.0                
+radiation__i6-11    HiGHS               Stable              514.07ms            516.974ms           19.742ms            895.0               
+fast-food__ff32     HiGHS               Stable              9.84633ms           10.7927ms           1.16692ms           5708.0              
+city-position__city HiGHS               Stable              3426.83ms           3755.04ms           472.031ms           2850.0              
+fast-food__ff3      SCIP                Stable              24128.1ms           24197.5ms           832.671ms           1330.0              
+table-layout__en-12 CP-SAT              Stable              35.0573ms           35.6535ms           1.67562ms           1707.0              
+mapping__mesh3x3_2  HiGHS               Stable              578.48ms            621.642ms           46.6861ms           900.0               
+mapping__mesh2x2_1  HiGHS               Stable              429.414ms           452.852ms           27.5268ms           1000.0              
+city-position__city HiGHS               Stable              36.7109ms           36.7109ms           3.87958ms           31.0                
+depot-placement__st SCIP                Stable              25775.8ms           26060.6ms           1165.9ms            145.0               
+fast-food__ff65     CP-SAT              Solved              515.41ms            617.518ms           128.635ms           63.0                
+fast-food__ff86     SCIP                Stable              4817.72ms           4817.72ms           565.042ms           413.0               
+table-layout__en-10 SCIP                Stable              188.301ms           203.343ms           39.7093ms           4501.0              
+radiation__i6-11    CP-SAT              Stable              170.616ms           170.616ms           28.7454ms           895.0               
+mapping__mesh3x3_mp SCIP                Stable              14273.8ms           14273.8ms           1335.71ms           933.0               
+city-position__city HiGHS               Stable              6700.96ms           6700.96ms           1277.71ms           3493.0              
+depot-placement__st HiGHS               Stable              6034.6ms            6034.6ms            677.205ms           145.0               
+table-layout__en-12 HiGHS               Stable              210.229ms           210.229ms           17.4684ms           2970.0              
+radiation__01       SCIP                Stable              92.7327ms           92.7327ms           13.6519ms           370.0               
+celar__CELAR6-SUB2  CP-SAT              Stable              11440.2ms           12038.8ms           1737.18ms           2746.0              
+table-layout__en-12 HiGHS               Stable              86.6774ms           94.0833ms           7.73921ms           2345.0              
+celar__CELAR7-SUB3  CP-SAT              Solved              17656.4ms           22523.0ms           17940.2ms           203460.0            
+city-position__city CP-SAT              Solved              1354.1ms            1959.06ms           614.034ms           2850.0              
+photo__photo2       SCIP                Stable              58900.0ms           59470.0ms           3172.83ms           12.0                
+fast-food__ff6      SCIP                Stable              3611.47ms           3732.09ms           432.872ms           2.0                 
+mapping__ring_2     CP-SAT              Solved              607.294ms           607.294ms           275.027ms           1940.0              
+radiation__i7-15    CP-SAT              Stable              2681.16ms           2385.09ms           480.824ms           1308.0              
+radiation__04       CP-SAT              Stable              57.3108ms           53.9375ms           6.17079ms           636.0               
+fast-food__ff3      HiGHS               Stable              10305.2ms           10156.0ms           442.625ms           1330.0              
+photo__photo1       SCIP                Stable              7834.91ms           7795.47ms           149.986ms           10.0                
+depot-placement__ul CP-SAT              Stable              413.493ms           413.493ms           17.684ms            2886.0              
+hrc__exp2-1-4795    SCIP                Stable              39919.3ms           39919.3ms           5677.64ms           5.0                 
+fast-food__ff86     HiGHS               Stable              2544.33ms           2414.88ms           137.723ms           413.0               
+mapping__mesh3x3_mp HiGHS               Stable              10411.0ms           10201.0ms           510.456ms           905.0               
+depot-placement__ra CP-SAT              Stable              256.254ms           240.069ms           16.6827ms           105.0               
+hrc__exp1-0-10      HiGHS               Solved              2.41396ms           2.41396ms           1.36229ms           8.0                 
+city-position__city SCIP                Stable              11684.5ms           11540.4ms           580.277ms           3493.0              
+mapping__mesh3x3_mp SCIP                Stable              66928.4ms           66763.4ms           3834.33ms           905.0               
+city-position__city CP-SAT              Solved              107220.0ms          107220.0ms          32130.3ms           2930.0              
+table-layout__en-10 SCIP                Stable              212.773ms           204.048ms           26.1523ms           1040.0              
+hrc__exp1-1-945     CP-SAT              Stable              107.943ms           107.943ms           7.491ms             11.0                
+celar__CELAR6-SUB0  CP-SAT              Stable              618.699ms           615.547ms           27.7105ms           159.0               
+city-position__city CP-SAT              Solved              10836.3ms           10836.3ms           17012.3ms           3493.0              
+table-layout__en-12 HiGHS               Stable              192.417ms           196.789ms           18.0446ms           1707.0              
+radiation__i7-15    SCIP                Stable              8768.18ms           8403.86ms           1141.63ms           1308.0              
+radiation__i6-11    SCIP                Stable              343.442ms           343.442ms           32.8971ms           895.0               
+hrc__exp1-1-945     HiGHS               Stable              1154.37ms           1121.25ms           92.9181ms           11.0                
+fast-food__ff86     CP-SAT              Stable              129.645ms           129.645ms           19.5448ms           413.0               
+fast-food__ff3      CP-SAT              Stable              1151.69ms           1151.69ms           174.244ms           1330.0              
+hrc__exp2-1-4795    HiGHS               Stable              5404.48ms           5404.48ms           707.992ms           5.0                 
+radiation__07       SCIP                Stable              590.618ms           590.618ms           85.871ms            487.0               
+hrc__exp1-0-10      CP-SAT              Stable              4.23862ms           4.32867ms           0.20925ms           8.0                 
+mapping__mesh2x2_1  SCIP                Stable              134.699ms           134.699ms           24.8503ms           1000.0              
+depot-placement__ra HiGHS               Stable              8035.17ms           8035.17ms           765.327ms           105.0               
+depot-placement__st CP-SAT              Stable              191.524ms           191.524ms           5.75825ms           145.0               
+hrc__exp2-1-5180    HiGHS               Stable              20102.2ms           20102.2ms           3284.78ms           5.0                 
+radiation__04       HiGHS               Stable              306.145ms           286.652ms           47.0495ms           636.0               
+hrc__exp1-1-5670    SCIP                Stable              1443.97ms           1420.48ms           189.176ms           2.0                 
+mapping__ring_2     HiGHS               Stable              2776.06ms           2636.16ms           361.681ms           1940.0              
+depot-placement__ul HiGHS               Stable              26263.0ms           25035.2ms           2571.77ms           2886.0              
+mapping__mesh2x2_1  CP-SAT              Stable              33.5428ms           33.5428ms           2.683ms             1000.0              
+table-layout__en-12 SCIP                Stable              291.848ms           285.13ms            28.1247ms           2970.0              
+city-position__city HiGHS               Solved              27415.1ms           27415.1ms           5488.42ms           2930.0              
+fast-food__ff6      CP-SAT              Stable              125.54ms            121.397ms           7.65725ms           2.0                 
+celar__CELAR6-SUB3  CP-SAT              Solved              32823.7ms           25762.3ms           12275.9ms           3079.0              
+fast-food__ff6      HiGHS               Stable              439.426ms           435.234ms           23.7848ms           2.0                 
+radiation__01       HiGHS               Stable              155.573ms           147.617ms           9.35558ms           370.0               
+radiation__04       SCIP                Stable              109.497ms           101.877ms           8.80333ms           636.0               
+hrc__exp1-1-5670    CP-SAT              Stable              74.4288ms           74.4288ms           3.93587ms           2.0                 
+table-layout__en-12 SCIP                Stable              81.7742ms           73.729ms            11.1092ms           2345.0              
+hrc__exp1-0-10      SCIP                Solved              2.98833ms           3.50308ms           0.724709ms          8.0                 
+radiation__07       CP-SAT              Stable              44.1508ms           44.1508ms           4.22629ms           487.0               
+mapping__mesh3x3_mp CP-SAT              Stable              1277.76ms           1277.76ms           132.875ms           933.0               
+celar__CELAR6-SUB0  HiGHS               Stable              118659.0ms          117099.0ms          4607.05ms           159.0               
+table-layout__en-10 HiGHS               Stable              94.9762ms           94.9762ms           6.20442ms           1040.0              
+photo__photo2       HiGHS               Stable              17437.4ms           16195.0ms           2105.58ms           12.0                
+mapping__mesh3x3_2  SCIP                Stable              1754.0ms            1754.0ms            102.741ms           900.0               
+hrc__exp2-1-4795    CP-SAT              Stable              291.938ms           294.616ms           28.5192ms           5.0                 
+hrc__exp1-1-945     SCIP                Stable              1987.96ms           1987.96ms           105.443ms           11.0                
+city-position__city SCIP                Stable              4440.93ms           4440.93ms           11.0428ms           2850.0              
+mapping__mesh3x3_mp HiGHS               Stable              880.78ms            882.066ms           6.93229ms           933.0               
+table-layout__en-10 CP-SAT              Stable              51.2023ms           50.42ms             0.931833ms          4501.0              
+fast-food__ff32     CP-SAT              Stable              10.9833ms           10.5825ms           0.675459ms          5708.0              
+hrc__exp2-1-5180    CP-SAT              Stable              532.738ms           532.738ms           29.2044ms           5.0                 
+table-layout__en-12 SCIP                Stable              259.885ms           267.1ms             13.966ms            1707.0              
+depot-placement__ra SCIP                Stable              30912.8ms           30904.7ms           647.354ms           105.0               
+city-position__city SCIP                Stable              45330.2ms           45330.2ms           2006.15ms           2930.0              
+fast-food__ff65     SCIP                Stable              15456.1ms           15456.1ms           1117.31ms           63.0                
+city-position__city HiGHS               Stable              239862.0ms          241709.0ms          2653.4ms            10477.0             
+depot-placement__ul SCIP                Stable              110212.0ms          110212.0ms          8042.29ms           2886.0              
+mapping__mesh3x3_mp CP-SAT              Solved              18722.0ms           11054.0ms           9624.24ms           905.0               
+
+Iteration 4 with 15 model/solver pairs remaining 2026-12-01T12:39:43.059060Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+fast-food__ff32     SCIP                Stable              6.68958ms           6.88129ms           0.8225ms            5708.0              
+table-layout__en-12 CP-SAT              Solved              64.9997ms           64.9997ms           14.1949ms           2345.0              
+fast-food__ff65     CP-SAT              Solved              655.198ms           617.518ms           139.788ms           63.0                
+city-position__city CP-SAT              Solved              2190.11ms           1959.06ms           836.01ms            2850.0              
+mapping__ring_2     CP-SAT              Solved              759.371ms           607.294ms           303.986ms           1940.0              
+mapping__mesh3x3_2  CP-SAT              Solved              2618.63ms           2618.63ms           1952.12ms           900.0               
+hrc__exp1-0-10      HiGHS               Solved              3.01967ms           2.41396ms           1.12429ms           8.0                 
+depot-placement__at CP-SAT              Stable              9968.46ms           9684.49ms           1676.41ms           13995.0             
+hrc__exp1-0-10      SCIP                Stable              3.6365ms            3.6365ms            0.724709ms          8.0                 
+city-position__city HiGHS               Stable              31456.3ms           29144.2ms           4041.25ms           2930.0              
+celar__CELAR6-SUB3  CP-SAT              Solved              36628.7ms           32823.7ms           10866.4ms           3079.0              
+city-position__city CP-SAT              Solved              16765.0ms           10836.3ms           6998.98ms           3493.0              
+celar__CELAR7-SUB3  CP-SAT              Solved              24061.4ms           24061.4ms           17940.2ms           203460.0            
+mapping__mesh3x3_mp CP-SAT              Solved              7833.0ms            11054.0ms           10889.0ms           905.0               
+city-position__city CP-SAT              Solved              62877.5ms           95228.0ms           44342.1ms           2930.0              
+
+Iteration 5 with 11 model/solver pairs remaining 2026-12-01T12:44:29.398852Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+table-layout__en-12 CP-SAT              Solved              53.905ms            53.905ms            11.737ms            2345.0              
+fast-food__ff65     CP-SAT              Solved              635.535ms           635.535ms           139.788ms           63.0                
+mapping__ring_2     CP-SAT              Solved              730.24ms            730.24ms            152.077ms           1940.0              
+city-position__city CP-SAT              Solved              3192.9ms            2190.11ms           1838.8ms            2850.0              
+hrc__exp1-0-10      HiGHS               Solved              1.45142ms           2.41396ms           1.56825ms           8.0                 
+mapping__mesh3x3_2  CP-SAT              Solved              2436.36ms           2436.36ms           1311.03ms           900.0               
+celar__CELAR6-SUB3  CP-SAT              Stable              36097.2ms           36097.2ms           3805.0ms            3079.0              
+mapping__mesh3x3_mp CP-SAT              Solved              18746.9ms           18722.0ms           10913.9ms           905.0               
+celar__CELAR7-SUB3  CP-SAT              Solved              22036.3ms           22036.3ms           6405.0ms            203460.0            
+city-position__city CP-SAT              Solved              19121.7ms           16765.0ms           8285.41ms           3493.0              
+city-position__city CP-SAT              Solved              67940.8ms           67940.8ms           44342.1ms           2930.0              
+
+Iteration 6 with 10 model/solver pairs remaining 2026-12-01T12:48:56.450923Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+table-layout__en-12 CP-SAT              Stable              65.1019ms           64.9997ms           11.1968ms           2345.0              
+fast-food__ff65     CP-SAT              Stable              572.898ms           635.535ms           82.3005ms           63.0                
+mapping__ring_2     CP-SAT              Solved              409.405ms           730.24ms            349.966ms           1940.0              
+hrc__exp1-0-10      HiGHS               Solved              2.57242ms           2.57242ms           1.56825ms           8.0                 
+city-position__city CP-SAT              Solved              2492.42ms           2492.42ms           1002.79ms           2850.0              
+mapping__mesh3x3_2  CP-SAT              Stable              2388.61ms           2436.36ms           230.026ms           900.0               
+mapping__mesh3x3_mp CP-SAT              Solved              11061.2ms           11061.2ms           10913.9ms           905.0               
+celar__CELAR7-SUB3  CP-SAT              Stable              24844.0ms           24061.4ms           2807.72ms           203460.0            
+city-position__city CP-SAT              Solved              100439.0ms          67940.8ms           37561.3ms           2930.0              
+city-position__city CP-SAT              Stable              17083.8ms           17083.8ms           2356.77ms           3493.0              
+
+Iteration 7 with 5 model/solver pairs remaining 2026-12-01T12:53:13.785394Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+hrc__exp1-0-10      HiGHS               Solved              2.57008ms           2.57008ms           1.121ms             8.0                 
+mapping__ring_2     CP-SAT              Solved              395.502ms           409.405ms           334.738ms           1940.0              
+city-position__city CP-SAT              Solved              1758.77ms           2492.42ms           1434.13ms           2850.0              
+city-position__city CP-SAT              Solved              88058.0ms           88058.0ms           32498.0ms           2930.0              
+mapping__mesh3x3_mp CP-SAT              Solved              11604.4ms           11604.4ms           7685.77ms           905.0               
+
+Iteration 8 with 5 model/solver pairs remaining 2026-12-01T12:57:11.285625Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+hrc__exp1-0-10      HiGHS               Stable              2.59262ms           2.57242ms           0.022542ms          8.0                 
+mapping__ring_2     CP-SAT              Stable              408.982ms           408.982ms           13.9033ms           1940.0              
+city-position__city CP-SAT              Solved              1640.26ms           1758.77ms           852.156ms           2850.0              
+mapping__mesh3x3_mp CP-SAT              Stable              13034.7ms           11604.4ms           1973.56ms           905.0               
+city-position__city CP-SAT              Solved              59422.4ms           88058.0ms           41016.4ms           2930.0              
+
+Iteration 9 with 2 model/solver pairs remaining 2026-12-01T13:01:46.038075Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+city-position__city CP-SAT              Stable              1518.58ms           1640.26ms           240.197ms           2850.0              
+city-position__city CP-SAT              Solved              80655.9ms           80655.9ms           28635.6ms           2930.0              
+
+Iteration 10 with 1 model/solver pairs remaining 2026-12-01T13:05:26.702087Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+city-position__city CP-SAT              Solved              88598.0ms           80655.9ms           29175.6ms           2930.0              
+
+Iteration 11 with 1 model/solver pairs remaining 2026-12-01T13:09:07.529521Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+city-position__city CP-SAT              Solved              113420.0ms          88598.0ms           32764.5ms           2930.0              
+
+Iteration 12 with 1 model/solver pairs remaining 2026-12-01T13:12:54.375609Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+city-position__city CP-SAT              Solved              63972.3ms           88598.0ms           49448.1ms           2930.0              
+
+Iteration 13 with 1 model/solver pairs remaining 2026-12-01T13:16:36.352038Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+city-position__city CP-SAT              Solved              91059.7ms           91059.7ms           49448.1ms           2930.0              
+
+Iteration 14 with 1 model/solver pairs remaining 2026-12-01T13:19:38.475964Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+city-position__city CP-SAT              Solved              84407.7ms           84407.7ms           27087.4ms           2930.0              
+
+Iteration 15 with 1 model/solver pairs remaining 2026-12-01T13:23:18.167409Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+city-position__city CP-SAT              Stable              100581.0ms          91059.7ms           16173.1ms           2930.0              
+
+Final Results
+Model               Solver              Status              Time                
+================================================================================
+celar__CELAR6-SUB0  CP-SAT              OPTIMAL             615.547ms           
+celar__CELAR6-SUB0  HiGHS               OPTIMAL             117099.0ms          
+celar__CELAR6-SUB0  SCIP                TIMEOUT             
+celar__CELAR6-SUB2  CP-SAT              OPTIMAL             12038.8ms           
+celar__CELAR6-SUB2  HiGHS               TIMEOUT             
+celar__CELAR6-SUB2  SCIP                TIMEOUT             
+celar__CELAR6-SUB3  CP-SAT              OPTIMAL             36097.2ms           
+celar__CELAR6-SUB3  HiGHS               TIMEOUT             
+celar__CELAR6-SUB3  SCIP                TIMEOUT             
+celar__CELAR6-SUB4  CP-SAT              OPTIMAL             13328.4ms           
+celar__CELAR6-SUB4  HiGHS               TIMEOUT             
+celar__CELAR6-SUB4  SCIP                TIMEOUT             
+celar__CELAR7-SUB3  CP-SAT              OPTIMAL             24061.4ms           
+celar__CELAR7-SUB3  HiGHS               TIMEOUT             
+celar__CELAR7-SUB3  SCIP                TIMEOUT             
+city-position__city CP-SAT              OPTIMAL             7.07338ms           
+city-position__city HiGHS               OPTIMAL             36.7109ms           
+city-position__city SCIP                OPTIMAL             63.6616ms           
+city-position__city CP-SAT              OPTIMAL             1640.26ms           
+city-position__city HiGHS               OPTIMAL             3755.04ms           
+city-position__city SCIP                OPTIMAL             4440.93ms           
+city-position__city CP-SAT              OPTIMAL             17083.8ms           
+city-position__city HiGHS               OPTIMAL             6700.96ms           
+city-position__city SCIP                OPTIMAL             11540.4ms           
+city-position__city CP-SAT              OPTIMAL             91059.7ms           
+city-position__city HiGHS               OPTIMAL             29144.2ms           
+city-position__city SCIP                OPTIMAL             45330.2ms           
+city-position__city CP-SAT              TIMEOUT             
+city-position__city HiGHS               OPTIMAL             241709.0ms          
+city-position__city SCIP                TIMEOUT             
+depot-placement__at CP-SAT              OPTIMAL             9684.49ms           
+depot-placement__at HiGHS               TIMEOUT             
+depot-placement__at SCIP                TIMEOUT             
+depot-placement__ra CP-SAT              OPTIMAL             240.069ms           
+depot-placement__ra HiGHS               OPTIMAL             8035.17ms           
+depot-placement__ra SCIP                OPTIMAL             30904.7ms           
+depot-placement__st CP-SAT              OPTIMAL             191.524ms           
+depot-placement__st HiGHS               OPTIMAL             6034.6ms            
+depot-placement__st SCIP                OPTIMAL             26060.6ms           
+depot-placement__ul CP-SAT              OPTIMAL             413.493ms           
+depot-placement__ul HiGHS               OPTIMAL             25035.2ms           
+depot-placement__ul SCIP                OPTIMAL             110212.0ms          
+depot-placement__ul CP-SAT              OPTIMAL             1620.55ms           
+depot-placement__ul HiGHS               TIMEOUT             
+depot-placement__ul SCIP                TIMEOUT             
+fast-food__ff3      CP-SAT              OPTIMAL             1151.69ms           
+fast-food__ff3      HiGHS               OPTIMAL             10156.0ms           
+fast-food__ff3      SCIP                OPTIMAL             24197.5ms           
+fast-food__ff32     CP-SAT              OPTIMAL             10.5825ms           
+fast-food__ff32     HiGHS               OPTIMAL             10.7927ms           
+fast-food__ff32     SCIP                OPTIMAL             6.88129ms           
+fast-food__ff6      CP-SAT              OPTIMAL             121.397ms           
+fast-food__ff6      HiGHS               OPTIMAL             435.234ms           
+fast-food__ff6      SCIP                OPTIMAL             3732.09ms           
+fast-food__ff65     CP-SAT              OPTIMAL             635.535ms           
+fast-food__ff65     HiGHS               OPTIMAL             6627.87ms           
+fast-food__ff65     SCIP                OPTIMAL             15456.1ms           
+fast-food__ff86     CP-SAT              OPTIMAL             129.645ms           
+fast-food__ff86     HiGHS               OPTIMAL             2414.88ms           
+fast-food__ff86     SCIP                OPTIMAL             4817.72ms           
+hrc__exp1-0-10      CP-SAT              OPTIMAL             4.32867ms           
+hrc__exp1-0-10      HiGHS               OPTIMAL             2.57242ms           
+hrc__exp1-0-10      SCIP                OPTIMAL             3.6365ms            
+hrc__exp1-1-5670    CP-SAT              OPTIMAL             74.4288ms           
+hrc__exp1-1-5670    HiGHS               OPTIMAL             812.677ms           
+hrc__exp1-1-5670    SCIP                OPTIMAL             1420.48ms           
+hrc__exp1-1-945     CP-SAT              OPTIMAL             107.943ms           
+hrc__exp1-1-945     HiGHS               OPTIMAL             1121.25ms           
+hrc__exp1-1-945     SCIP                OPTIMAL             1987.96ms           
+hrc__exp2-1-4795    CP-SAT              OPTIMAL             294.616ms           
+hrc__exp2-1-4795    HiGHS               OPTIMAL             5404.48ms           
+hrc__exp2-1-4795    SCIP                OPTIMAL             39919.3ms           
+hrc__exp2-1-5180    CP-SAT              OPTIMAL             532.738ms           
+hrc__exp2-1-5180    HiGHS               OPTIMAL             20102.2ms           
+hrc__exp2-1-5180    SCIP                TIMEOUT             
+mapping__mesh2x2_1  CP-SAT              OPTIMAL             33.5428ms           
+mapping__mesh2x2_1  HiGHS               OPTIMAL             452.852ms           
+mapping__mesh2x2_1  SCIP                OPTIMAL             134.699ms           
+mapping__mesh3x3_2  CP-SAT              OPTIMAL             2436.36ms           
+mapping__mesh3x3_2  HiGHS               OPTIMAL             621.642ms           
+mapping__mesh3x3_2  SCIP                OPTIMAL             1754.0ms            
+mapping__mesh3x3_mp CP-SAT              OPTIMAL             1277.76ms           
+mapping__mesh3x3_mp HiGHS               OPTIMAL             882.066ms           
+mapping__mesh3x3_mp SCIP                OPTIMAL             14273.8ms           
+mapping__mesh3x3_mp CP-SAT              OPTIMAL             11604.4ms           
+mapping__mesh3x3_mp HiGHS               OPTIMAL             10201.0ms           
+mapping__mesh3x3_mp SCIP                OPTIMAL             66763.4ms           
+mapping__ring_2     CP-SAT              OPTIMAL             408.982ms           
+mapping__ring_2     HiGHS               OPTIMAL             2636.16ms           
+mapping__ring_2     SCIP                OPTIMAL             2261.11ms           
+photo__photo1       CP-SAT              OPTIMAL             48.5572ms           
+photo__photo1       HiGHS               OPTIMAL             2729.43ms           
+photo__photo1       SCIP                OPTIMAL             7795.47ms           
+photo__photo2       CP-SAT              OPTIMAL             130.875ms           
+photo__photo2       HiGHS               OPTIMAL             16195.0ms           
+photo__photo2       SCIP                OPTIMAL             59470.0ms           
+radiation__01       CP-SAT              OPTIMAL             22.97ms             
+radiation__01       HiGHS               OPTIMAL             147.617ms           
+radiation__01       SCIP                OPTIMAL             92.7327ms           
+radiation__04       CP-SAT              OPTIMAL             53.9375ms           
+radiation__04       HiGHS               OPTIMAL             286.652ms           
+radiation__04       SCIP                OPTIMAL             101.877ms           
+radiation__07       CP-SAT              OPTIMAL             44.1508ms           
+radiation__07       HiGHS               OPTIMAL             398.213ms           
+radiation__07       SCIP                OPTIMAL             590.618ms           
+radiation__i6-11    CP-SAT              OPTIMAL             170.616ms           
+radiation__i6-11    HiGHS               OPTIMAL             516.974ms           
+radiation__i6-11    SCIP                OPTIMAL             343.442ms           
+radiation__i7-15    CP-SAT              OPTIMAL             2385.09ms           
+radiation__i7-15    HiGHS               OPTIMAL             4813.41ms           
+radiation__i7-15    SCIP                OPTIMAL             8403.86ms           
+table-layout__en-10 CP-SAT              OPTIMAL             50.42ms             
+table-layout__en-10 HiGHS               OPTIMAL             88.0621ms           
+table-layout__en-10 SCIP                OPTIMAL             203.343ms           
+table-layout__en-10 CP-SAT              OPTIMAL             21.1082ms           
+table-layout__en-10 HiGHS               OPTIMAL             94.9762ms           
+table-layout__en-10 SCIP                OPTIMAL             204.048ms           
+table-layout__en-12 CP-SAT              OPTIMAL             64.9997ms           
+table-layout__en-12 HiGHS               OPTIMAL             94.0833ms           
+table-layout__en-12 SCIP                OPTIMAL             73.729ms            
+table-layout__en-12 CP-SAT              OPTIMAL             35.6535ms           
+table-layout__en-12 HiGHS               OPTIMAL             196.789ms           
+table-layout__en-12 SCIP                OPTIMAL             267.1ms             
+table-layout__en-12 CP-SAT              OPTIMAL             44.6439ms           
+table-layout__en-12 HiGHS               OPTIMAL             210.229ms           
+table-layout__en-12 SCIP                OPTIMAL             285.13ms            
+
+Models Solved
+Solver              Solved / Total      Share               
+============================================================
+CP-SAT              41 / 42             98%                 
+HiGHS               36 / 42             86%                 
+SCIP                33 / 42             79%                 

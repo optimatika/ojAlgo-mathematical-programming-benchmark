@@ -1,0 +1,678 @@
+
+Environment: 12GB/18threads aarch64 [48GB/18threads, 2MB/18threads, 256kB/1thread, 64kB/1thread]
+Workers: 6, threads per worker: 3, max heap per worker: 6144m
+Models: 45 of 45 within size limits (0 not shipped), solvers: 3
+
+
+Reference values for 14 models without an expected value 2026-12-01T14:31:10.458103Z
+Model               Solver              Status              Value               
+--------------------------------------------------------------------------------
+still_life__8x8     SCIP                Reference           36.0                
+golfers__golfers_5_ SCIP                Reference           0.0                 
+still_life2__still_ SCIP                Reference           43.0                
+still_life__9x9     SCIP                Reference           43.0                
+costas-array__20    SCIP                TIMEOUT             
+golomb__10          SCIP                TIMEOUT             
+golomb__12          SCIP                TIMEOUT             
+bibd__16_04_01      SCIP                Reference           0.0                 
+still-life-wastage_ SCIP                TIMEOUT             
+steiner-triples__09 SCIP                Reference           0.0                 
+still-life-wastage_ SCIP                TIMEOUT             
+triangular__n16     SCIP                TIMEOUT             
+costas-array__15    SCIP                TIMEOUT             
+costas-array__17    SCIP                TIMEOUT             
+
+Iteration 1 with 135 model/solver pairs remaining 2026-12-01T14:41:14.934550Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+schur_numbers__5-3  HiGHS               Solved              3.94ms              3.94ms              0.0ms               0.0                 
+costas-array__6     CP-SAT              Solved              15.5562ms           15.5562ms           0.0ms               0.0                 
+bibd__09_03_01      CP-SAT              Solved              20.082ms            20.082ms            0.0ms               0.0                 
+langford__l_2_12    SCIP                Solved              84.1265ms           84.1265ms           0.0ms               0.0                 
+steiner-triples__09 CP-SAT              Solved              85.9548ms           85.9548ms           0.0ms               0.0                 
+p1f__6              SCIP                Solved              75.0029ms           75.0029ms           0.0ms               80.0                
+still_life2__still_ SCIP                Solved              2605.85ms           2605.85ms           0.0ms               18.0                
+golomb__03          CP-SAT              Solved              3.32963ms           3.32963ms           0.0ms               3.0                 
+langford__l_2_24    SCIP                Solved              4149.28ms           4149.28ms           0.0ms               0.0                 
+triangular__n10     SCIP                Solved              6251.11ms           6251.11ms           0.0ms               20.0                
+still_life__3x8     HiGHS               Solved              560.231ms           560.231ms           0.0ms               12.0                
+steiner-triples__09 HiGHS               Solved              7188.41ms           7188.41ms           0.0ms               0.0                 
+costas-array__6     HiGHS               Solved              108.404ms           108.404ms           0.0ms               0.0                 
+ghoulomb__3-4-6     SCIP                Solved              116.218ms           116.218ms           0.0ms               6.0                 
+still_life2__still_ SCIP                Solved              16.887ms            16.887ms            0.0ms               16.0                
+golfers__golfers_2_ SCIP                Solved              9.56ms              9.56ms              0.0ms               0.0                 
+golomb__03          HiGHS               Solved              3.71529ms           3.71529ms           0.0ms               3.0                 
+still_life2__still_ SCIP                Solved              1417.31ms           1417.31ms           0.0ms               28.0                
+still_life__2x4     HiGHS               Solved              7.60463ms           7.60463ms           0.0ms               6.0                 
+p1f__4              HiGHS               Solved              2.02513ms           2.02513ms           0.0ms               28.0                
+triangular__n16     CP-SAT              TIMEOUT             
+still-life-wastage_ HiGHS               TIMEOUT             
+ghoulomb__3-4-6     CP-SAT              Solved              63.6153ms           63.6153ms           0.0ms               6.0                 
+still_life__9x9     CP-SAT              Solved              813.737ms           813.737ms           0.0ms               43.0                
+still-life-wastage_ CP-SAT              TIMEOUT             
+golomb__05          SCIP                Solved              29.9126ms           29.9126ms           0.0ms               11.0                
+still_life2__still_ CP-SAT              Solved              22.7203ms           22.7203ms           0.0ms               16.0                
+bibd__06_03_02      HiGHS               Solved              12.7922ms           12.7922ms           0.0ms               0.0                 
+golfers__golfers_5_ CP-SAT              Solved              396.78ms            396.78ms            0.0ms               0.0                 
+still_life__9x9     SCIP                TIMEOUT             
+bibd__16_04_01      SCIP                Solved              4657.55ms           4657.55ms           0.0ms               0.0                 
+steiner-triples__07 HiGHS               Solved              48.8463ms           48.8463ms           0.0ms               0.0                 
+still-life-wastage_ CP-SAT              Solved              2866.93ms           2866.93ms           0.0ms               54.0                
+costas-array__15    SCIP                TIMEOUT             
+still-life-wastage_ HiGHS               TIMEOUT             
+bibd__08_04_03      HiGHS               Solved              270.42ms            270.42ms            0.0ms               0.0                 
+golomb__05          CP-SAT              Solved              19.5041ms           19.5041ms           0.0ms               11.0                
+bibd__06_03_02      CP-SAT              Solved              9.17733ms           9.17733ms           0.0ms               0.0                 
+still_life__2x4     SCIP                Solved              4.96879ms           4.96879ms           0.0ms               6.0                 
+debruijn_binary__02 SCIP                Solved              3.0525ms            3.0525ms            0.0ms               0.0                 
+still-life-wastage_ CP-SAT              Solved              1280.5ms            1280.5ms            0.0ms               43.0                
+still_life__8x8     HiGHS               Solved              14668.6ms           14668.6ms           0.0ms               36.0                
+bibd__16_04_01      CP-SAT              Solved              152.404ms           152.404ms           0.0ms               0.0                 
+steiner-triples__09 SCIP                Solved              21314.4ms           21314.4ms           0.0ms               0.0                 
+still_life2__still_ SCIP                Solved              108716.0ms          108716.0ms          0.0ms               43.0                
+costas-array__4     HiGHS               Solved              7.62442ms           7.62442ms           0.0ms               0.0                 
+still_life2__still_ HiGHS               Solved              2693.34ms           2693.34ms           0.0ms               18.0                
+costas-array__20    SCIP                TIMEOUT             
+triangular__n16     SCIP                TIMEOUT             
+langford__l_2_24    HiGHS               Solved              928.951ms           928.951ms           0.0ms               0.0                 
+langford__l_2_12    HiGHS               Solved              119.876ms           119.876ms           0.0ms               0.0                 
+langford__l_2_03    SCIP                Solved              2.33342ms           2.33342ms           0.0ms               0.0                 
+p1f__4              CP-SAT              Solved              4.754ms             4.754ms             0.0ms               28.0                
+bibd__09_03_01      HiGHS               Solved              255.829ms           255.829ms           0.0ms               0.0                 
+still-life-wastage_ CP-SAT              TIMEOUT             
+p1f__6              HiGHS               Solved              53.0216ms           53.0216ms           0.0ms               80.0                
+schur_numbers__10-3 SCIP                Solved              12.9946ms           12.9946ms           0.0ms               0.0                 
+schur_numbers__5-3  CP-SAT              Solved              3.55046ms           3.55046ms           0.0ms               0.0                 
+still-life-wastage_ HiGHS               TIMEOUT             
+costas-array__6     SCIP                Solved              22.0655ms           22.0655ms           0.0ms               0.0                 
+ghoulomb__3-3-3     CP-SAT              Solved              5.63112ms           5.63112ms           0.0ms               3.0                 
+triangular__n10     CP-SAT              Solved              15259.7ms           15259.7ms           0.0ms               20.0                
+golomb__03          SCIP                Solved              2.55987ms           2.55987ms           0.0ms               3.0                 
+still_life2__still_ HiGHS               Solved              49.8789ms           49.8789ms           0.0ms               16.0                
+still_life__4x4     HiGHS               Solved              155.195ms           155.195ms           0.0ms               8.0                 
+costas-array__4     SCIP                Solved              4.59179ms           4.59179ms           0.0ms               0.0                 
+still-life-wastage_ HiGHS               TIMEOUT             
+golfers__golfers_2_ HiGHS               Solved              12.1961ms           12.1961ms           0.0ms               0.0                 
+golomb__07          CP-SAT              Solved              263.881ms           263.881ms           0.0ms               25.0                
+golomb__10          CP-SAT              Solved              102932.0ms          102932.0ms          0.0ms               55.0                
+costas-array__17    SCIP                TIMEOUT             
+steiner-triples__07 SCIP                Solved              365.597ms           365.597ms           0.0ms               0.0                 
+golfers__golfers_5_ SCIP                Solved              10580.1ms           10580.1ms           0.0ms               0.0                 
+still_life__4x4     SCIP                Solved              153.415ms           153.415ms           0.0ms               8.0                 
+still_life__8x8     SCIP                Solved              4974.36ms           4974.36ms           0.0ms               36.0                
+golomb__07          HiGHS               Solved              1940.44ms           1940.44ms           0.0ms               25.0                
+still_life2__still_ CP-SAT              Solved              1061.5ms            1061.5ms            0.0ms               43.0                
+golomb__12          HiGHS               TIMEOUT             
+p1f__6              CP-SAT              Solved              31.7318ms           31.7318ms           0.0ms               80.0                
+golfers__golfers_2_ CP-SAT              Solved              8.89879ms           8.89879ms           0.0ms               0.0                 
+still-life-wastage_ CP-SAT              TIMEOUT             
+schur_numbers__10-3 HiGHS               Solved              5.61212ms           5.61212ms           0.0ms               0.0                 
+schur_numbers__7-3  SCIP                Solved              3.70929ms           3.70929ms           0.0ms               0.0                 
+costas-array__15    HiGHS               TIMEOUT             
+triangular__n10     HiGHS               Solved              6635.36ms           6635.36ms           0.0ms               20.0                
+costas-array__20    CP-SAT              TIMEOUT             
+still_life__3x8     SCIP                Solved              1960.87ms           1960.87ms           0.0ms               12.0                
+langford__l_2_12    CP-SAT              Solved              12.322ms            12.322ms            0.0ms               0.0                 
+bibd__08_04_03      SCIP                Solved              138.918ms           138.918ms           0.0ms               0.0                 
+costas-array__17    CP-SAT              Solved              177932.0ms          177932.0ms          0.0ms               0.0                 
+langford__l_2_24    CP-SAT              Solved              43.3918ms           43.3918ms           0.0ms               0.0                 
+schur_numbers__7-3  CP-SAT              Solved              4.71854ms           4.71854ms           0.0ms               0.0                 
+still_life__8x8     CP-SAT              Solved              150.716ms           150.716ms           0.0ms               36.0                
+debruijn_binary__02 CP-SAT              Solved              3.26296ms           3.26296ms           0.0ms               0.0                 
+ghoulomb__3-3-3     HiGHS               Solved              5.15763ms           5.15763ms           0.0ms               3.0                 
+golomb__12          SCIP                TIMEOUT             
+still_life2__still_ HiGHS               Solved              2405.15ms           2405.15ms           0.0ms               28.0                
+still_life__4x4     CP-SAT              Solved              10.9909ms           10.9909ms           0.0ms               8.0                 
+costas-array__4     CP-SAT              Solved              3.88954ms           3.88954ms           0.0ms               0.0                 
+still_life2__still_ CP-SAT              Solved              77.6146ms           77.6146ms           0.0ms               18.0                
+still-life-wastage_ SCIP                TIMEOUT             
+bibd__09_03_01      SCIP                Solved              36.6054ms           36.6054ms           0.0ms               0.0                 
+langford__l_2_03    HiGHS               Solved              0.694167ms          0.694167ms          0.0ms               0.0                 
+schur_numbers__7-3  HiGHS               Solved              3.86413ms           3.86413ms           0.0ms               0.0                 
+ghoulomb__3-4-6     HiGHS               Solved              400.56ms            400.56ms            0.0ms               6.0                 
+costas-array__20    HiGHS               TIMEOUT             
+bibd__08_04_03      CP-SAT              Solved              33.2825ms           33.2825ms           0.0ms               0.0                 
+steiner-triples__07 CP-SAT              Solved              54.8917ms           54.8917ms           0.0ms               0.0                 
+golomb__12          CP-SAT              TIMEOUT             
+ghoulomb__3-3-3     SCIP                Solved              5.99379ms           5.99379ms           0.0ms               3.0                 
+still-life-wastage_ SCIP                TIMEOUT             
+langford__l_2_03    CP-SAT              Solved              1.61429ms           1.61429ms           0.0ms               0.0                 
+bibd__16_04_01      HiGHS               Solved              17704.8ms           17704.8ms           0.0ms               0.0                 
+golfers__golfers_5_ HiGHS               Solved              17152.7ms           17152.7ms           0.0ms               0.0                 
+p1f__4              SCIP                Solved              5.75342ms           5.75342ms           0.0ms               28.0                
+still_life__3x8     CP-SAT              Solved              22.1555ms           22.1555ms           0.0ms               12.0                
+still_life2__still_ CP-SAT              Solved              84.6457ms           84.6457ms           0.0ms               28.0                
+golomb__10          HiGHS               TIMEOUT             
+golomb__05          HiGHS               Solved              40.6808ms           40.6808ms           0.0ms               11.0                
+still_life__9x9     HiGHS               Solved              68785.4ms           68785.4ms           0.0ms               43.0                
+bibd__06_03_02      SCIP                Solved              17.8737ms           17.8737ms           0.0ms               0.0                 
+schur_numbers__10-3 CP-SAT              Solved              7.65879ms           7.65879ms           0.0ms               0.0                 
+schur_numbers__5-3  SCIP                Solved              2.78467ms           2.78467ms           0.0ms               0.0                 
+debruijn_binary__02 HiGHS               Solved              1.19808ms           1.19808ms           0.0ms               0.0                 
+costas-array__17    HiGHS               TIMEOUT             
+golomb__10          SCIP                TIMEOUT             
+still_life2__still_ HiGHS               Solved              116375.0ms          116375.0ms          0.0ms               43.0                
+golomb__07          SCIP                Solved              2677.05ms           2677.05ms           0.0ms               25.0                
+still-life-wastage_ SCIP                TIMEOUT             
+still_life__2x4     CP-SAT              Solved              6.59304ms           6.59304ms           0.0ms               6.0                 
+costas-array__15    CP-SAT              Solved              17530.4ms           17530.4ms           0.0ms               0.0                 
+triangular__n16     HiGHS               TIMEOUT             
+still-life-wastage_ SCIP                Solved              156372.0ms          156372.0ms          0.0ms               43.0                
+still-life-wastage_ HiGHS               TIMEOUT             
+still-life-wastage_ SCIP                TIMEOUT             
+
+Iteration 2 with 107 model/solver pairs remaining 2026-12-01T15:12:30.974193Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+schur_numbers__5-3  HiGHS               Solved              4.24458ms           4.09229ms           0.304584ms          0.0                 
+costas-array__6     CP-SAT              Solved              14.8852ms           15.2207ms           0.671ms             0.0                 
+bibd__09_03_01      CP-SAT              Solved              18.944ms            19.513ms            1.138ms             0.0                 
+langford__l_2_12    SCIP                Solved              82.3789ms           83.2527ms           1.74762ms           0.0                 
+steiner-triples__09 CP-SAT              Solved              84.5035ms           85.2291ms           1.45125ms           0.0                 
+golomb__03          CP-SAT              Solved              2.96771ms           3.14867ms           0.361917ms          3.0                 
+p1f__6              SCIP                Solved              69.569ms            72.2859ms           5.43392ms           80.0                
+still_life__3x8     HiGHS               Solved              457.034ms           508.632ms           103.197ms           12.0                
+costas-array__6     HiGHS               Solved              93.4407ms           100.922ms           14.9634ms           0.0                 
+ghoulomb__3-4-6     SCIP                Solved              88.6684ms           102.443ms           27.5494ms           6.0                 
+still_life2__still_ SCIP                Solved              12.5098ms           14.6984ms           4.37725ms           16.0                
+golfers__golfers_2_ SCIP                Solved              6.852ms             8.206ms             2.708ms             0.0                 
+golomb__03          HiGHS               Solved              3.23746ms           3.47637ms           0.477834ms          3.0                 
+still_life__2x4     HiGHS               Solved              6.53362ms           7.06912ms           1.071ms             6.0                 
+p1f__4              HiGHS               Solved              1.87954ms           1.95233ms           0.145583ms          28.0                
+ghoulomb__3-4-6     CP-SAT              Solved              54.8289ms           59.2221ms           8.78642ms           6.0                 
+still_life2__still_ SCIP                Solved              1158.01ms           1287.66ms           259.307ms           28.0                
+still_life__9x9     CP-SAT              Solved              695.583ms           754.66ms            118.154ms           43.0                
+still_life2__still_ SCIP                Solved              2434.69ms           2520.27ms           171.156ms           18.0                
+golomb__05          SCIP                Solved              25.1422ms           27.5274ms           4.77046ms           11.0                
+still_life2__still_ CP-SAT              Solved              21.0482ms           21.8843ms           1.67208ms           16.0                
+bibd__06_03_02      HiGHS               Solved              12.5247ms           12.6585ms           0.267584ms          0.0                 
+golfers__golfers_5_ CP-SAT              Solved              357.712ms           377.246ms           39.0682ms           0.0                 
+langford__l_2_24    SCIP                Solved              4011.78ms           4080.53ms           137.506ms           0.0                 
+steiner-triples__07 HiGHS               Solved              47.2528ms           48.0496ms           1.59346ms           0.0                 
+bibd__16_04_01      SCIP                Solved              4247.82ms           4452.69ms           409.734ms           0.0                 
+triangular__n10     SCIP                Solved              5838.46ms           6044.79ms           412.659ms           20.0                
+bibd__08_04_03      HiGHS               Solved              273.581ms           272.001ms           3.16108ms           0.0                 
+golomb__05          CP-SAT              Solved              19.9121ms           19.7081ms           0.408ms             11.0                
+bibd__06_03_02      CP-SAT              Solved              7.54488ms           8.3611ms            1.63246ms           0.0                 
+still_life__2x4     SCIP                Solved              5.68775ms           5.32827ms           0.718958ms          6.0                 
+debruijn_binary__02 SCIP                Solved              3.6265ms            3.3395ms            0.574ms             0.0                 
+steiner-triples__09 HiGHS               Solved              6870.34ms           7029.38ms           318.066ms           0.0                 
+bibd__16_04_01      CP-SAT              Solved              153.232ms           152.818ms           0.828083ms          0.0                 
+costas-array__4     HiGHS               Solved              6.98958ms           7.307ms             0.634834ms          0.0                 
+still-life-wastage_ CP-SAT              Solved              3194.05ms           3030.49ms           327.126ms           54.0                
+still_life2__still_ HiGHS               Solved              2759.92ms           2726.63ms           66.5805ms           18.0                
+langford__l_2_12    HiGHS               Solved              109.168ms           114.522ms           10.7081ms           0.0                 
+langford__l_2_24    HiGHS               Solved              851.352ms           890.152ms           77.5984ms           0.0                 
+langford__l_2_03    SCIP                Solved              1.56579ms           1.9496ms            0.767626ms          0.0                 
+p1f__4              CP-SAT              Solved              3.80775ms           4.28087ms           0.94625ms           28.0                
+bibd__09_03_01      HiGHS               Solved              239.576ms           247.702ms           16.2535ms           0.0                 
+still-life-wastage_ CP-SAT              Solved              1239.15ms           1259.82ms           41.3464ms           43.0                
+p1f__6              HiGHS               Solved              49.9747ms           51.4981ms           3.04696ms           80.0                
+schur_numbers__10-3 SCIP                Solved              10.7071ms           11.8509ms           2.2875ms            0.0                 
+schur_numbers__5-3  CP-SAT              Solved              3.47504ms           3.51275ms           0.075416ms          0.0                 
+costas-array__6     SCIP                Solved              21.0551ms           21.5603ms           1.01042ms           0.0                 
+ghoulomb__3-3-3     CP-SAT              Solved              5.15058ms           5.39085ms           0.480541ms          3.0                 
+golomb__03          SCIP                Solved              2.40263ms           2.48125ms           0.15725ms           3.0                 
+still_life2__still_ HiGHS               Solved              49.083ms            49.481ms            0.795875ms          16.0                
+still_life__4x4     HiGHS               Solved              157.247ms           156.221ms           2.05179ms           8.0                 
+costas-array__4     SCIP                Solved              3.82888ms           4.21033ms           0.762916ms          0.0                 
+golfers__golfers_2_ HiGHS               Solved              10.1547ms           11.1754ms           2.04133ms           0.0                 
+golomb__07          CP-SAT              Solved              252.336ms           258.109ms           11.5453ms           25.0                
+still_life__8x8     HiGHS               Solved              15572.5ms           15120.5ms           903.919ms           36.0                
+steiner-triples__07 SCIP                Solved              311.66ms            338.629ms           53.9374ms           0.0                 
+still_life__4x4     SCIP                Solved              133.97ms            143.693ms           19.4451ms           8.0                 
+golfers__golfers_5_ SCIP                Solved              9987.8ms            10283.9ms           592.278ms           0.0                 
+still_life__8x8     SCIP                Solved              4596.3ms            4785.33ms           378.06ms            36.0                
+golomb__07          HiGHS               Solved              1675.17ms           1807.8ms            265.278ms           25.0                
+triangular__n10     CP-SAT              Solved              13844.7ms           14552.2ms           1415.0ms            20.0                
+p1f__6              CP-SAT              Solved              24.8185ms           28.2752ms           6.91329ms           80.0                
+golfers__golfers_2_ CP-SAT              Solved              7.84642ms           8.3726ms            1.05237ms           0.0                 
+schur_numbers__10-3 HiGHS               Solved              4.39242ms           5.00227ms           1.21971ms           0.0                 
+schur_numbers__7-3  SCIP                Solved              3.13017ms           3.41973ms           0.579125ms          0.0                 
+still_life2__still_ CP-SAT              Solved              1278.55ms           1170.03ms           217.05ms            43.0                
+steiner-triples__09 SCIP                Solved              22305.3ms           21809.9ms           990.848ms           0.0                 
+langford__l_2_12    CP-SAT              Solved              11.8581ms           12.0901ms           0.463917ms          0.0                 
+bibd__08_04_03      SCIP                Solved              119.602ms           129.26ms            19.3153ms           0.0                 
+langford__l_2_24    CP-SAT              Solved              44.5021ms           43.9469ms           1.11033ms           0.0                 
+schur_numbers__7-3  CP-SAT              Solved              5.05258ms           4.88556ms           0.334041ms          0.0                 
+still_life__8x8     CP-SAT              Solved              151.237ms           150.977ms           0.520583ms          36.0                
+debruijn_binary__02 CP-SAT              Solved              3.34821ms           3.30558ms           0.08525ms           0.0                 
+ghoulomb__3-3-3     HiGHS               Solved              4.96762ms           5.06263ms           0.19ms              3.0                 
+still_life__3x8     SCIP                Solved              1993.77ms           1977.32ms           32.8948ms           12.0                
+still_life__4x4     CP-SAT              Solved              10.9734ms           10.9822ms           0.0175ms            8.0                 
+costas-array__4     CP-SAT              Solved              4.37517ms           4.13235ms           0.485625ms          0.0                 
+still_life2__still_ CP-SAT              Solved              81.7756ms           79.6951ms           4.16104ms           18.0                
+still_life2__still_ HiGHS               Solved              2525.8ms            2465.48ms           120.648ms           28.0                
+bibd__09_03_01      SCIP                Solved              34.3407ms           35.473ms            2.26467ms           0.0                 
+langford__l_2_03    HiGHS               Solved              0.529792ms          0.61198ms           0.164375ms          0.0                 
+schur_numbers__7-3  HiGHS               Solved              3.91904ms           3.89158ms           0.054917ms          0.0                 
+ghoulomb__3-4-6     HiGHS               Solved              428.0ms             414.28ms            27.4395ms           6.0                 
+bibd__08_04_03      CP-SAT              Solved              29.1795ms           31.231ms            4.10308ms           0.0                 
+steiner-triples__07 CP-SAT              Solved              50.6582ms           52.7749ms           4.2335ms            0.0                 
+triangular__n10     HiGHS               Solved              6452.7ms            6544.03ms           182.659ms           20.0                
+ghoulomb__3-3-3     SCIP                Solved              5.57479ms           5.78429ms           0.419ms             3.0                 
+langford__l_2_03    CP-SAT              Solved              2.33333ms           1.97381ms           0.719041ms          0.0                 
+bibd__16_04_01      HiGHS               Solved              18799.2ms           18252.0ms           1094.39ms           0.0                 
+p1f__4              SCIP                Solved              4.88563ms           5.31952ms           0.867792ms          28.0                
+still_life__3x8     CP-SAT              Solved              21.119ms            21.6373ms           1.03654ms           12.0                
+still_life2__still_ CP-SAT              Solved              88.9295ms           86.7876ms           4.28375ms           28.0                
+golfers__golfers_5_ HiGHS               Solved              18103.4ms           17628.0ms           950.71ms            0.0                 
+golomb__05          HiGHS               Solved              42.8072ms           41.744ms            2.12642ms           11.0                
+bibd__06_03_02      SCIP                Solved              14.429ms            16.1513ms           3.44471ms           0.0                 
+schur_numbers__10-3 CP-SAT              Solved              7.41392ms           7.53635ms           0.244876ms          0.0                 
+schur_numbers__5-3  SCIP                Solved              2.41721ms           2.60094ms           0.367459ms          0.0                 
+debruijn_binary__02 HiGHS               Solved              1.06462ms           1.13135ms           0.133458ms          0.0                 
+golomb__10          CP-SAT              Solved              105301.0ms          104116.0ms          2369.18ms           55.0                
+still_life2__still_ SCIP                Solved              117058.0ms          112887.0ms          8342.34ms           43.0                
+golomb__07          SCIP                Solved              2950.21ms           2813.63ms           273.159ms           25.0                
+still_life__2x4     CP-SAT              Solved              6.96971ms           6.78138ms           0.376668ms          6.0                 
+costas-array__15    CP-SAT              Solved              16946.7ms           17238.5ms           583.714ms           0.0                 
+still_life__9x9     HiGHS               Solved              71618.8ms           70202.1ms           2833.38ms           43.0                
+costas-array__17    CP-SAT              Solved              116973.0ms          147452.0ms          60959.4ms           0.0                 
+still_life2__still_ HiGHS               Solved              113856.0ms          115115.0ms          2519.12ms           43.0                
+still-life-wastage_ SCIP                Solved              157543.0ms          156957.0ms          1170.66ms           43.0                
+
+Iteration 3 with 107 model/solver pairs remaining 2026-12-01T15:19:21.589702Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+schur_numbers__5-3  HiGHS               Solved              3.0535ms            3.94ms              1.19108ms           0.0                 
+costas-array__6     CP-SAT              Stable              13.3407ms           14.8852ms           2.2155ms            0.0                 
+langford__l_2_12    SCIP                Stable              80.6522ms           82.3789ms           3.47437ms           0.0                 
+bibd__09_03_01      CP-SAT              Stable              19.9488ms           19.9488ms           1.138ms             0.0                 
+steiner-triples__09 CP-SAT              Stable              82.2458ms           84.5035ms           3.70892ms           0.0                 
+golomb__03          CP-SAT              Stable              3.53096ms           3.32963ms           0.56325ms           3.0                 
+p1f__6              SCIP                Stable              69.8688ms           69.8688ms           5.43392ms           80.0                
+still_life__3x8     HiGHS               Solved              455.647ms           457.034ms           104.583ms           12.0                
+costas-array__6     HiGHS               Stable              92.0466ms           93.4407ms           16.3575ms           0.0                 
+ghoulomb__3-4-6     SCIP                Solved              87.7392ms           88.6684ms           28.4786ms           6.0                 
+still_life2__still_ SCIP                Solved              12.8114ms           12.8114ms           4.37725ms           16.0                
+golfers__golfers_2_ SCIP                Solved              7.13242ms           7.13242ms           2.708ms             0.0                 
+golomb__03          HiGHS               Stable              3.15767ms           3.23746ms           0.557626ms          3.0                 
+still_life__2x4     HiGHS               Stable              7.0275ms            7.0275ms            1.071ms             6.0                 
+p1f__4              HiGHS               Stable              1.89063ms           1.89063ms           0.145583ms          28.0                
+ghoulomb__3-4-6     CP-SAT              Stable              56.3237ms           56.3237ms           8.78642ms           6.0                 
+still_life2__still_ SCIP                Solved              1149.82ms           1158.01ms           267.493ms           28.0                
+still_life__9x9     CP-SAT              Solved              904.102ms           813.737ms           208.519ms           43.0                
+still_life2__still_ SCIP                Stable              2423.07ms           2434.69ms           182.785ms           18.0                
+golomb__05          SCIP                Stable              27.3668ms           27.3668ms           4.77046ms           11.0                
+still_life2__still_ CP-SAT              Stable              20.8814ms           21.0482ms           1.83888ms           16.0                
+bibd__06_03_02      HiGHS               Stable              11.5958ms           12.5247ms           1.19646ms           0.0                 
+golfers__golfers_5_ CP-SAT              Stable              352.836ms           357.712ms           43.9447ms           0.0                 
+langford__l_2_24    SCIP                Stable              3970.68ms           4011.78ms           178.608ms           0.0                 
+steiner-triples__07 HiGHS               Stable              46.1939ms           47.2528ms           2.65238ms           0.0                 
+bibd__16_04_01      SCIP                Stable              4183.74ms           4247.82ms           473.81ms            0.0                 
+triangular__n10     SCIP                Stable              5816.07ms           5838.46ms           435.045ms           20.0                
+bibd__08_04_03      HiGHS               Stable              267.289ms           270.42ms            6.29167ms           0.0                 
+golomb__05          CP-SAT              Stable              20.3426ms           19.9121ms           0.8385ms            11.0                
+bibd__06_03_02      CP-SAT              Solved              6.45733ms           7.54488ms           2.72ms              0.0                 
+still_life__2x4     SCIP                Stable              5.10013ms           5.10013ms           0.718958ms          6.0                 
+debruijn_binary__02 SCIP                Stable              3.532ms             3.532ms             0.574ms             0.0                 
+steiner-triples__09 HiGHS               Stable              6785.18ms           6870.34ms           403.234ms           0.0                 
+still-life-wastage_ CP-SAT              Stable              1444.84ms           1280.5ms            205.69ms            43.0                
+costas-array__4     HiGHS               Stable              7.39654ms           7.39654ms           0.634834ms          0.0                 
+bibd__16_04_01      CP-SAT              Stable              154.82ms            153.232ms           2.41579ms           0.0                 
+langford__l_2_24    HiGHS               Stable              793.733ms           851.352ms           135.218ms           0.0                 
+langford__l_2_12    HiGHS               Stable              101.693ms           109.168ms           18.1834ms           0.0                 
+bibd__09_03_01      HiGHS               Stable              230.759ms           239.576ms           25.0702ms           0.0                 
+langford__l_2_03    SCIP                Solved              2.90571ms           2.33342ms           1.33992ms           0.0                 
+p1f__4              CP-SAT              Solved              3.82771ms           3.82771ms           0.94625ms           28.0                
+still_life2__still_ HiGHS               Stable              2672.88ms           2693.34ms           87.0378ms           18.0                
+still-life-wastage_ CP-SAT              Solved              3596.49ms           3194.05ms           729.565ms           54.0                
+p1f__6              HiGHS               Stable              50.2411ms           50.2411ms           3.04696ms           80.0                
+schur_numbers__10-3 SCIP                Stable              12.6133ms           12.6133ms           2.2875ms            0.0                 
+schur_numbers__5-3  CP-SAT              Stable              3.41337ms           3.47504ms           0.137083ms          0.0                 
+costas-array__6     SCIP                Stable              22.6313ms           22.0655ms           1.57617ms           0.0                 
+ghoulomb__3-3-3     CP-SAT              Stable              5.14283ms           5.15058ms           0.488291ms          3.0                 
+golomb__03          SCIP                Stable              2.35896ms           2.40263ms           0.200916ms          3.0                 
+still_life2__still_ HiGHS               Stable              49.0173ms           49.083ms            0.861624ms          16.0                
+still_life__4x4     HiGHS               Stable              154.109ms           155.195ms           3.13829ms           8.0                 
+costas-array__4     SCIP                Stable              3.82421ms           3.82888ms           0.767582ms          0.0                 
+golfers__golfers_2_ HiGHS               Stable              10.1537ms           10.1547ms           2.04242ms           0.0                 
+golomb__07          CP-SAT              Stable              248.415ms           252.336ms           15.4665ms           25.0                
+still_life__8x8     HiGHS               Stable              15163.0ms           15163.0ms           903.919ms           36.0                
+steiner-triples__07 SCIP                Stable              309.043ms           311.66ms            56.5549ms           0.0                 
+still_life__4x4     SCIP                Stable              131.223ms           133.97ms            22.1919ms           8.0                 
+triangular__n10     CP-SAT              Stable              14229.8ms           14229.8ms           1415.0ms            20.0                
+still_life__8x8     SCIP                Stable              4619.07ms           4619.07ms           378.06ms            36.0                
+golfers__golfers_5_ SCIP                Stable              9765.93ms           9987.8ms            814.149ms           0.0                 
+golomb__07          HiGHS               Stable              1662.49ms           1675.17ms           277.954ms           25.0                
+p1f__6              CP-SAT              Solved              33.7045ms           31.7318ms           8.88596ms           80.0                
+golfers__golfers_2_ CP-SAT              Solved              10.3031ms           8.89879ms           2.45671ms           0.0                 
+schur_numbers__10-3 HiGHS               Solved              4.08704ms           4.39242ms           1.52508ms           0.0                 
+schur_numbers__7-3  SCIP                Solved              4.2785ms            3.70929ms           1.14833ms           0.0                 
+steiner-triples__09 SCIP                Stable              22650.5ms           22305.3ms           1336.05ms           0.0                 
+still_life2__still_ CP-SAT              Solved              983.204ms           1061.5ms            295.347ms           43.0                
+langford__l_2_12    CP-SAT              Stable              11.3265ms           11.8581ms           0.995542ms          0.0                 
+bibd__08_04_03      SCIP                Stable              131.837ms           131.837ms           19.3153ms           0.0                 
+langford__l_2_24    CP-SAT              Stable              42.6493ms           43.3918ms           1.85275ms           0.0                 
+schur_numbers__7-3  CP-SAT              Stable              4.43708ms           4.71854ms           0.6155ms            0.0                 
+still_life__8x8     CP-SAT              Stable              167.723ms           151.237ms           17.007ms            36.0                
+debruijn_binary__02 CP-SAT              Stable              3.079ms             3.26296ms           0.269208ms          0.0                 
+ghoulomb__3-3-3     HiGHS               Stable              5.14238ms           5.14238ms           0.19ms              3.0                 
+still_life__3x8     SCIP                Stable              2069.88ms           1993.77ms           109.012ms           12.0                
+still_life__4x4     CP-SAT              Stable              11.1677ms           10.9909ms           0.194292ms          8.0                 
+costas-array__4     CP-SAT              Stable              4.07921ms           4.07921ms           0.485625ms          0.0                 
+still_life2__still_ CP-SAT              Stable              80.4428ms           80.4428ms           4.16104ms           18.0                
+still_life2__still_ HiGHS               Stable              2487.23ms           2487.23ms           120.648ms           28.0                
+bibd__09_03_01      SCIP                Stable              32.9876ms           34.3407ms           3.61775ms           0.0                 
+langford__l_2_03    HiGHS               Solved              0.481458ms          0.529792ms          0.212709ms          0.0                 
+schur_numbers__7-3  HiGHS               Stable              3.80142ms           3.86413ms           0.117626ms          0.0                 
+ghoulomb__3-4-6     HiGHS               Stable              440.762ms           428.0ms             40.2019ms           6.0                 
+bibd__08_04_03      CP-SAT              Stable              29.4106ms           29.4106ms           4.10308ms           0.0                 
+steiner-triples__07 CP-SAT              Stable              52.508ms            52.508ms            4.2335ms            0.0                 
+triangular__n10     HiGHS               Stable              6535.9ms            6535.9ms            182.659ms           20.0                
+ghoulomb__3-3-3     SCIP                Stable              6.07804ms           5.99379ms           0.50325ms           3.0                 
+langford__l_2_03    CP-SAT              Solved              2.31275ms           2.31275ms           0.719041ms          0.0                 
+golfers__golfers_5_ HiGHS               Stable              18094.2ms           18094.2ms           950.71ms            0.0                 
+p1f__4              SCIP                Stable              4.78121ms           4.88563ms           0.972209ms          28.0                
+still_life__3x8     CP-SAT              Stable              21.6039ms           21.6039ms           1.03654ms           12.0                
+still_life2__still_ CP-SAT              Stable              82.2674ms           84.6457ms           6.66204ms           28.0                
+golomb__05          HiGHS               Stable              42.1253ms           42.1253ms           2.12642ms           11.0                
+bibd__16_04_01      HiGHS               Stable              18820.5ms           18799.2ms           1115.67ms           0.0                 
+bibd__06_03_02      SCIP                Solved              15.0921ms           15.0921ms           3.44471ms           0.0                 
+schur_numbers__10-3 CP-SAT              Stable              7.60858ms           7.60858ms           0.244876ms          0.0                 
+schur_numbers__5-3  SCIP                Solved              2.27275ms           2.41721ms           0.511917ms          0.0                 
+debruijn_binary__02 HiGHS               Solved              1.68188ms           1.19808ms           0.61725ms           0.0                 
+still_life2__still_ SCIP                Stable              117190.0ms          117058.0ms          8473.76ms           43.0                
+golomb__10          CP-SAT              Stable              85615.9ms           102932.0ms          19684.9ms           55.0                
+golomb__07          SCIP                Stable              2841.75ms           2841.75ms           273.159ms           25.0                
+still_life__2x4     CP-SAT              Solved              4.94396ms           6.59304ms           2.02575ms           6.0                 
+still_life__9x9     HiGHS               Stable              73848.0ms           71618.8ms           5062.54ms           43.0                
+costas-array__17    CP-SAT              UNSTABLE            
+still_life2__still_ HiGHS               Stable              119712.0ms          116375.0ms          5856.22ms           43.0                
+costas-array__15    CP-SAT              Solved              12355.0ms           16946.7ms           5175.38ms           0.0                 
+still-life-wastage_ SCIP                Stable              174266.0ms          157543.0ms          17894.3ms           43.0                
+
+Iteration 4 with 23 model/solver pairs remaining 2026-12-01T15:26:33.130256Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+schur_numbers__5-3  HiGHS               Solved              3.33012ms           3.33012ms           1.19108ms           0.0                 
+golfers__golfers_2_ SCIP                Stable              7.98813ms           7.13242ms           1.13612ms           0.0                 
+still_life2__still_ SCIP                Solved              17.7264ms           12.8114ms           5.21667ms           16.0                
+bibd__06_03_02      CP-SAT              Stable              6.98296ms           6.98296ms           1.08754ms           0.0                 
+langford__l_2_03    SCIP                Solved              1.86796ms           1.86796ms           1.33992ms           0.0                 
+p1f__4              CP-SAT              Stable              4.13883ms           3.82771ms           0.331083ms          28.0                
+ghoulomb__3-4-6     SCIP                Stable              98.7873ms           88.6684ms           11.0482ms           6.0                 
+p1f__6              CP-SAT              Solved              25.3683ms           25.3683ms           8.88596ms           80.0                
+golfers__golfers_2_ CP-SAT              Solved              8.03342ms           8.03342ms           2.45671ms           0.0                 
+schur_numbers__10-3 HiGHS               Stable              4.21721ms           4.21721ms           0.305376ms          0.0                 
+schur_numbers__7-3  SCIP                Solved              3.07863ms           3.13017ms           1.19988ms           0.0                 
+langford__l_2_03    HiGHS               Solved              0.679416ms          0.529792ms          0.197958ms          0.0                 
+langford__l_2_03    CP-SAT              Stable              2.64954ms           2.33333ms           0.336792ms          0.0                 
+still_life__3x8     HiGHS               Stable              482.356ms           457.034ms           26.7087ms           12.0                
+bibd__06_03_02      SCIP                Stable              12.6967ms           14.429ms            2.39538ms           0.0                 
+schur_numbers__5-3  SCIP                Stable              2.39775ms           2.39775ms           0.144458ms          0.0                 
+debruijn_binary__02 HiGHS               Solved              1.33754ms           1.33754ms           0.61725ms           0.0                 
+still_life__2x4     CP-SAT              Solved              5.06704ms           5.06704ms           2.02575ms           6.0                 
+still_life2__still_ SCIP                Stable              1294.42ms           1158.01ms           144.603ms           28.0                
+still_life__9x9     CP-SAT              Solved              738.663ms           738.663ms           208.519ms           43.0                
+still_life2__still_ CP-SAT              Solved              861.94ms            983.204ms           416.611ms           43.0                
+still-life-wastage_ CP-SAT              Solved              2725.08ms           3194.05ms           871.414ms           54.0                
+costas-array__15    CP-SAT              Solved              14650.0ms           14650.0ms           4591.66ms           0.0                 
+
+Iteration 5 with 13 model/solver pairs remaining 2026-12-01T15:28:05.673715Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+still_life2__still_ SCIP                Solved              13.8012ms           13.8012ms           4.91504ms           16.0                
+schur_numbers__5-3  HiGHS               Stable              3.65217ms           3.33012ms           0.598667ms          0.0                 
+golfers__golfers_2_ CP-SAT              Solved              8.14654ms           8.14654ms           2.26971ms           0.0                 
+schur_numbers__7-3  SCIP                Solved              2.62213ms           3.07863ms           1.65638ms           0.0                 
+langford__l_2_03    HiGHS               Solved              0.482583ms          0.482583ms          0.197958ms          0.0                 
+p1f__6              CP-SAT              Solved              24.3147ms           25.3683ms           9.38983ms           80.0                
+debruijn_binary__02 HiGHS               Solved              1.45825ms           1.45825ms           0.344333ms          0.0                 
+still_life__2x4     CP-SAT              Stable              5.7875ms            5.06704ms           0.843542ms          6.0                 
+langford__l_2_03    SCIP                Solved              2.65204ms           2.65204ms           1.03775ms           0.0                 
+still_life__9x9     CP-SAT              Solved              738.442ms           738.663ms           165.66ms            43.0                
+still_life2__still_ CP-SAT              Solved              783.069ms           861.94ms            200.135ms           43.0                
+still-life-wastage_ CP-SAT              Solved              1961.36ms           2725.08ms           1635.14ms           54.0                
+costas-array__15    CP-SAT              Solved              8908.21ms           12355.0ms           5741.8ms            0.0                 
+
+Iteration 6 with 11 model/solver pairs remaining 2026-12-01T15:31:33.836387Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+still_life2__still_ SCIP                Solved              13.7514ms           13.8012ms           3.975ms             16.0                
+golfers__golfers_2_ CP-SAT              Stable              7.1775ms            8.03342ms           0.969042ms          0.0                 
+schur_numbers__7-3  SCIP                Solved              2.1765ms            2.62213ms           0.902125ms          0.0                 
+langford__l_2_03    HiGHS               Solved              0.553ms             0.553ms             0.196833ms          0.0                 
+langford__l_2_03    SCIP                Solved              2.73029ms           2.65204ms           0.862333ms          0.0                 
+debruijn_binary__02 HiGHS               Solved              1.92354ms           1.45825ms           0.585999ms          0.0                 
+p1f__6              CP-SAT              Stable              28.6524ms           25.3683ms           4.33775ms           80.0                
+still_life__9x9     CP-SAT              Stable              789.536ms           738.663ms           51.0941ms           43.0                
+still_life2__still_ CP-SAT              Stable              880.45ms            861.94ms            97.3811ms           43.0                
+still-life-wastage_ CP-SAT              Solved              3046.01ms           2725.08ms           1084.65ms           54.0                
+costas-array__15    CP-SAT              Solved              16396.9ms           14650.0ms           7488.71ms           0.0                 
+
+Iteration 7 with 7 model/solver pairs remaining 2026-12-01T15:35:54.614599Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+still_life2__still_ SCIP                Stable              14.086ms            13.8012ms           0.334584ms          16.0                
+debruijn_binary__02 HiGHS               Solved              1.68958ms           1.68958ms           0.465291ms          0.0                 
+langford__l_2_03    HiGHS               Solved              1.35525ms           0.553ms             0.872667ms          0.0                 
+langford__l_2_03    SCIP                Stable              2.62575ms           2.65204ms           0.104542ms          0.0                 
+schur_numbers__7-3  SCIP                Solved              3.22258ms           2.62213ms           1.04608ms           0.0                 
+still-life-wastage_ CP-SAT              Solved              2542.61ms           2542.61ms           1084.65ms           54.0                
+costas-array__15    CP-SAT              Solved              10104.1ms           10104.1ms           7488.71ms           0.0                 
+
+Iteration 8 with 5 model/solver pairs remaining 2026-12-01T15:38:30.940238Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+langford__l_2_03    HiGHS               Solved              1.43521ms           1.35525ms           0.882209ms          0.0                 
+debruijn_binary__02 HiGHS               Solved              2.1875ms            1.92354ms           0.497916ms          0.0                 
+schur_numbers__7-3  SCIP                Solved              2.94367ms           2.94367ms           1.04608ms           0.0                 
+still-life-wastage_ CP-SAT              Stable              2777.54ms           2777.54ms           503.395ms           54.0                
+costas-array__15    CP-SAT              Solved              12948.9ms           12948.9ms           6292.84ms           0.0                 
+
+Iteration 9 with 4 model/solver pairs remaining 2026-12-01T15:39:31.091267Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+debruijn_binary__02 HiGHS               Solved              1.86387ms           1.86387ms           0.497916ms          0.0                 
+langford__l_2_03    HiGHS               Solved              0.548ms             1.35525ms           0.887209ms          0.0                 
+schur_numbers__7-3  SCIP                Stable              2.917ms             2.94367ms           0.305583ms          0.0                 
+costas-array__15    CP-SAT              Solved              14048.9ms           12948.9ms           3944.82ms           0.0                 
+
+Iteration 10 with 3 model/solver pairs remaining 2026-12-01T15:44:04.298998Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+langford__l_2_03    HiGHS               Solved              0.429458ms          0.548ms             1.00575ms           0.0                 
+debruijn_binary__02 HiGHS               Solved              1.64071ms           1.86387ms           0.546791ms          0.0                 
+costas-array__15    CP-SAT              Solved              10818.2ms           12948.9ms           3230.73ms           0.0                 
+
+Iteration 11 with 3 model/solver pairs remaining 2026-12-01T15:48:25.302007Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+langford__l_2_03    HiGHS               Solved              0.751875ms          0.548ms             0.322417ms          0.0                 
+debruijn_binary__02 HiGHS               Stable              1.60396ms           1.64071ms           0.259917ms          0.0                 
+costas-array__15    CP-SAT              Solved              20735.6ms           14048.9ms           9917.4ms            0.0                 
+
+Iteration 12 with 2 model/solver pairs remaining 2026-12-01T15:52:45.070798Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+langford__l_2_03    HiGHS               Solved              0.721875ms          0.721875ms          0.322417ms          0.0                 
+costas-array__15    CP-SAT              Solved              18373.7ms           18373.7ms           9917.4ms            0.0                 
+
+Iteration 13 with 2 model/solver pairs remaining 2026-12-01T15:56:54.994992Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+langford__l_2_03    HiGHS               Stable              0.85525ms           0.751875ms          0.133375ms          0.0                 
+costas-array__15    CP-SAT              Solved              5751.55ms           18373.7ms           14984.0ms           0.0                 
+
+Iteration 14 with 1 model/solver pairs remaining 2026-12-01T15:57:58.767212Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+costas-array__15    CP-SAT              Solved              20308.4ms           18373.7ms           14556.8ms           0.0                 
+
+Iteration 15 with 1 model/solver pairs remaining 2026-12-01T16:02:28.364657Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+costas-array__15    CP-SAT              Solved              5728.06ms           5751.55ms           14580.3ms           0.0                 
+
+Iteration 16 with 1 model/solver pairs remaining 2026-12-01T16:04:16.519808Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+costas-array__15    CP-SAT              Solved              23787.4ms           20308.4ms           18059.4ms           0.0                 
+
+Iteration 17 with 1 model/solver pairs remaining 2026-12-01T16:08:34.629327Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+costas-array__15    CP-SAT              Solved              9873.18ms           9873.18ms           18059.4ms           0.0                 
+
+Iteration 18 with 1 model/solver pairs remaining 2026-12-01T16:11:29.441346Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+costas-array__15    CP-SAT              Solved              5731.55ms           9873.18ms           18055.9ms           0.0                 
+
+Iteration 19 with 1 model/solver pairs remaining 2026-12-01T16:15:11.388110Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+costas-array__15    CP-SAT              Solved              17511.1ms           9873.18ms           11779.6ms           0.0                 
+
+Iteration 20 with 1 model/solver pairs remaining 2026-12-01T16:16:12.850637Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+costas-array__15    CP-SAT              Capped              19112.3ms           17511.1ms           13380.8ms           0.0                 
+
+Final Results
+Model               Solver              Status              Time                
+================================================================================
+bibd__06_03_02      CP-SAT              OPTIMAL             6.98296ms           
+bibd__06_03_02      HiGHS               OPTIMAL             12.5247ms           
+bibd__06_03_02      SCIP                OPTIMAL             14.429ms            
+bibd__08_04_03      CP-SAT              OPTIMAL             29.4106ms           
+bibd__08_04_03      HiGHS               OPTIMAL             270.42ms            
+bibd__08_04_03      SCIP                OPTIMAL             131.837ms           
+bibd__09_03_01      CP-SAT              OPTIMAL             19.9488ms           
+bibd__09_03_01      HiGHS               OPTIMAL             239.576ms           
+bibd__09_03_01      SCIP                OPTIMAL             34.3407ms           
+bibd__16_04_01      CP-SAT              OPTIMAL             153.232ms           
+bibd__16_04_01      HiGHS               OPTIMAL             18799.2ms           
+bibd__16_04_01      SCIP                OPTIMAL             4247.82ms           
+costas-array__15    CP-SAT              OPTIMAL             17511.1ms           
+costas-array__15    HiGHS               TIMEOUT             
+costas-array__15    SCIP                TIMEOUT             
+costas-array__17    CP-SAT              UNSTABLE            
+costas-array__17    HiGHS               TIMEOUT             
+costas-array__17    SCIP                TIMEOUT             
+costas-array__20    CP-SAT              TIMEOUT             
+costas-array__20    HiGHS               TIMEOUT             
+costas-array__20    SCIP                TIMEOUT             
+costas-array__4     CP-SAT              OPTIMAL             4.07921ms           
+costas-array__4     HiGHS               OPTIMAL             7.39654ms           
+costas-array__4     SCIP                OPTIMAL             3.82888ms           
+costas-array__6     CP-SAT              OPTIMAL             14.8852ms           
+costas-array__6     HiGHS               OPTIMAL             93.4407ms           
+costas-array__6     SCIP                OPTIMAL             22.0655ms           
+debruijn_binary__02 CP-SAT              OPTIMAL             3.26296ms           
+debruijn_binary__02 HiGHS               OPTIMAL             1.64071ms           
+debruijn_binary__02 SCIP                OPTIMAL             3.532ms             
+ghoulomb__3-3-3     CP-SAT              OPTIMAL             5.15058ms           
+ghoulomb__3-3-3     HiGHS               OPTIMAL             5.14238ms           
+ghoulomb__3-3-3     SCIP                OPTIMAL             5.99379ms           
+ghoulomb__3-4-6     CP-SAT              OPTIMAL             56.3237ms           
+ghoulomb__3-4-6     HiGHS               OPTIMAL             428.0ms             
+ghoulomb__3-4-6     SCIP                OPTIMAL             88.6684ms           
+golfers__golfers_2_ CP-SAT              OPTIMAL             8.03342ms           
+golfers__golfers_2_ HiGHS               OPTIMAL             10.1547ms           
+golfers__golfers_2_ SCIP                OPTIMAL             7.13242ms           
+golfers__golfers_5_ CP-SAT              OPTIMAL             357.712ms           
+golfers__golfers_5_ HiGHS               OPTIMAL             18094.2ms           
+golfers__golfers_5_ SCIP                OPTIMAL             9987.8ms            
+golomb__03          CP-SAT              OPTIMAL             3.32963ms           
+golomb__03          HiGHS               OPTIMAL             3.23746ms           
+golomb__03          SCIP                OPTIMAL             2.40263ms           
+golomb__05          CP-SAT              OPTIMAL             19.9121ms           
+golomb__05          HiGHS               OPTIMAL             42.1253ms           
+golomb__05          SCIP                OPTIMAL             27.3668ms           
+golomb__07          CP-SAT              OPTIMAL             252.336ms           
+golomb__07          HiGHS               OPTIMAL             1675.17ms           
+golomb__07          SCIP                OPTIMAL             2841.75ms           
+golomb__10          CP-SAT              OPTIMAL             102932.0ms          
+golomb__10          HiGHS               TIMEOUT             
+golomb__10          SCIP                TIMEOUT             
+golomb__12          CP-SAT              TIMEOUT             
+golomb__12          HiGHS               TIMEOUT             
+golomb__12          SCIP                TIMEOUT             
+langford__l_2_03    CP-SAT              OPTIMAL             2.33333ms           
+langford__l_2_03    HiGHS               OPTIMAL             0.751875ms          
+langford__l_2_03    SCIP                OPTIMAL             2.65204ms           
+langford__l_2_12    CP-SAT              OPTIMAL             11.8581ms           
+langford__l_2_12    HiGHS               OPTIMAL             109.168ms           
+langford__l_2_12    SCIP                OPTIMAL             82.3789ms           
+langford__l_2_24    CP-SAT              OPTIMAL             43.3918ms           
+langford__l_2_24    HiGHS               OPTIMAL             851.352ms           
+langford__l_2_24    SCIP                OPTIMAL             4011.78ms           
+p1f__4              CP-SAT              OPTIMAL             3.82771ms           
+p1f__4              HiGHS               OPTIMAL             1.89063ms           
+p1f__4              SCIP                OPTIMAL             4.88563ms           
+p1f__6              CP-SAT              OPTIMAL             25.3683ms           
+p1f__6              HiGHS               OPTIMAL             50.2411ms           
+p1f__6              SCIP                OPTIMAL             69.8688ms           
+schur_numbers__10-3 CP-SAT              OPTIMAL             7.60858ms           
+schur_numbers__10-3 HiGHS               OPTIMAL             4.21721ms           
+schur_numbers__10-3 SCIP                OPTIMAL             12.6133ms           
+schur_numbers__5-3  CP-SAT              OPTIMAL             3.47504ms           
+schur_numbers__5-3  HiGHS               OPTIMAL             3.33012ms           
+schur_numbers__5-3  SCIP                OPTIMAL             2.39775ms           
+schur_numbers__7-3  CP-SAT              OPTIMAL             4.71854ms           
+schur_numbers__7-3  HiGHS               OPTIMAL             3.86413ms           
+schur_numbers__7-3  SCIP                OPTIMAL             2.94367ms           
+steiner-triples__07 CP-SAT              OPTIMAL             52.508ms            
+steiner-triples__07 HiGHS               OPTIMAL             47.2528ms           
+steiner-triples__07 SCIP                OPTIMAL             311.66ms            
+steiner-triples__09 CP-SAT              OPTIMAL             84.5035ms           
+steiner-triples__09 HiGHS               OPTIMAL             6870.34ms           
+steiner-triples__09 SCIP                OPTIMAL             22305.3ms           
+still-life-wastage_ CP-SAT              OPTIMAL             1280.5ms            
+still-life-wastage_ HiGHS               TIMEOUT             
+still-life-wastage_ SCIP                OPTIMAL             157543.0ms          
+still-life-wastage_ CP-SAT              OPTIMAL             2777.54ms           
+still-life-wastage_ HiGHS               TIMEOUT             
+still-life-wastage_ SCIP                TIMEOUT             
+still-life-wastage_ CP-SAT              TIMEOUT             
+still-life-wastage_ HiGHS               TIMEOUT             
+still-life-wastage_ SCIP                TIMEOUT             
+still-life-wastage_ CP-SAT              TIMEOUT             
+still-life-wastage_ HiGHS               TIMEOUT             
+still-life-wastage_ SCIP                TIMEOUT             
+still-life-wastage_ CP-SAT              TIMEOUT             
+still-life-wastage_ HiGHS               TIMEOUT             
+still-life-wastage_ SCIP                TIMEOUT             
+still_life2__still_ CP-SAT              OPTIMAL             21.0482ms           
+still_life2__still_ HiGHS               OPTIMAL             49.083ms            
+still_life2__still_ SCIP                OPTIMAL             13.8012ms           
+still_life2__still_ CP-SAT              OPTIMAL             80.4428ms           
+still_life2__still_ HiGHS               OPTIMAL             2693.34ms           
+still_life2__still_ SCIP                OPTIMAL             2434.69ms           
+still_life2__still_ CP-SAT              OPTIMAL             84.6457ms           
+still_life2__still_ HiGHS               OPTIMAL             2487.23ms           
+still_life2__still_ SCIP                OPTIMAL             1158.01ms           
+still_life2__still_ CP-SAT              OPTIMAL             861.94ms            
+still_life2__still_ HiGHS               OPTIMAL             116375.0ms          
+still_life2__still_ SCIP                OPTIMAL             117058.0ms          
+still_life__2x4     CP-SAT              OPTIMAL             5.06704ms           
+still_life__2x4     HiGHS               OPTIMAL             7.0275ms            
+still_life__2x4     SCIP                OPTIMAL             5.10013ms           
+still_life__3x8     CP-SAT              OPTIMAL             21.6039ms           
+still_life__3x8     HiGHS               OPTIMAL             457.034ms           
+still_life__3x8     SCIP                OPTIMAL             1993.77ms           
+still_life__4x4     CP-SAT              OPTIMAL             10.9909ms           
+still_life__4x4     HiGHS               OPTIMAL             155.195ms           
+still_life__4x4     SCIP                OPTIMAL             133.97ms            
+still_life__8x8     CP-SAT              OPTIMAL             151.237ms           
+still_life__8x8     HiGHS               OPTIMAL             15163.0ms           
+still_life__8x8     SCIP                OPTIMAL             4619.07ms           
+still_life__9x9     CP-SAT              OPTIMAL             738.663ms           
+still_life__9x9     HiGHS               OPTIMAL             71618.8ms           
+still_life__9x9     SCIP                TIMEOUT             
+triangular__n10     CP-SAT              OPTIMAL             14229.8ms           
+triangular__n10     HiGHS               OPTIMAL             6535.9ms            
+triangular__n10     SCIP                OPTIMAL             5838.46ms           
+triangular__n16     CP-SAT              TIMEOUT             
+triangular__n16     HiGHS               TIMEOUT             
+triangular__n16     SCIP                TIMEOUT             
+
+Models Solved
+Solver              Solved / Total      Share               
+============================================================
+CP-SAT              38 / 45             84%                 
+HiGHS               34 / 45             76%                 
+SCIP                34 / 45             76%                 
