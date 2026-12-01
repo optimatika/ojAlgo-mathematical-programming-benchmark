@@ -82,13 +82,17 @@ public final class Contender {
     public static final String OJALGO_MIP_DUAL_SPARSE = "ojAlgo-MIP-dual-S";
     public static final String OJALGO_MIP_PRIM_DENSE = "ojAlgo-MIP-prim-D";
     public static final String OJALGO_MIP_PRIM_SPARSE = "ojAlgo-MIP-prim-S";
+
     public static final String OJALGO_QP = "ojAlgo-QP";
-    public static final String OJALGO_QP_ADMM = "ojAlgo-QP-ADMM";
-    public static final String OJALGO_QP_ASET = "ojAlgo-QP-ASET";
-    public static final String OJALGO_QP_ASET_NULLSPACE_DENSE = "ojAlgo-QP-ASET-NSP-D";
-    public static final String OJALGO_QP_ASET_NULLSPACE_SPARSE = "ojAlgo-QP-ASET-NSP-S";
-    public static final String OJALGO_QP_ASET_PLAIN_DENSE = "ojAlgo-QP-ASET-PLN-D";
-    public static final String OJALGO_QP_ASET_PLAIN_SPARSE = "ojAlgo-QP-ASET-PLN-S";
+
+    public static final String OJALGO_QP_ADMM = "ojAlgo-ADMM";
+
+    public static final String OJALGO_QP_ASET = "ojAlgo-ASET";
+    public static final String OJALGO_QP_ASET_NULLSPACE_DENSE = "ojAlgo-ASET-NSP-D";
+    public static final String OJALGO_QP_ASET_NULLSPACE_SPARSE = "ojAlgo-ASET-NSP-S";
+    public static final String OJALGO_QP_ASET_PLAIN_DENSE = "ojAlgo-ASET-PLN-D";
+    public static final String OJALGO_QP_ASET_PLAIN_SPARSE = "ojAlgo-ASET-PLN-S";
+
     public static final String OJALGO_QP_CG_ID = "ojAlgo-QP-CG-id";
     public static final String OJALGO_QP_CG_JACOBI = "ojAlgo-QP-CG-jacobi";
     public static final String OJALGO_QP_CG_SSORP = "ojAlgo-QP-CG-ssorp";
@@ -118,24 +122,6 @@ public final class Contender {
      * the HiGHS integration would then bind to instead of the system one.
      */
     static final Map<String, Supplier<ExpressionsBasedModel.Integration<?>>> INTEGRATIONS = new HashMap<>();
-
-    /**
-     * The integration a contender name stands for: one registered here, or a {@link StrategyVariant}, whose
-     * name says what it is. Null if the name is neither.
-     *
-     * @param maxWaitTime ms, how long the caller waits for a result. A {@link StrategyVariant} stops itself,
-     *        and returns the best solution it has, before that.
-     */
-    static ExpressionsBasedModel.Integration<?> integration(final String name, final long maxWaitTime) {
-        Supplier<ExpressionsBasedModel.Integration<?>> supplier = INTEGRATIONS.get(name);
-        if (supplier != null) {
-            return supplier.get();
-        }
-        if (name.startsWith(StrategyVariant.PREFIX)) {
-            return StrategyVariant.parse(name).toIntegration(maxWaitTime * 8L / 10L);
-        }
-        return null;
-    }
 
     static {
 
@@ -280,6 +266,24 @@ public final class Contender {
             opt.sparse = Boolean.TRUE;
         }));
 
+    }
+
+    /**
+     * The integration a contender name stands for: one registered here, or a {@link StrategyVariant}, whose
+     * name says what it is. Null if the name is neither.
+     *
+     * @param maxWaitTime ms, how long the caller waits for a result. A {@link StrategyVariant} stops itself,
+     *                    and returns the best solution it has, before that.
+     */
+    static ExpressionsBasedModel.Integration<?> integration(final String name, final long maxWaitTime) {
+        Supplier<ExpressionsBasedModel.Integration<?>> supplier = INTEGRATIONS.get(name);
+        if (supplier != null) {
+            return supplier.get();
+        }
+        if (name.startsWith(StrategyVariant.PREFIX)) {
+            return StrategyVariant.parse(name).toIntegration(maxWaitTime * 8L / 10L);
+        }
+        return null;
     }
 
 }

@@ -26,8 +26,8 @@ import org.ojalgo.benchmark.Contender;
 import org.ojalgo.concurrent.Parallelism;
 
 /**
- * As {@link EvaluateRelaxedMIPLIB}, but for the models up to 1k variables and constraints, with CPLEX among
- * the solvers - the free version of CPLEX solves models up to that size.
+ * As {@link EvaluateRelaxedMIPLIB}, but for the models up to 1k variables and constraints, and with
+ * contenders that can't be used in published results.
  */
 public final class EvaluateRelaxedMIPLIB1k extends AbstractRelaxedMIPLIB {
 

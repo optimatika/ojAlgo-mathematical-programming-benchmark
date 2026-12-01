@@ -26,14 +26,8 @@ import org.ojalgo.benchmark.Contender;
 import org.ojalgo.concurrent.Parallelism;
 
 /**
- * Different from {@link BenchmarkRelaxedMIPLIB} in that it:
- * <ul>
- * <li>Leaves out the slow pure Java solver, Hipparchus - its dense simplex runs into the timeout on many of
- * the larger models.
- * <li>Uses 3 workers rather than the default.
- * </ul>
- * The models up to 10k variables and constraints. {@link EvaluateRelaxedMIPLIB1k} is the same for the models
- * up to 1k, with CPLEX too.
+ * As {@link BenchmarkRelaxedMIPLIB}, but adapted to run smoothly - without contenders that time out on many
+ * of the models, and with a bit of parallelism.
  */
 public final class EvaluateRelaxedMIPLIB extends AbstractRelaxedMIPLIB {
 

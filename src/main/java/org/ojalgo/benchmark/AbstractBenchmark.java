@@ -104,7 +104,7 @@ public abstract class AbstractBenchmark {
          * difference dominates, so read those times as "it worked", not as measurements, and don't compare
          * them against a longer run.
          */
-        public int maxIterations = 10;
+        public int maxIterations = 20;
         /**
          * Models with more variables, or more constraints, than this are left out. Checked on the parsed
          * model.
@@ -156,19 +156,6 @@ public abstract class AbstractBenchmark {
         public String path(final String modelName) {
             return pathPrefix + modelName + pathSuffix;
         }
-
-    }
-
-    /**
-     * How a model/solver pair ended
-     *
-     * @param state The state the solver returned – FAILED when it returned nothing (timeout or error)
-     * @param value The objective function value of the solution returned – NaN when there is no (feasible
-     *        and valid) solution
-     * @param time ms – NaN when there is no result
-     * @param solved Whether the pair counts as solved: optimal, the expected value and a valid solution
-     */
-    public record Outcome(Optimisation.State state, double value, double time, boolean solved) {
 
     }
 
@@ -235,6 +222,19 @@ public abstract class AbstractBenchmark {
             builder.append("]");
             return builder.toString();
         }
+    }
+
+    /**
+     * How a model/solver pair ended
+     *
+     * @param state  The state the solver returned – FAILED when it returned nothing (timeout or error)
+     * @param value  The objective function value of the solution returned – NaN when there is no (feasible
+     *               and valid) solution
+     * @param time   ms – NaN when there is no result
+     * @param solved Whether the pair counts as solved: optimal, the expected value and a valid solution
+     */
+    public record Outcome(Optimisation.State state, double value, double time, boolean solved) {
+
     }
 
     enum FailReason {
@@ -591,8 +591,6 @@ public abstract class AbstractBenchmark {
 
             String filePath = configuration.path(model);
             String clPath = filePath.startsWith("/") ? filePath.substring(1) : filePath;
-            ExpressionsBasedModel.FileFormat format = AbstractBenchmark.format(clPath);
-
             try (InputStream input = Thread.currentThread().getContextClassLoader().getResourceAsStream(clPath)) {
 
                 if (input == null) {
@@ -600,7 +598,7 @@ public abstract class AbstractBenchmark {
                     continue;
                 }
 
-                ExpressionsBasedModel parsed = ExpressionsBasedModel.parse(input, format);
+                ExpressionsBasedModel parsed = AbstractBenchmark.parse(input, clPath);
 
                 if (configuration.relax) {
                     parsed.relax();
@@ -832,8 +830,8 @@ public abstract class AbstractBenchmark {
                 if (!subResults.consistent || !mainResults.isConsistent()) {
 
                     // Repeated solves, within this pass or across passes, didn't agree
-                    log.columns(WIDTH, name, modelSolverPair.solver, FailReason.UNSTABLE, AbstractBenchmark.toLogTime(subResults.time),
-                            "solves disagree", "", AbstractBenchmark.toLogValue(latest.getValue()));
+                    log.columns(WIDTH, name, modelSolverPair.solver, FailReason.UNSTABLE, AbstractBenchmark.toLogTime(subResults.time), "solves disagree", "",
+                            AbstractBenchmark.toLogValue(latest.getValue()));
                     totReasons.put(modelSolverPair, FailReason.UNSTABLE);
                     iterDone.add(modelSolverPair);
 
@@ -849,8 +847,8 @@ public abstract class AbstractBenchmark {
                     } else {
                         reason = FailReason.WRONG;
                     }
-                    log.columns(WIDTH, name, modelSolverPair.solver, reason, AbstractBenchmark.toLogTime(subResults.time),
-                            latest.getState(), "", AbstractBenchmark.toLogValue(latest.getValue()));
+                    log.columns(WIDTH, name, modelSolverPair.solver, reason, AbstractBenchmark.toLogTime(subResults.time), latest.getState(), "",
+                            AbstractBenchmark.toLogValue(latest.getValue()));
                     totReasons.put(modelSolverPair, reason);
                     iterDone.add(modelSolverPair);
 
@@ -864,8 +862,8 @@ public abstract class AbstractBenchmark {
                 } else if (!subResults.valid) {
 
                     // The value agrees - otherwise it would be WRONG
-                    log.columns(WIDTH, name, modelSolverPair.solver, FailReason.INVALID, AbstractBenchmark.toLogTime(subResults.time),
-                            "solution infeasible", "", AbstractBenchmark.toLogValue(latest.getValue()));
+                    log.columns(WIDTH, name, modelSolverPair.solver, FailReason.INVALID, AbstractBenchmark.toLogTime(subResults.time), "solution infeasible",
+                            "", AbstractBenchmark.toLogValue(latest.getValue()));
                     totReasons.put(modelSolverPair, FailReason.INVALID);
                     iterDone.add(modelSolverPair);
 
@@ -1086,6 +1084,17 @@ public abstract class AbstractBenchmark {
         env.forEach(builder::env);
 
         return builder.build();
+    }
+
+    /**
+     * Reads a model file: a qpsolvers NumPy archive ({@code .npz}, see {@link QPSolversProblem}), or else one
+     * of the file formats {@link ExpressionsBasedModel} reads, chosen by {@link #format(String)}.
+     */
+    static ExpressionsBasedModel parse(final InputStream input, final String path) {
+        if (path.endsWith(".npz")) {
+            return QPSolversProblem.parse(input);
+        }
+        return ExpressionsBasedModel.parse(input, AbstractBenchmark.format(path));
     }
 
     /**

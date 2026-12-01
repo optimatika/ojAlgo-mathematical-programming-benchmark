@@ -112,7 +112,7 @@ public abstract class ForkedTask {
         String classLoaderPath = modelFilePath.startsWith("/") ? modelFilePath.substring(1) : modelFilePath;
         try (InputStream input = Thread.currentThread().getContextClassLoader().getResourceAsStream(classLoaderPath)) {
 
-            ExpressionsBasedModel parsedMPS = ExpressionsBasedModel.parse(input, AbstractBenchmark.format(classLoaderPath));
+            ExpressionsBasedModel parsedMPS = AbstractBenchmark.parse(input, classLoaderPath);
 
             if (relax) {
                 parsedMPS.relax();

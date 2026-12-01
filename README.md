@@ -13,17 +13,20 @@ All model files, and the metadata that comes with them, are provided by the `opt
 | Meszaros | LP | `org.ojalgo.benchmark.linear.meszaros` | - |
 | [MIPLIB](https://miplib.zib.de/), relaxed | LP (the MIPLIB models with the integer property removed) | `org.ojalgo.benchmark.linear.miplib` | `miplib_lp.solu` |
 | [Maros-Meszaros](https://www.doc.ic.ac.uk/~im/) | Convex QP | `org.ojalgo.benchmark.convex.marosmeszaros` | `00README.CSV` |
+| [MPC](https://github.com/qpsolvers/mpc_qpbenchmark) (qpbenchmark) | Convex QP, from model predictive control in robotics | `org.ojalgo.benchmark.convex.mpc` | `QPBENCHMARK-MPC.solu` |
 | [QPLIB](https://qplib.zib.de/) | QP/QCQP, continuous and integer | `org.ojalgo.benchmark.qplib` | `instancedata.csv` |
 | [MIPLIB](https://miplib.zib.de/) | MIP | `org.ojalgo.benchmark.integer.miplib` | `miplib.solu` |
 | [MiniZinc](https://github.com/MiniZinc/minizinc-benchmarks) | MIP (constraint programming problems, linearised by MiniZinc), by category | `org.ojalgo.benchmark.integer.minizinc` | `MINIZINC.solu` |
 
 Maros-Meszaros and QPLIB also have metadata files describing each model (problem type, convexity, size...) that models can be filtered on.
 
+The MPC models are NumPy `.npz` archives in the layout qpsolvers saves - P, q, G, h, A, b, lb and ub. `QPSolversProblem` turns one into an `ExpressionsBasedModel`, and model files ending `.npz` are read that way.
+
 The MiniZinc models are FlatZinc files, compiled with MiniZinc's linear library, one folder per category - scheduling, routing, puzzle... Each can be filtered on its category, problem and reference result - `AbstractMiniZinc.filter(configuration, info -> ...)` - and `AbstractMiniZinc.retainCategories(configuration, args)` keeps only the categories given as arguments, and labels the run with them, so that categories can be run one at a time. The expected values are the optimal ones in `MINIZINC.solu`, and 0 for the satisfaction problems it has a solution to - those have no objective. There is no standard MiniZinc benchmark yet: `MiniZincNativeSolvers` runs the native solvers, and its results are what an easy set, one for all categories, is to be decided from.
 
 ## Benchmark classes
 
-Each set has a `BenchmarkXYZ` class with its standard configuration. Relaxed MIPLIB also has two `Evaluate` classes, without Hipparchus - too slow on the larger models - and with 3 workers. `EvaluateRelaxedMIPLIB1k` adds CPLEX, for the models up to 1k. Only Netlib, Maros-Meszaros and MIPLIB are used for published results:
+Each set has a `BenchmarkXYZ` class, for running the benchmark with its standard configuration and a single worker. Some sets also have `EvaluateXYZ` classes: the same benchmark adapted to run smoothly - without contenders that time out a lot, and with some parallelism - and possibly with contenders that can't be used in published results. Only Netlib, Maros-Meszaros and MIPLIB are used for published results:
 
 | Class | Published | Models | Solvers |
 |-------|-----------|--------|---------|
@@ -35,6 +38,8 @@ Each set has a `BenchmarkXYZ` class with its standard configuration. Relaxed MIP
 | `BenchmarkRelaxedMIPLIB` | No | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
 | `EvaluateRelaxedMIPLIB` | No | All, up to 10k | ojAlgo-LP, SCIP, HiGHS |
 | `EvaluateRelaxedMIPLIB1k` | No | All, up to 1k | ojAlgo-LP, CPLEX, SCIP, HiGHS |
+| `BenchmarkMPC` | No | All 64 | ojAlgo-QP, Hipparchus, Clarabel, HiGHS |
+| `EvaluateMPC` | No | All 64 | ojAlgo-QP, Hipparchus, CPLEX, Clarabel, OSQP, HiGHS |
 | `BenchmarkQPLIB` | No | Convex, continuous, linearly constrained QP, up to 10k | ojAlgo-QP, Hipparchus, Clarabel, HiGHS |
 
 Each line-up is ojAlgo, the best Java (open source) alternative, the best open source native alternative, and one more.
@@ -131,6 +136,8 @@ The three published sets each have the same three experiments:
 For Netlib and Maros-Meszaros they use the same models as the published benchmark. For MIPLIB only `BenchmarkMIPLIB` uses the "easy set" - the other MIPLIB classes use the full set with their own size limits. `MIPLIBNativeSolvers` is what defines the easy set: the models up to 1k that all of COPT, CPLEX, HiGHS, SCIP and Xpress solve.
 
 Relaxed MIPLIB, `org.ojalgo.benchmark.linear.miplib`, has `AbstractRelaxedMIPLIB` and `BenchmarkRelaxedMIPLIB`, and two experiments - `EvaluateRelaxedMIPLIB` and `EvaluateRelaxedMIPLIB1k`. The models are the MIPLIB files, read with `configuration.relax` set: every variable's integer property is removed, the bounds are kept.
+
+MPC, `org.ojalgo.benchmark.convex.mpc`, has `AbstractMPC` and `BenchmarkMPC` - qpbenchmark's model predictive control test set, all 64 models - and two experiments: `MPC4oj`, with the same ojAlgo-QP configurations as `MarosMeszaros4oj`, and `EvaluateMPC`. The dense subset, as qpbenchmark has it, is LIPMWALK and WHLIPBAL, the sparse one QUADCMPC.
 
 CPLEX is only included where the models are at most 1k variables and 1k constraints - the limits of its Community Edition. Beyond that it fails on every model, so it is left out of `NetlibNativeSolvers`, `MarosMeszarosNativeSolvers` and `MiniZincNativeSolvers`.
 
