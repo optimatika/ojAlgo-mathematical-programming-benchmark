@@ -14,7 +14,7 @@ public final class EvaluateMPC extends AbstractMPC {
         Configuration configuration = AbstractMPC.newConfiguration(Contender.OJALGO_QP, Contender.HIPPARCHUS, Contender.CPLEX, Contender.CLARABEL,
                 Contender.OSQP, Contender.HIGHS);
 
-        configuration.parallelism = Parallelism.ONE;
+        configuration.parallelism = Parallelism.THREE;
 
         AbstractBenchmark.doBenchmark(configuration);
     }
