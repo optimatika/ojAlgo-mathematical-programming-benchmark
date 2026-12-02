@@ -26,7 +26,7 @@ import org.ojalgo.benchmark.Contender;
 import org.ojalgo.concurrent.Parallelism;
 
 /**
- * Used for published MIPLIB results. The 4 included solvers are:
+ * The standard MIPLIB benchmark. The 4 included solvers are:
  * <ul>
  * <li>ojAlgo
  * <li>The best Java (Open Source) alternative: SSC-LP

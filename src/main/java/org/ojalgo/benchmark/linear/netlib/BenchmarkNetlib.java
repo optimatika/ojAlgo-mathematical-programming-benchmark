@@ -26,7 +26,7 @@ import org.ojalgo.benchmark.Contender;
 import org.ojalgo.concurrent.Parallelism;
 
 /**
- * Used for published Netlib results. The 4 included solvers are:
+ * The standard Netlib benchmark. The 4 included solvers are:
  * <ul>
  * <li>ojAlgo
  * <li>The best Java (Open Source) alternative: Hipparchus

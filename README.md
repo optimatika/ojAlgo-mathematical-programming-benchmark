@@ -22,25 +22,26 @@ Maros-Meszaros and QPLIB also have metadata files describing each model (problem
 
 The MPC models are NumPy `.npz` archives in the layout qpsolvers saves - P, q, G, h, A, b, lb and ub. `QPSolversProblem` turns one into an `ExpressionsBasedModel`, and model files ending `.npz` are read that way.
 
-The MiniZinc models are FlatZinc files, compiled with MiniZinc's linear library, one folder per category - scheduling, routing, puzzle... Each can be filtered on its category, problem and reference result - `AbstractMiniZinc.filter(configuration, info -> ...)` - and `AbstractMiniZinc.retainCategories(configuration, args)` keeps only the categories given as arguments, and labels the run with them, so that categories can be run one at a time. The expected values are the optimal ones in `MINIZINC.solu`, and 0 for the satisfaction problems it has a solution to - those have no objective. There is no standard MiniZinc benchmark yet: `MiniZincNativeSolvers` runs the native solvers, and its results are what an easy set, one for all categories, is to be decided from.
+The MiniZinc models are FlatZinc files, compiled with MiniZinc's linear library, one folder per category - scheduling, routing, puzzle... Each can be filtered on its category, problem and reference result - `AbstractMiniZinc.filter(configuration, info -> ...)` - and `AbstractMiniZinc.retainCategories(configuration, args)` keeps only the categories given as arguments, and labels the run with them, so that categories can be run one at a time. The expected values are the optimal ones in `MINIZINC.solu`, and 0 for the satisfaction problems it has a solution to - those have no objective. `MiniZincNativeSolvers` runs the native solvers, and its results define the easy set, `AbstractMiniZinc.EASY_SET`: the models up to 1k that SCIP, HiGHS and CP-SAT or CPLEX solve - 136 models, from all categories but synthetic. `BenchmarkMiniZinc` uses it.
 
 ## Benchmark classes
 
-Each set has a `BenchmarkXYZ` class, for running the benchmark with its standard configuration and a single worker. Some sets also have `EvaluateXYZ` classes: the same benchmark adapted to run smoothly - without contenders that time out a lot, and with some parallelism - and possibly with contenders that can't be used in published results. Only Netlib, Maros-Meszaros and MIPLIB are used for published results:
+Each set has a `BenchmarkXYZ` class, for running the benchmark with its standard configuration and a single worker. Some sets also have `EvaluateXYZ` classes: the same benchmark adapted to run smoothly - without contenders that time out a lot, and with some parallelism - and possibly with contenders that can't be used in published results:
 
-| Class | Published | Models | Solvers |
-|-------|-----------|--------|---------|
-| `BenchmarkNetlib` | Yes | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
-| `BenchmarkMarosMeszaros` | Yes | Pure QP, up to 10k | ojAlgo-QP, Hipparchus, SCIP, Clarabel |
-| `BenchmarkMIPLIB` | Yes | The "easy set" - 103 models up to 1k | ojAlgo-MIP, SSC-LP, SCIP, HiGHS |
-| `BenchmarkBurkardt` | No | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
-| `BenchmarkMeszaros` | No | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
-| `BenchmarkRelaxedMIPLIB` | No | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
-| `EvaluateRelaxedMIPLIB` | No | All, up to 10k | ojAlgo-LP, SCIP, HiGHS |
-| `EvaluateRelaxedMIPLIB1k` | No | All, up to 1k | ojAlgo-LP, CPLEX, SCIP, HiGHS |
-| `BenchmarkMPC` | No | All 64 | ojAlgo-QP, Hipparchus, Clarabel, HiGHS |
-| `EvaluateMPC` | No | All 64 | ojAlgo-QP, Hipparchus, CPLEX, Clarabel, OSQP, HiGHS |
-| `BenchmarkQPLIB` | No | Convex, continuous, linearly constrained QP, up to 10k | ojAlgo-QP, Hipparchus, Clarabel, HiGHS |
+| Class | Models | Solvers |
+|-------|--------|---------|
+| `BenchmarkNetlib` | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
+| `BenchmarkMarosMeszaros` | Pure QP, up to 10k | ojAlgo-QP, Hipparchus, SCIP, Clarabel |
+| `BenchmarkMIPLIB` | The "easy set" - 103 models up to 1k | ojAlgo-MIP, SSC-LP, SCIP, HiGHS |
+| `BenchmarkBurkardt` | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
+| `BenchmarkMeszaros` | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
+| `BenchmarkRelaxedMIPLIB` | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
+| `EvaluateRelaxedMIPLIB` | All, up to 10k | ojAlgo-LP, SCIP, HiGHS |
+| `EvaluateRelaxedMIPLIB1k` | All, up to 1k | ojAlgo-LP, CPLEX, SCIP, HiGHS |
+| `BenchmarkMPC` | All 64 | ojAlgo-QP, Hipparchus, Clarabel, HiGHS |
+| `EvaluateMPC` | All 64 | ojAlgo-QP, Hipparchus, CPLEX, Clarabel, OSQP, HiGHS |
+| `BenchmarkQPLIB` | Convex, continuous, linearly constrained QP, up to 10k | ojAlgo-QP, Hipparchus, Clarabel, HiGHS |
+| `BenchmarkMiniZinc` | The "easy set" - 136 models up to 1k | ojAlgo-MIP, Choco, CP-SAT, SCIP |
 
 Each line-up is ojAlgo, the best Java (open source) alternative, the best open source native alternative, and one more.
 
@@ -122,10 +123,10 @@ A pair that fails is reported with one of these reasons:
 Each model set has its own package with:
 
 - `AbstractXYZ` - everything specific to that set. A factory, `newConfiguration(String... solvers)`, that returns a `Configuration` with the full set of models, the file paths and the expected values. Where the set has a metadata file, also `filter(configuration, predicate)`.
-- `BenchmarkXYZ` - the standard configuration for that set - for Netlib, Maros-Meszaros and MIPLIB, the one used for published results.
+- `BenchmarkXYZ` - the standard configuration for that set.
 - Other subclasses - experiments.
 
-The three published sets each have the same three experiments:
+Netlib, Maros-Meszaros and MIPLIB each have the same three experiments:
 
 | Class | Compares | Netlib | Maros-Meszaros | MIPLIB |
 |-------|----------|--------|----------------|--------|
@@ -133,7 +134,7 @@ The three published sets each have the same three experiments:
 | `XYZJavaSolvers` | Pure Java solvers - the best Java alternative, with ojAlgo as baseline | ACM, Hipparchus, JOptimizer, SSC-LP | Hipparchus, JOptimizer | SSC-LP, Choco |
 | `XYZNativeSolvers` | All other solvers - the best over all, without ojAlgo | HiGHS, SCIP, Gurobi, COPT, Xpress, Mosek, Clarabel | Clarabel, OSQP, HiGHS, SCIP, Gurobi, COPT, Xpress, Mosek | Gurobi, CPLEX, Xpress, COPT, SCIP, HiGHS, Mosek, CP-SAT |
 
-For Netlib and Maros-Meszaros they use the same models as the published benchmark. For MIPLIB only `BenchmarkMIPLIB` uses the "easy set" - the other MIPLIB classes use the full set with their own size limits. `MIPLIBNativeSolvers` is what defines the easy set: the models up to 1k that all of COPT, CPLEX, HiGHS, SCIP and Xpress solve.
+For Netlib and Maros-Meszaros they use the same models as `BenchmarkXYZ`. For MIPLIB only `BenchmarkMIPLIB` uses the "easy set" - the other MIPLIB classes use the full set with their own size limits. `MIPLIBNativeSolvers` is what defines the easy set: the models up to 1k that all of COPT, CPLEX, HiGHS, SCIP and Xpress solve.
 
 Relaxed MIPLIB, `org.ojalgo.benchmark.linear.miplib`, has `AbstractRelaxedMIPLIB` and `BenchmarkRelaxedMIPLIB`, and two experiments - `EvaluateRelaxedMIPLIB` and `EvaluateRelaxedMIPLIB1k`. The models are the MIPLIB files, read with `configuration.relax` set: every variable's integer property is removed, the bounds are kept.
 

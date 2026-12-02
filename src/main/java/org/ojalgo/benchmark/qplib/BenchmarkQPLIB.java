@@ -26,7 +26,7 @@ import org.ojalgo.benchmark.Contender;
 import org.ojalgo.concurrent.Parallelism;
 
 /**
- * The standard QPLIB benchmark (not used for published results). The 4 included solvers are:
+ * The standard QPLIB benchmark. The 4 included solvers are:
  * <ul>
  * <li>ojAlgo
  * <li>The best Java (Open Source) alternative: Hipparchus

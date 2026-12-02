@@ -28,8 +28,8 @@ import org.ojalgo.benchmark.Contender;
  * The native solvers against each other - which models each of them can solve. ojAlgo is not included, and
  * neither is CPLEX: the models go up to 10k variables and constraints, and its Community Edition stops at 1k.
  * <p>
- * The results are what an easy set, one for all categories, is to be decided from - as the MIPLIB easy set
- * is decided from those of {@code MIPLIBNativeSolvers}.
+ * The results are what defines the {@link AbstractMiniZinc#EASY_SET} - with CPLEX on the models within its
+ * limits that CP-SAT does not solve.
  * <p>
  * The arguments are the categories to run, such as {@code scheduling} - all if there are none - so that the
  * categories can be run one at a time, each with output files of its own.

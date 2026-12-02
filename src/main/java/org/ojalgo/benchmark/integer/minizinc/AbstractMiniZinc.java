@@ -77,6 +77,53 @@ abstract class AbstractMiniZinc extends AbstractBenchmark {
     }
 
     /**
+     * The easy set: the models with no more than 1k variables and constraints that SCIP, HiGHS and one more
+     * (CP-SAT or CPLEX) all solve within the benchmark's 5 min time limit. 136 models, 67 problems, from all
+     * categories but synthetic.
+     * <p>
+     * The set is decided on with {@link MiniZincNativeSolvers} – and CPLEX for the models within its limits
+     * that CP-SAT does not solve.
+     */
+    static final Set<String> EASY_SET = Set.of("assignment-location/city-position__city-4-04", "assignment-location/city-position__city-5-05",
+            "assignment-location/city-position__city-5-06", "assignment-location/city-position__city-7-04", "assignment-location/fast-food__ff32",
+            "assignment-location/fast-food__ff86", "assignment-location/hrc__exp1-0-10", "assignment-location/mapping__mesh2x2_1",
+            "assignment-location/mapping__mesh3x3_2", "assignment-location/mapping__ring_2", "assignment-location/photo__photo1",
+            "assignment-location/photo__photo2", "assignment-location/radiation__01", "configuration/java-auto-gen__plusexample_6",
+            "design/bibd__06_03_02", "design/costas-array__4", "design/costas-array__6", "design/debruijn_binary__02_03", "design/ghoulomb__3-3-3",
+            "design/ghoulomb__3-4-6", "design/golfers__golfers_2_2_3", "design/golomb__03", "design/golomb__05", "design/langford__l_2_03",
+            "design/langford__l_2_12", "design/p1f__4", "design/schur_numbers__10-3", "design/schur_numbers__5-3", "design/schur_numbers__7-3",
+            "design/still_life2__still_life_5", "design/still_life2__still_life_6", "design/still_life2__still_life_7", "design/still_life__2x4",
+            "design/still_life__3x8", "design/still_life__4x4", "design/triangular__n10", "graph/grid-colouring__5_6", "graph/maximum-dag__15_05",
+            "graph/maximum-dag__25_01", "graph/maximum-dag__25_04", "graph/maximum-dag__25_06", "graph/maximum-dag__31_02",
+            "graph/sugiyama__g3_7_7_7", "other/nfc__12_2_10", "other/nfc__12_2_5", "other/nfc__18_3_5", "other/nfc__24_4_10",
+            "other/nfc__bockmayr_12hr", "other/parity-learning__44_22_5.2", "other/parity-learning__44_22_5.3",
+            "packing-cutting/2DBinPacking__class_1_Class1_20_4", "packing-cutting/2DBinPacking__class_7_Class7_20_9",
+            "packing-cutting/cutstock__small_test0", "packing-cutting/cutstock__type13_TEST1", "packing-cutting/freepizza__pizza6",
+            "packing-cutting/market_split__s3-01", "packing-cutting/multi-knapsack__mknap1-6", "packing-cutting/multi-knapsack__mknap2-10",
+            "packing-cutting/multi-knapsack__mknap2-2", "packing-cutting/multi-knapsack__mknap2-31", "packing-cutting/multi-knapsack__mknap2-32",
+            "packing-cutting/rectangle-packing__data_square_rpp03_false", "packing-cutting/rectangle-packing__data_square_rpp03_true",
+            "packing-cutting/template_design__catfood_2", "puzzle/QCP__qcp-10-67-0_ext", "puzzle/alpha__alpha", "puzzle/amaze__amaze",
+            "puzzle/areas__3_3_3", "puzzle/areas__5_5_9", "puzzle/fillomino__01", "puzzle/kakuro__kakuro_6_6_easy", "puzzle/kakuro__kakuro_6_6_hard",
+            "puzzle/kakuro__kakuro_6_6_super", "puzzle/kakuro__kakuro_8_8_hard", "puzzle/kakuro__kakuro_8_8_super", "puzzle/knights__08_04",
+            "puzzle/knights__08_10", "puzzle/knights__08_12", "puzzle/latin-squares__03", "puzzle/latin-squares__07", "puzzle/magicseq__005",
+            "puzzle/magicseq__010", "puzzle/magicseq__020", "puzzle/magicseq__030", "puzzle/nmseq__020", "puzzle/nonogram__non_micro",
+            "puzzle/quasigroup7__05", "puzzle/queens__004", "puzzle/queens__008", "puzzle/tents__tents_1", "puzzle/tents__tents_2",
+            "puzzle/tents__tents_3", "rostering-timetabling/bacp__bacp-14", "rostering-timetabling/bacp__bacp-27",
+            "rostering-timetabling/bacp__bacp-28", "rostering-timetabling/bacp__bacp-4", "rostering-timetabling/bacp__bacp-9",
+            "rostering-timetabling/bus_scheduling__t1", "rostering-timetabling/curriculum__curriculum_10",
+            "rostering-timetabling/curriculum__curriculum_8", "rostering-timetabling/gbac__toy-gbac", "rostering-timetabling/league__model10-3-4",
+            "rostering-timetabling/nsp__test", "rostering-timetabling/on-call-rostering__4s-10d", "rostering-timetabling/on-call-rostering__4s-23d",
+            "routing/prize-collecting__15-3-5-1", "routing/shortest_path__00", "routing/shortest_path__01", "routing/shortest_path__02",
+            "routing/shortest_path__08", "routing/tpp__tpp_3_3_20_1", "routing/trucking__01", "routing/trucking__05", "routing/trucking__12",
+            "routing/trucking__14", "routing/trucking_hl__trucking_hl_1", "routing/trucking_hl__trucking_hl_2", "routing/trucking_hl__trucking_hl_3",
+            "routing/trucking_hl__trucking_hl_4", "routing/trucking_hl__trucking_hl_5", "routing/vrp__P-n16-k8.vrp", "scheduling/filters__ar_1_2",
+            "scheduling/filters__fir_1_1", "scheduling/jobshop2__la03", "scheduling/jobshop2__la04", "scheduling/jobshop2__mt06",
+            "scheduling/jobshop__jobshop_vw3x3", "scheduling/rcpsp__data_ksd15_d_j3034_5",
+            "scheduling/stochastic-fjsp__fjsp-a1-s4_fjsp-t8-j2-m3-a1_det", "scheduling/stochastic-fjsp__fjsp-a1-s5_fjsp-t8-j2-m3-a1_det",
+            "scheduling/stochastic-fjsp__fjsp-a1-s6_fjsp-t8-j2-m3-a1_det", "sequencing/cars__cars1", "sequencing/carseq__test_car_test_1",
+            "sequencing/open_stacks__tiny", "sequencing/talent_scheduling__easy_concert", "sequencing/talent_scheduling__easy_small");
+
+    /**
      * ms
      */
     static final double SHIFT = 1_000.0;

@@ -27,7 +27,7 @@ import org.ojalgo.benchmark.convex.marosmeszaros.MarosMeszarosModels.ModelInfo;
 import org.ojalgo.concurrent.Parallelism;
 
 /**
- * Used for published MarosMeszaros results. The 4 included solvers are:
+ * The standard Maros-Meszaros benchmark. The 4 included solvers are:
  * <ul>
  * <li>ojAlgo
  * <li>The best Java (Open Source) alternative: Hipparchus

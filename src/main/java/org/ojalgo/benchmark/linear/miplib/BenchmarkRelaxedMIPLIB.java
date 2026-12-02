@@ -26,8 +26,7 @@ import org.ojalgo.benchmark.Contender;
 import org.ojalgo.concurrent.Parallelism;
 
 /**
- * The LP relaxations of the MIPLIB models, up to 10k variables and constraints (not used for published
- * results). The 4 included solvers are:
+ * The LP relaxations of the MIPLIB models, up to 10k variables and constraints. The 4 included solvers are:
  * <ul>
  * <li>ojAlgo
  * <li>The best Java (Open Source) alternative: Hipparchus

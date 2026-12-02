@@ -5,8 +5,7 @@ import org.ojalgo.benchmark.Contender;
 import org.ojalgo.concurrent.Parallelism;
 
 /**
- * qpbenchmark's model predictive control test set, all 64 models (not used for published results). The 4
- * included solvers are:
+ * qpbenchmark's model predictive control test set, all 64 models. The 4 included solvers are:
  * <ul>
  * <li>ojAlgo
  * <li>The best Java (Open Source) alternative: Hipparchus
