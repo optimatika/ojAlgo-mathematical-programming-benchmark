@@ -32,12 +32,11 @@ Each set has a `BenchmarkXYZ` class, for running the benchmark with its standard
 |-------|--------|---------|
 | `BenchmarkNetlib` | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
 | `BenchmarkMarosMeszaros` | Pure QP, up to 10k | ojAlgo-QP, Hipparchus, SCIP, Clarabel |
-| `BenchmarkMIPLIB` | The "easy set" - 103 models up to 1k | ojAlgo-MIP, SSC-LP, SCIP, HiGHS |
+| `BenchmarkMIPLIB` | The "easy set" - 104 models up to 1k | ojAlgo-MIP, SSC-LP, SCIP, HiGHS |
 | `BenchmarkBurkardt` | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
 | `BenchmarkMeszaros` | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
 | `BenchmarkRelaxedMIPLIB` | All, up to 10k | ojAlgo-LP, Hipparchus, SCIP, HiGHS |
 | `EvaluateRelaxedMIPLIB` | All, up to 10k | ojAlgo-LP, SCIP, HiGHS |
-| `EvaluateRelaxedMIPLIB1k` | All, up to 1k | ojAlgo-LP, CPLEX, SCIP, HiGHS |
 | `BenchmarkMPC` | All 64 | ojAlgo-QP, Hipparchus, Clarabel, HiGHS |
 | `EvaluateMPC` | All 64 | ojAlgo-QP, Hipparchus, CPLEX, Clarabel, OSQP, HiGHS |
 | `BenchmarkQPLIB` | Convex, continuous, linearly constrained QP, up to 10k | ojAlgo-QP, Hipparchus, Clarabel, HiGHS |
@@ -136,7 +135,7 @@ Netlib, Maros-Meszaros and MIPLIB each have the same three experiments:
 
 For Netlib and Maros-Meszaros they use the same models as `BenchmarkXYZ`. For MIPLIB only `BenchmarkMIPLIB` uses the "easy set" - the other MIPLIB classes use the full set with their own size limits. `MIPLIBNativeSolvers` is what defines the easy set: the models up to 1k that all of COPT, CPLEX, HiGHS, SCIP and Xpress solve.
 
-Relaxed MIPLIB, `org.ojalgo.benchmark.linear.miplib`, has `AbstractRelaxedMIPLIB` and `BenchmarkRelaxedMIPLIB`, and two experiments - `EvaluateRelaxedMIPLIB` and `EvaluateRelaxedMIPLIB1k`. The models are the MIPLIB files, read with `configuration.relax` set: every variable's integer property is removed, the bounds are kept.
+Relaxed MIPLIB, `org.ojalgo.benchmark.linear.miplib`, has `AbstractRelaxedMIPLIB` and `BenchmarkRelaxedMIPLIB`, and one experiment - `EvaluateRelaxedMIPLIB`. The models are the MIPLIB files, read with `configuration.relax` set: every variable's integer property is removed, the bounds are kept.
 
 MPC, `org.ojalgo.benchmark.convex.mpc`, has `AbstractMPC` and `BenchmarkMPC` - qpbenchmark's model predictive control test set, all 64 models - and two experiments: `MPC4oj`, with the same ojAlgo-QP configurations as `MarosMeszaros4oj`, and `EvaluateMPC`. The dense subset, as qpbenchmark has it, is LIPMWALK and WHLIPBAL, the sparse one QUADCMPC.
 

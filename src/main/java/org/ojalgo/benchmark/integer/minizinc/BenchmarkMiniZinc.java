@@ -42,7 +42,7 @@ public final class BenchmarkMiniZinc extends AbstractMiniZinc {
 
         configuration.models.retainAll(EASY_SET);
 
-        configuration.parallelism = Parallelism.TWO;
+        configuration.parallelism = Parallelism.ONE;
 
         AbstractBenchmark.doBenchmark(configuration);
     }
