@@ -1,0 +1,691 @@
+
+Environment: 12GB/18threads aarch64 [48GB/18threads, 2MB/18threads, 256kB/1thread, 64kB/1thread]
+Workers: 3, threads per worker: 6, max heap per worker: 12288m
+Models: 112 of 138 within size limits (25 not shipped), solvers: 1
+
+
+Iteration 1 with 112 model/solver pairs remaining 2026-12-05T09:13:49.361226Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+QRECIPE             ojAlgo-ADMM         Solved              5.554ms             5.554ms             0.0ms               -266.616            
+GOULDQP3            ojAlgo-ADMM         Solved              25.8534ms           25.8534ms           0.0ms               2.0627841           
+PRIMAL3             ojAlgo-ADMM         Solved              16.4843ms           16.4843ms           0.0ms               -0.13575584         
+CVXQP2_M            ojAlgo-ADMM         Solved              26.7341ms           26.7341ms           0.0ms               820155.43           
+QSHARE1B            ojAlgo-ADMM         WRONG               130.441ms           APPROXIMATE                             804339.7            
+QSHIP08S            ojAlgo-ADMM         Solved              278.929ms           278.929ms           0.0ms               2385728.9           
+QFFFFF80            ojAlgo-ADMM         WRONG               1306.35ms           APPROXIMATE                             874529.53           
+QSHIP04S            ojAlgo-ADMM         Solved              91.8093ms           91.8093ms           0.0ms               2424993.7           
+QPCBOEI2            ojAlgo-ADMM         WRONG               74.2002ms           APPROXIMATE                             7195291.4           
+QPILOTNO            ojAlgo-ADMM         WRONG               2568.28ms           APPROXIMATE                             4724233.7           
+LASER               ojAlgo-ADMM         Solved              5.81779ms           5.81779ms           0.0ms               2409601.3           
+QSHIP12L            ojAlgo-ADMM         WRONG               1727.44ms           APPROXIMATE                             3018876.6           
+QETAMACR            ojAlgo-ADMM         WRONG               1149.54ms           APPROXIMATE                             86659.165           
+CVXQP3_S            ojAlgo-ADMM         Solved              1.18921ms           1.18921ms           0.0ms               11943.432           
+QSCFXM3             ojAlgo-ADMM         WRONG               2199.69ms           APPROXIMATE                             2.8431063E7         
+PRIMAL2             ojAlgo-ADMM         Solved              3.32863ms           3.32863ms           0.0ms               -0.033733676        
+QSTAIR              ojAlgo-ADMM         WRONG               618.986ms           APPROXIMATE                             7985450.9           
+QADLITTL            ojAlgo-ADMM         INVALID             8.82667ms           solution infeasible                     480318.85           
+QSHIP04L            ojAlgo-ADMM         WRONG               572.204ms           APPROXIMATE                             2419961.0           
+HS53                ojAlgo-ADMM         Solved              0.093417ms          0.093417ms          0.0ms               4.0930233           
+AUG3DQP             ojAlgo-ADMM         Solved              66.3851ms           66.3851ms           0.0ms               675.23767           
+QPCBOEI1            ojAlgo-ADMM         Solved              300.862ms           300.862ms           0.0ms               1.1503914E7         
+DUALC8              ojAlgo-ADMM         Solved              0.126333ms          0.126333ms          0.0ms               18309.359           
+QSCTAP3             ojAlgo-ADMM         Solved              1193.24ms           1193.24ms           0.0ms               1438.7547           
+PRIMALC1            ojAlgo-ADMM         WRONG               63.072ms            APPROXIMATE                             -8.5815752E7        
+HUES-MOD            ojAlgo-ADMM         Solved              96.4048ms           96.4048ms           0.0ms               3.4824464E7         
+AUG3DCQP            ojAlgo-ADMM         Solved              67.6477ms           67.6477ms           0.0ms               993.36215           
+DUAL4               ojAlgo-ADMM         Solved              1.16167ms           1.16167ms           0.0ms               0.74609084          
+QSEBA               ojAlgo-ADMM         WRONG               293.493ms           APPROXIMATE                             8.1355994E7         
+QSCSD6              ojAlgo-ADMM         WRONG               559.514ms           APPROXIMATE                             50.808215           
+QAFIRO              ojAlgo-ADMM         Solved              0.486584ms          0.486584ms          0.0ms               -1.59078            
+YAO                 ojAlgo-ADMM         WRONG               679.679ms           APPROXIMATE                             273.125             
+QSCORPIO            ojAlgo-ADMM         WRONG               247.4ms             APPROXIMATE                             1879.9046           
+QGROW15             ojAlgo-ADMM         WRONG               2273.67ms           APPROXIMATE                             -1.0169803E8        
+HS35MOD             ojAlgo-ADMM         Solved              0.073834ms          0.073834ms          0.0ms               0.25                
+QSHIP08L            ojAlgo-ADMM         Solved              1888.69ms           1888.69ms           0.0ms               2376040.6           
+DPKLO1              ojAlgo-ADMM         Solved              0.855625ms          0.855625ms          0.0ms               0.37009622          
+MOSARQP2            ojAlgo-ADMM         Solved              21.0893ms           21.0893ms           0.0ms               -1597.4821          
+DUALC1              ojAlgo-ADMM         Solved              0.418125ms          0.418125ms          0.0ms               6155.252            
+QSTANDAT            ojAlgo-ADMM         Solved              166.94ms            166.94ms            0.0ms               6411.8384           
+PRIMAL4             ojAlgo-ADMM         Solved              11.9061ms           11.9061ms           0.0ms               -0.74609084         
+QSCFXM1             ojAlgo-ADMM         WRONG               392.424ms           APPROXIMATE                             1.6768725E7         
+CVXQP1_S            ojAlgo-ADMM         Solved              0.847167ms          0.847167ms          0.0ms               11590.718           
+PRIMALC8            ojAlgo-ADMM         WRONG               154.879ms           APPROXIMATE                             -2.0828673E8        
+QPCSTAIR            ojAlgo-ADMM         Solved              106.208ms           106.208ms           0.0ms               6204387.5           
+DUAL3               ojAlgo-ADMM         Solved              2.736ms             2.736ms             0.0ms               0.13575584          
+KSIP                ojAlgo-ADMM         WRONG               381.219ms           APPROXIMATE                             0.57579394          
+QBEACONF            ojAlgo-ADMM         Solved              71.5554ms           71.5554ms           0.0ms               164712.06           
+TAME                ojAlgo-ADMM         Solved              0.058667ms          0.058667ms          0.0ms               0.0                 
+MOSARQP1            ojAlgo-ADMM         Solved              51.1656ms           51.1656ms           0.0ms               -952.87544          
+QISRAEL             ojAlgo-ADMM         WRONG               110.82ms            APPROXIMATE                             2.534812E7          
+HUESTIS             ojAlgo-ADMM         Solved              95.6511ms           95.6511ms           0.0ms               3.4824464E11        
+DUALC2              ojAlgo-ADMM         Solved              0.090792ms          0.090792ms          0.0ms               3551.3077           
+CVXQP3_M            ojAlgo-ADMM         Solved              607.924ms           607.924ms           0.0ms               1362828.7           
+S268                ojAlgo-ADMM         Solved              0.064834ms          0.064834ms          0.0ms               8.0217433E-10       
+ZECEVIC2            ojAlgo-ADMM         Solved              0.04875ms           0.04875ms           0.0ms               -4.125              
+LOTSCHD             ojAlgo-ADMM         Solved              0.109709ms          0.109709ms          0.0ms               2398.4159           
+DUAL2               ojAlgo-ADMM         Solved              1.5755ms            1.5755ms            0.0ms               0.033733676         
+QSCFXM2             ojAlgo-ADMM         WRONG               1103.09ms           APPROXIMATE                             2.5483544E7         
+GENHS28             ojAlgo-ADMM         Solved              0.043125ms          0.043125ms          0.0ms               0.92717369          
+EXDATA              ojAlgo-ADMM         Solved              4929.03ms           4929.03ms           0.0ms               -141.84343          
+QGFRDXPN            ojAlgo-ADMM         WRONG               349.974ms           APPROXIMATE                             0.0                 
+QPCBLEND            ojAlgo-ADMM         Solved              6.22408ms           6.22408ms           0.0ms               -0.0078425431       
+QGROW22             ojAlgo-ADMM         WRONG               4879.15ms           APPROXIMATE                             -1.496047E8         
+Q25FV47             ojAlgo-ADMM         WRONG               5405.92ms           APPROXIMATE                             1.3744464E7         
+QSCSD1              ojAlgo-ADMM         Solved              24.9182ms           24.9182ms           0.0ms               8.6666669           
+DUAL1               ojAlgo-ADMM         Solved              1.42529ms           1.42529ms           0.0ms               0.035012966         
+CVXQP1_M            ojAlgo-ADMM         Solved              37.8138ms           37.8138ms           0.0ms               1087511.6           
+HS21                ojAlgo-ADMM         Solved              0.028584ms          0.028584ms          0.0ms               -99.96              
+VALUES              ojAlgo-ADMM         Solved              10.1004ms           10.1004ms           0.0ms               -1.3966211          
+QSCAGR7             ojAlgo-ADMM         WRONG               42.5425ms           APPROXIMATE                             2.6866655E7         
+QSC205              ojAlgo-ADMM         Solved              7.33567ms           7.33567ms           0.0ms               -0.0058139528       
+QBRANDY             ojAlgo-ADMM         WRONG               148.249ms           APPROXIMATE                             28375.409           
+CONT-050            ojAlgo-ADMM         Solved              547.738ms           547.738ms           0.0ms               -4.5638509          
+STCQP2              ojAlgo-ADMM         Solved              11.1795ms           11.1795ms           0.0ms               22327.313           
+POWELL20            ojAlgo-ADMM         Solved              344.157ms           344.157ms           0.0ms               5.2089583E10        
+PRIMALC5            ojAlgo-ADMM         Solved              1.58554ms           1.58554ms           0.0ms               -427.23233          
+QSIERRA             ojAlgo-ADMM         Solved              833.081ms           833.081ms           0.0ms               2.3750458E7         
+CVXQP2_S            ojAlgo-ADMM         Solved              0.618458ms          0.618458ms          0.0ms               8120.9405           
+STADAT2             ojAlgo-ADMM         WRONG               1000.49ms           APPROXIMATE                             0.0                 
+PRIMAL1             ojAlgo-ADMM         Solved              2.74742ms           2.74742ms           0.0ms               -0.035012966        
+QBORE3D             ojAlgo-ADMM         WRONG               73.2147ms           APPROXIMATE                             526525.03           
+HS52                ojAlgo-ADMM         Solved              0.01825ms           0.01825ms           0.0ms               5.3266476           
+QSHARE2B            ojAlgo-ADMM         WRONG               39.1764ms           APPROXIMATE                             11623.191           
+HS76                ojAlgo-ADMM         Solved              0.028125ms          0.028125ms          0.0ms               -4.6818182          
+QSCAGR25            ojAlgo-ADMM         WRONG               325.696ms           APPROXIMATE                             2.0173601E8         
+QSHELL              ojAlgo-ADMM         WRONG               743.878ms           APPROXIMATE                             1.5729953E12        
+HS118               ojAlgo-ADMM         Solved              0.071042ms          0.071042ms          0.0ms               664.82045           
+QGROW7              ojAlgo-ADMM         WRONG               540.297ms           APPROXIMATE                             0.0                 
+AUG3D               ojAlgo-ADMM         Solved              26.5003ms           26.5003ms           0.0ms               554.06773           
+QSHIP12S            ojAlgo-ADMM         Solved              180.766ms           180.766ms           0.0ms               3056962.3           
+AUG3DC              ojAlgo-ADMM         Solved              26.711ms            26.711ms            0.0ms               771.26244           
+DUALC5              ojAlgo-ADMM         Solved              0.032209ms          0.032209ms          0.0ms               427.23233           
+QCAPRI              ojAlgo-ADMM         WRONG               256.253ms           APPROXIMATE                             6.3292061E7         
+QSCTAP1             ojAlgo-ADMM         WRONG               231.116ms           APPROXIMATE                             1424.73             
+STCQP1              ojAlgo-ADMM         Solved              7.62433ms           7.62433ms           0.0ms               155143.55           
+PRIMALC2            ojAlgo-ADMM         WRONG               55.8221ms           APPROXIMATE                             -7.6098617E7        
+QPTEST              ojAlgo-ADMM         Solved              0.027ms             0.027ms             0.0ms               4.371875            
+STADAT1             ojAlgo-ADMM         Solved              959.399ms           959.399ms           0.0ms               -2.8526864E7        
+HS35                ojAlgo-ADMM         Solved              0.017833ms          0.017833ms          0.0ms               0.11111111          
+GOULDQP2            ojAlgo-ADMM         Solved              515.7ms             515.7ms             0.0ms               1.842745E-4         
+HS268               ojAlgo-ADMM         Solved              0.037875ms          0.037875ms          0.0ms               8.0217433E-10       
+CVXQP2_L            ojAlgo-ADMM         Solved              11893.2ms           11893.2ms           0.0ms               8.1842458E7         
+QSCRS8              ojAlgo-ADMM         WRONG               604.32ms            APPROXIMATE                             905.92838           
+HS51                ojAlgo-ADMM         Solved              0.016125ms          0.016125ms          0.0ms               2.6645353E-15       
+QFORPLAN            ojAlgo-ADMM         WRONG               106.096ms           APPROXIMATE                             7.4566316E9         
+QE226               ojAlgo-ADMM         WRONG               328.761ms           APPROXIMATE                             212.64959           
+QSCSD8              ojAlgo-ADMM         Solved              257.344ms           257.344ms           0.0ms               940.76358           
+QBANDM              ojAlgo-ADMM         WRONG               305.926ms           APPROXIMATE                             16352.342           
+QSCTAP2             ojAlgo-ADMM         WRONG               1124.46ms           APPROXIMATE                             1734.9533           
+CVXQP1_L            ojAlgo-ADMM         Solved              38634.6ms           38634.6ms           0.0ms               1.087048E8          
+CVXQP3_L            ojAlgo-ADMM         Solved              64790.8ms           64790.8ms           0.0ms               1.157111E8          
+
+Iteration 2 with 72 model/solver pairs remaining 2026-12-05T09:17:08.720653Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+PRIMAL3             ojAlgo-ADMM         Solved              9.23821ms           12.8613ms           7.24608ms           -0.13575584         
+GOULDQP3            ojAlgo-ADMM         Solved              17.3061ms           21.5798ms           8.54729ms           2.0627841           
+QRECIPE             ojAlgo-ADMM         Solved              5.55279ms           5.5534ms            0.001208ms          -266.616            
+CVXQP2_M            ojAlgo-ADMM         Solved              24.5998ms           25.667ms            2.13429ms           820155.43           
+LASER               ojAlgo-ADMM         Solved              6.32971ms           6.07375ms           0.511918ms          2409601.3           
+QSHIP04S            ojAlgo-ADMM         Solved              111.483ms           101.646ms           19.6737ms           2424993.7           
+CVXQP3_S            ojAlgo-ADMM         Solved              1.92562ms           1.55742ms           0.736416ms          11943.432           
+PRIMAL2             ojAlgo-ADMM         Solved              5.71658ms           4.5226ms            2.38796ms           -0.033733676        
+QSHIP08S            ojAlgo-ADMM         Solved              282.503ms           280.716ms           3.57404ms           2385728.9           
+HS53                ojAlgo-ADMM         Solved              0.036708ms          0.0650625ms         0.056709ms          4.0930233           
+AUG3DQP             ojAlgo-ADMM         Solved              61.8047ms           64.0949ms           4.58042ms           675.23767           
+QPCBOEI1            ojAlgo-ADMM         Solved              302.771ms           301.816ms           1.90912ms           1.1503914E7         
+DUALC8              ojAlgo-ADMM         Solved              0.09725ms           0.111792ms          0.029083ms          18309.359           
+HUES-MOD            ojAlgo-ADMM         Solved              89.7525ms           93.0786ms           6.65229ms           3.4824464E7         
+AUG3DCQP            ojAlgo-ADMM         Solved              67.607ms            67.6274ms           0.040708ms          993.36215           
+DUAL4               ojAlgo-ADMM         Solved              1.16742ms           1.16454ms           0.005749ms          0.74609084          
+QAFIRO              ojAlgo-ADMM         Solved              0.381292ms          0.433938ms          0.105292ms          -1.59078            
+QSCTAP3             ojAlgo-ADMM         Solved              1215.86ms           1204.55ms           22.6193ms           1438.7547           
+HS35MOD             ojAlgo-ADMM         Solved              0.113958ms          0.093896ms          0.040124ms          0.25                
+QSTANDAT            ojAlgo-ADMM         Solved              170.583ms           168.762ms           3.64333ms           6411.8384           
+DPKLO1              ojAlgo-ADMM         Solved              0.911042ms          0.883333ms          0.055417ms          0.37009622          
+MOSARQP2            ojAlgo-ADMM         Solved              21.839ms            21.4642ms           0.749749ms          -1597.4821          
+DUALC1              ojAlgo-ADMM         Solved              0.483ms             0.450562ms          0.064875ms          6155.252            
+PRIMAL4             ojAlgo-ADMM         Solved              14.9194ms           13.4128ms           3.01329ms           -0.74609084         
+CVXQP1_S            ojAlgo-ADMM         Solved              0.786958ms          0.817063ms          0.060209ms          11590.718           
+QPCSTAIR            ojAlgo-ADMM         Solved              110.773ms           108.49ms            4.56525ms           6204387.5           
+QSHIP08L            ojAlgo-ADMM         Solved              1938.4ms            1913.55ms           49.7088ms           2376040.6           
+DUAL3               ojAlgo-ADMM         Solved              3.22571ms           2.98085ms           0.489708ms          0.13575584          
+QBEACONF            ojAlgo-ADMM         Solved              77.7686ms           74.662ms            6.21325ms           164712.06           
+TAME                ojAlgo-ADMM         Solved              0.066708ms          0.0626875ms         0.008041ms          0.0                 
+MOSARQP1            ojAlgo-ADMM         Solved              54.6447ms           52.9052ms           3.47908ms           -952.87544          
+CVXQP3_M            ojAlgo-ADMM         Solved              621.594ms           614.759ms           13.6706ms           1362828.7           
+DUALC2              ojAlgo-ADMM         Solved              0.078625ms          0.0847085ms         0.012167ms          3551.3077           
+S268                ojAlgo-ADMM         Solved              0.075292ms          0.070063ms          0.010458ms          8.0217433E-10       
+ZECEVIC2            ojAlgo-ADMM         Solved              0.048709ms          0.0487295ms         4.1E-5ms            -4.125              
+LOTSCHD             ojAlgo-ADMM         Solved              0.087666ms          0.0986875ms         0.022043ms          2398.4159           
+DUAL2               ojAlgo-ADMM         Solved              1.67312ms           1.62431ms           0.097625ms          0.033733676         
+HUESTIS             ojAlgo-ADMM         Solved              103.51ms            99.5805ms           7.85879ms           3.4824464E11        
+GENHS28             ojAlgo-ADMM         Solved              0.114ms             0.0785625ms         0.070875ms          0.92717369          
+EXDATA              ojAlgo-ADMM         Solved              5172.42ms           5050.72ms           243.387ms           -141.84343          
+QPCBLEND            ojAlgo-ADMM         Solved              6.96992ms           6.597ms             0.745834ms          -0.0078425431       
+QSCSD1              ojAlgo-ADMM         Solved              25.3918ms           25.155ms            0.473666ms          8.6666669           
+DUAL1               ojAlgo-ADMM         Solved              1.42192ms           1.4236ms            0.003374ms          0.035012966         
+CVXQP1_M            ojAlgo-ADMM         Solved              41.2191ms           39.5165ms           3.40525ms           1087511.6           
+HS21                ojAlgo-ADMM         Solved              0.045958ms          0.037271ms          0.017374ms          -99.96              
+VALUES              ojAlgo-ADMM         Solved              11.1813ms           10.6408ms           1.08083ms           -1.3966211          
+QSC205              ojAlgo-ADMM         Solved              8.00208ms           7.66887ms           0.666417ms          -0.0058139528       
+CONT-050            ojAlgo-ADMM         Solved              574.35ms            561.044ms           26.6114ms           -4.5638509          
+STCQP2              ojAlgo-ADMM         Solved              23.438ms            17.3087ms           12.2586ms           22327.313           
+POWELL20            ojAlgo-ADMM         Solved              361.489ms           352.823ms           17.3321ms           5.2089583E10        
+PRIMALC5            ojAlgo-ADMM         Solved              1.89183ms           1.73869ms           0.306293ms          -427.23233          
+QSIERRA             ojAlgo-ADMM         Solved              851.313ms           842.197ms           18.232ms            2.3750458E7         
+CVXQP2_S            ojAlgo-ADMM         Solved              0.543959ms          0.581209ms          0.074499ms          8120.9405           
+PRIMAL1             ojAlgo-ADMM         Solved              3.29042ms           3.01892ms           0.543ms             -0.035012966        
+HS52                ojAlgo-ADMM         Solved              0.02675ms           0.0225ms            0.0085ms            5.3266476           
+HS76                ojAlgo-ADMM         Solved              0.052458ms          0.0402915ms         0.024333ms          -4.6818182          
+HS118               ojAlgo-ADMM         Solved              0.094167ms          0.0826045ms         0.023125ms          664.82045           
+AUG3D               ojAlgo-ADMM         Solved              27.4698ms           26.9851ms           0.9695ms            554.06773           
+QSHIP12S            ojAlgo-ADMM         Solved              188.377ms           184.571ms           7.611ms             3056962.3           
+AUG3DC              ojAlgo-ADMM         Solved              27.5957ms           27.1534ms           0.884626ms          771.26244           
+DUALC5              ojAlgo-ADMM         Solved              0.04425ms           0.0382295ms         0.012041ms          427.23233           
+STCQP1              ojAlgo-ADMM         Solved              13.5098ms           10.567ms            5.88542ms           155143.55           
+QPTEST              ojAlgo-ADMM         Solved              0.051708ms          0.039354ms          0.024708ms          4.371875            
+STADAT1             ojAlgo-ADMM         Solved              981.361ms           970.38ms            21.9621ms           -2.8526864E7        
+HS35                ojAlgo-ADMM         Solved              0.020708ms          0.0192705ms         0.002875ms          0.11111111          
+GOULDQP2            ojAlgo-ADMM         Solved              535.41ms            525.555ms           19.7107ms           1.842745E-4         
+HS268               ojAlgo-ADMM         Solved              0.04225ms           0.0400625ms         0.004375ms          8.0217433E-10       
+CVXQP2_L            ojAlgo-ADMM         Solved              12274.8ms           12084.0ms           381.608ms           8.1842458E7         
+HS51                ojAlgo-ADMM         Solved              0.021833ms          0.018979ms          0.005708ms          2.6645353E-15       
+QSCSD8              ojAlgo-ADMM         Solved              250.589ms           253.967ms           6.75571ms           940.76358           
+CVXQP1_L            ojAlgo-ADMM         Solved              40827.5ms           39731.0ms           2192.97ms           1.087048E8          
+CVXQP3_L            ojAlgo-ADMM         Solved              65067.6ms           64929.2ms           276.816ms           1.157111E8          
+
+Iteration 3 with 72 model/solver pairs remaining 2026-12-05T09:20:25.497574Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+PRIMAL3             ojAlgo-ADMM         Solved              8.92633ms           9.23821ms           7.55796ms           -0.13575584         
+GOULDQP3            ojAlgo-ADMM         Solved              17.396ms            17.396ms            8.54729ms           2.0627841           
+QRECIPE             ojAlgo-ADMM         Stable              4.59837ms           5.55279ms           0.955625ms          -266.616            
+CVXQP2_M            ojAlgo-ADMM         Solved              33.1612ms           26.7341ms           8.56133ms           820155.43           
+LASER               ojAlgo-ADMM         Solved              9.25275ms           6.32971ms           3.43496ms           2409601.3           
+QSHIP04S            ojAlgo-ADMM         Stable              101.391ms           101.391ms           19.6737ms           2424993.7           
+CVXQP3_S            ojAlgo-ADMM         Solved              1.56804ms           1.56804ms           0.736416ms          11943.432           
+PRIMAL2             ojAlgo-ADMM         Solved              6.76417ms           5.71658ms           3.43554ms           -0.033733676        
+QSHIP08S            ojAlgo-ADMM         Stable              285.12ms            282.503ms           6.191ms             2385728.9           
+HS53                ojAlgo-ADMM         Solved              0.030208ms          0.036708ms          0.063209ms          4.0930233           
+AUG3DQP             ojAlgo-ADMM         Stable              60.6926ms           61.8047ms           5.6925ms            675.23767           
+QPCBOEI1            ojAlgo-ADMM         Stable              303.283ms           302.771ms           2.42079ms           1.1503914E7         
+DUALC8              ojAlgo-ADMM         Solved              0.082708ms          0.09725ms           0.043625ms          18309.359           
+HUES-MOD            ojAlgo-ADMM         Stable              94.1071ms           94.1071ms           6.65229ms           3.4824464E7         
+AUG3DCQP            ojAlgo-ADMM         Stable              72.1255ms           67.6477ms           4.51846ms           993.36215           
+DUAL4               ojAlgo-ADMM         Stable              1.34ms              1.16742ms           0.178333ms          0.74609084          
+QAFIRO              ojAlgo-ADMM         Solved              0.42075ms           0.42075ms           0.105292ms          -1.59078            
+QSCTAP3             ojAlgo-ADMM         Stable              1268.82ms           1215.86ms           75.5796ms           1438.7547           
+HS35MOD             ojAlgo-ADMM         Solved              0.129041ms          0.113958ms          0.055207ms          0.25                
+QSTANDAT            ojAlgo-ADMM         Stable              176.038ms           170.583ms           9.098ms             6411.8384           
+DPKLO1              ojAlgo-ADMM         Stable              1.03546ms           0.911042ms          0.179833ms          0.37009622          
+MOSARQP2            ojAlgo-ADMM         Stable              21.6082ms           21.6082ms           0.749749ms          -1597.4821          
+DUALC1              ojAlgo-ADMM         Solved              0.534708ms          0.483ms             0.116583ms          6155.252            
+PRIMAL4             ojAlgo-ADMM         Solved              13.1663ms           13.1663ms           3.01329ms           -0.74609084         
+CVXQP1_S            ojAlgo-ADMM         Stable              0.804334ms          0.804334ms          0.060209ms          11590.718           
+QPCSTAIR            ojAlgo-ADMM         Stable              111.809ms           110.773ms           5.60179ms           6204387.5           
+QSHIP08L            ojAlgo-ADMM         Stable              2002.2ms            1938.4ms            113.51ms            2376040.6           
+DUAL3               ojAlgo-ADMM         Stable              2.97662ms           2.97662ms           0.489708ms          0.13575584          
+QBEACONF            ojAlgo-ADMM         Stable              76.4378ms           76.4378ms           6.21325ms           164712.06           
+TAME                ojAlgo-ADMM         Solved              0.080792ms          0.066708ms          0.022125ms          0.0                 
+MOSARQP1            ojAlgo-ADMM         Stable              55.3009ms           54.6447ms           4.13529ms           -952.87544          
+CVXQP3_M            ojAlgo-ADMM         Stable              628.89ms            621.594ms           20.9661ms           1362828.7           
+DUALC2              ojAlgo-ADMM         Stable              0.0875ms            0.0875ms            0.012167ms          3551.3077           
+S268                ojAlgo-ADMM         Stable              0.076667ms          0.075292ms          0.011833ms          8.0217433E-10       
+ZECEVIC2            ojAlgo-ADMM         Stable              0.054917ms          0.04875ms           0.006208ms          -4.125              
+LOTSCHD             ojAlgo-ADMM         Solved              0.114458ms          0.109709ms          0.026792ms          2398.4159           
+DUAL2               ojAlgo-ADMM         Stable              1.90929ms           1.67312ms           0.333792ms          0.033733676         
+HUESTIS             ojAlgo-ADMM         Stable              106.196ms           103.51ms            10.5446ms           3.4824464E11        
+GENHS28             ojAlgo-ADMM         Solved              0.074709ms          0.074709ms          0.070875ms          0.92717369          
+EXDATA              ojAlgo-ADMM         Stable              5217.85ms           5172.42ms           288.819ms           -141.84343          
+QPCBLEND            ojAlgo-ADMM         Stable              7.13342ms           6.96992ms           0.909334ms          -0.0078425431       
+QSCSD1              ojAlgo-ADMM         Stable              25.7192ms           25.3918ms           0.801083ms          8.6666669           
+DUAL1               ojAlgo-ADMM         Stable              1.32187ms           1.42192ms           0.103416ms          0.035012966         
+CVXQP1_M            ojAlgo-ADMM         Stable              40.1769ms           40.1769ms           3.40525ms           1087511.6           
+HS21                ojAlgo-ADMM         Solved              0.046666ms          0.045958ms          0.018082ms          -99.96              
+VALUES              ojAlgo-ADMM         Stable              11.1287ms           11.1287ms           1.08083ms           -1.3966211          
+QSC205              ojAlgo-ADMM         Stable              8.52221ms           8.00208ms           1.18654ms           -0.0058139528       
+CONT-050            ojAlgo-ADMM         Stable              578.572ms           574.35ms            30.834ms            -4.5638509          
+STCQP2              ojAlgo-ADMM         Solved              20.0492ms           20.0492ms           12.2586ms           22327.313           
+POWELL20            ojAlgo-ADMM         Stable              365.225ms           361.489ms           21.0677ms           5.2089583E10        
+PRIMALC5            ojAlgo-ADMM         Stable              1.59129ms           1.59129ms           0.306293ms          -427.23233          
+QSIERRA             ojAlgo-ADMM         Stable              868.479ms           851.313ms           35.3976ms           2.3750458E7         
+CVXQP2_S            ojAlgo-ADMM         Solved              0.446875ms          0.543959ms          0.171583ms          8120.9405           
+PRIMAL1             ojAlgo-ADMM         Stable              2.86242ms           2.86242ms           0.543ms             -0.035012966        
+HS52                ojAlgo-ADMM         Solved              0.022833ms          0.022833ms          0.0085ms            5.3266476           
+HS76                ojAlgo-ADMM         Solved              0.030375ms          0.030375ms          0.024333ms          -4.6818182          
+HS118               ojAlgo-ADMM         Solved              0.0685ms            0.071042ms          0.025667ms          664.82045           
+AUG3D               ojAlgo-ADMM         Stable              28.2422ms           27.4698ms           1.74183ms           554.06773           
+QSHIP12S            ojAlgo-ADMM         Stable              186.625ms           186.625ms           7.611ms             3056962.3           
+AUG3DC              ojAlgo-ADMM         Stable              30.3154ms           27.5957ms           3.60433ms           771.26244           
+DUALC5              ojAlgo-ADMM         Solved              0.037125ms          0.037125ms          0.012041ms          427.23233           
+STCQP1              ojAlgo-ADMM         Solved              13.9047ms           13.5098ms           6.28037ms           155143.55           
+QPTEST              ojAlgo-ADMM         Solved              0.032917ms          0.032917ms          0.024708ms          4.371875            
+STADAT1             ojAlgo-ADMM         Stable              1012.71ms           981.361ms           53.3146ms           -2.8526864E7        
+HS35                ojAlgo-ADMM         Stable              0.018417ms          0.018417ms          0.002875ms          0.11111111          
+GOULDQP2            ojAlgo-ADMM         Stable              546.605ms           535.41ms            30.9056ms           1.842745E-4         
+HS268               ojAlgo-ADMM         Stable              0.038041ms          0.038041ms          0.004375ms          8.0217433E-10       
+CVXQP2_L            ojAlgo-ADMM         Stable              12380.1ms           12274.8ms           486.892ms           8.1842458E7         
+HS51                ojAlgo-ADMM         Solved              0.022209ms          0.021833ms          0.006084ms          2.6645353E-15       
+QSCSD8              ojAlgo-ADMM         Stable              254.943ms           254.943ms           6.75571ms           940.76358           
+CVXQP1_L            ojAlgo-ADMM         Stable              41436.3ms           40827.5ms           2801.79ms           1.087048E8          
+CVXQP3_L            ojAlgo-ADMM         Stable              64094.2ms           64790.8ms           973.402ms           1.157111E8          
+
+Iteration 4 with 25 model/solver pairs remaining 2026-12-05T09:23:42.158883Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+PRIMAL3             ojAlgo-ADMM         Stable              10.73ms             9.23821ms           1.80367ms           -0.13575584         
+LASER               ojAlgo-ADMM         Solved              3.85446ms           6.32971ms           5.39829ms           2409601.3           
+CVXQP3_S            ojAlgo-ADMM         Solved              0.799875ms          1.56804ms           1.12575ms           11943.432           
+PRIMAL2             ojAlgo-ADMM         Solved              3.23583ms           5.71658ms           3.52833ms           -0.033733676        
+HS53                ojAlgo-ADMM         Solved              0.027084ms          0.030208ms          0.009624ms          4.0930233           
+DUALC8              ojAlgo-ADMM         Solved              0.138334ms          0.09725ms           0.055626ms          18309.359           
+QAFIRO              ojAlgo-ADMM         Solved              0.483375ms          0.42075ms           0.102083ms          -1.59078            
+HS35MOD             ojAlgo-ADMM         Solved              0.020708ms          0.113958ms          0.108333ms          0.25                
+DUALC1              ojAlgo-ADMM         Stable              0.45325ms           0.483ms             0.081458ms          6155.252            
+PRIMAL4             ojAlgo-ADMM         Stable              14.6074ms           14.6074ms           1.75312ms           -0.74609084         
+TAME                ojAlgo-ADMM         Solved              0.017792ms          0.066708ms          0.063ms             0.0                 
+LOTSCHD             ojAlgo-ADMM         Solved              0.045875ms          0.087666ms          0.068583ms          2398.4159           
+GENHS28             ojAlgo-ADMM         Solved              0.028667ms          0.074709ms          0.085333ms          0.92717369          
+HS21                ojAlgo-ADMM         Solved              0.020792ms          0.045958ms          0.025874ms          -99.96              
+STCQP2              ojAlgo-ADMM         Solved              15.3692ms           20.0492ms           8.06888ms           22327.313           
+CVXQP2_S            ojAlgo-ADMM         Solved              0.622916ms          0.543959ms          0.176041ms          8120.9405           
+HS52                ojAlgo-ADMM         Solved              0.01825ms           0.022833ms          0.0085ms            5.3266476           
+HS76                ojAlgo-ADMM         Solved              0.022375ms          0.030375ms          0.030083ms          -4.6818182          
+HS118               ojAlgo-ADMM         Solved              0.100125ms          0.094167ms          0.031625ms          664.82045           
+DUALC5              ojAlgo-ADMM         Solved              0.026375ms          0.037125ms          0.017875ms          427.23233           
+STCQP1              ojAlgo-ADMM         Solved              9.79617ms           13.5098ms           4.10854ms           155143.55           
+QPTEST              ojAlgo-ADMM         Solved              0.015959ms          0.032917ms          0.035749ms          4.371875            
+HS51                ojAlgo-ADMM         Solved              0.01375ms           0.021833ms          0.008459ms          2.6645353E-15       
+CVXQP2_M            ojAlgo-ADMM         Solved              27.9247ms           27.9247ms           8.56133ms           820155.43           
+GOULDQP3            ojAlgo-ADMM         Solved              26.582ms            17.396ms            9.27592ms           2.0627841           
+
+Iteration 5 with 22 model/solver pairs remaining 2026-12-05T09:23:42.633942Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+CVXQP2_M            ojAlgo-ADMM         Solved              21.5487ms           27.9247ms           11.6124ms           820155.43           
+LASER               ojAlgo-ADMM         Solved              9.95679ms           9.25275ms           6.10233ms           2409601.3           
+CVXQP3_S            ojAlgo-ADMM         Solved              0.69775ms           0.799875ms          0.870292ms          11943.432           
+HS53                ojAlgo-ADMM         Solved              0.0135ms            0.027084ms          0.016708ms          4.0930233           
+DUALC8              ojAlgo-ADMM         Solved              0.108458ms          0.108458ms          0.055626ms          18309.359           
+GOULDQP3            ojAlgo-ADMM         Solved              22.6972ms           22.6972ms           9.18604ms           2.0627841           
+HS35MOD             ojAlgo-ADMM         Solved              0.011583ms          0.020708ms          0.117458ms          0.25                
+TAME                ojAlgo-ADMM         Solved              0.013291ms          0.017792ms          0.067501ms          0.0                 
+LOTSCHD             ojAlgo-ADMM         Solved              0.03175ms           0.045875ms          0.082708ms          2398.4159           
+GENHS28             ojAlgo-ADMM         Solved              0.018667ms          0.028667ms          0.056042ms          0.92717369          
+HS21                ojAlgo-ADMM         Solved              0.012042ms          0.020792ms          0.034624ms          -99.96              
+QAFIRO              ojAlgo-ADMM         Solved              1.31967ms           0.483375ms          0.898917ms          -1.59078            
+CVXQP2_S            ojAlgo-ADMM         Solved              1.74046ms           0.622916ms          1.29358ms           8120.9405           
+HS52                ojAlgo-ADMM         Solved              0.206708ms          0.022833ms          0.188458ms          5.3266476           
+HS76                ojAlgo-ADMM         Solved              0.165917ms          0.030375ms          0.143542ms          -4.6818182          
+HS118               ojAlgo-ADMM         Solved              0.412417ms          0.100125ms          0.343917ms          664.82045           
+DUALC5              ojAlgo-ADMM         Solved              0.225583ms          0.037125ms          0.199208ms          427.23233           
+PRIMAL2             ojAlgo-ADMM         Solved              6.45971ms           6.45971ms           3.52833ms           -0.033733676        
+QPTEST              ojAlgo-ADMM         Solved              0.198541ms          0.032917ms          0.182582ms          4.371875            
+HS51                ojAlgo-ADMM         Solved              0.184333ms          0.022209ms          0.170583ms          2.6645353E-15       
+STCQP2              ojAlgo-ADMM         Solved              19.8151ms           19.8151ms           4.68004ms           22327.313           
+STCQP1              ojAlgo-ADMM         Solved              18.5263ms           13.9047ms           8.73017ms           155143.55           
+
+Iteration 6 with 22 model/solver pairs remaining 2026-12-05T09:23:42.893399Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+LASER               ojAlgo-ADMM         Solved              7.4355ms            7.4355ms            6.10233ms           2409601.3           
+CVXQP3_S            ojAlgo-ADMM         Solved              1.27217ms           0.799875ms          0.574417ms          11943.432           
+PRIMAL2             ojAlgo-ADMM         Solved              5.62283ms           5.62283ms           3.22388ms           -0.033733676        
+HS53                ojAlgo-ADMM         Solved              0.115917ms          0.027084ms          0.102417ms          4.0930233           
+CVXQP2_M            ojAlgo-ADMM         Solved              22.373ms            22.373ms            6.37592ms           820155.43           
+DUALC8              ojAlgo-ADMM         Solved              0.309625ms          0.138334ms          0.201167ms          18309.359           
+QAFIRO              ojAlgo-ADMM         Solved              0.446291ms          0.483375ms          0.873376ms          -1.59078            
+GOULDQP3            ojAlgo-ADMM         Stable              23.746ms            23.746ms            3.88483ms           2.0627841           
+TAME                ojAlgo-ADMM         Solved              0.009709ms          0.013291ms          0.008083ms          0.0                 
+HS35MOD             ojAlgo-ADMM         Solved              0.086916ms          0.020708ms          0.075333ms          0.25                
+LOTSCHD             ojAlgo-ADMM         Solved              0.031375ms          0.03175ms           0.0145ms            2398.4159           
+HS21                ojAlgo-ADMM         Solved              0.080042ms          0.020792ms          0.068ms             -99.96              
+GENHS28             ojAlgo-ADMM         Solved              0.172167ms          0.028667ms          0.1535ms            0.92717369          
+HS52                ojAlgo-ADMM         Solved              0.059875ms          0.059875ms          0.188458ms          5.3266476           
+HS76                ojAlgo-ADMM         Solved              0.084375ms          0.084375ms          0.143542ms          -4.6818182          
+HS118               ojAlgo-ADMM         Solved              0.148209ms          0.148209ms          0.312292ms          664.82045           
+CVXQP2_S            ojAlgo-ADMM         Solved              1.09233ms           1.09233ms           1.11754ms           8120.9405           
+DUALC5              ojAlgo-ADMM         Solved              0.114667ms          0.114667ms          0.199208ms          427.23233           
+QPTEST              ojAlgo-ADMM         Solved              0.050208ms          0.050208ms          0.182582ms          4.371875            
+HS51                ojAlgo-ADMM         Solved              0.03175ms           0.03175ms           0.170583ms          2.6645353E-15       
+STCQP2              ojAlgo-ADMM         Solved              17.5399ms           17.5399ms           4.44592ms           22327.313           
+STCQP1              ojAlgo-ADMM         Solved              23.0266ms           18.5263ms           13.2304ms           155143.55           
+
+Iteration 7 with 21 model/solver pairs remaining 2026-12-05T09:23:43.142396Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+CVXQP3_S            ojAlgo-ADMM         Solved              1.25167ms           1.25167ms           0.574417ms          11943.432           
+LASER               ojAlgo-ADMM         Solved              4.36542ms           7.4355ms            5.59138ms           2409601.3           
+HS53                ojAlgo-ADMM         Solved              0.015125ms          0.015125ms          0.102417ms          4.0930233           
+DUALC8              ojAlgo-ADMM         Solved              0.068542ms          0.108458ms          0.241083ms          18309.359           
+QAFIRO              ojAlgo-ADMM         Solved              0.415959ms          0.446291ms          0.903708ms          -1.59078            
+HS35MOD             ojAlgo-ADMM         Solved              0.010625ms          0.011583ms          0.076291ms          0.25                
+TAME                ojAlgo-ADMM         Solved              0.010375ms          0.010375ms          0.003582ms          0.0                 
+LOTSCHD             ojAlgo-ADMM         Stable              0.032583ms          0.03175ms           0.001208ms          2398.4159           
+GENHS28             ojAlgo-ADMM         Solved              0.0195ms            0.0195ms            0.1535ms            0.92717369          
+HS21                ojAlgo-ADMM         Solved              0.009583ms          0.012042ms          0.070459ms          -99.96              
+PRIMAL2             ojAlgo-ADMM         Solved              4.87646ms           5.62283ms           1.58325ms           -0.033733676        
+CVXQP2_S            ojAlgo-ADMM         Solved              0.886625ms          1.09233ms           0.853834ms          8120.9405           
+HS52                ojAlgo-ADMM         Solved              0.052833ms          0.059875ms          0.153875ms          5.3266476           
+HS76                ojAlgo-ADMM         Solved              0.2095ms            0.165917ms          0.125125ms          -4.6818182          
+HS118               ojAlgo-ADMM         Solved              0.219333ms          0.219333ms          0.264208ms          664.82045           
+DUALC5              ojAlgo-ADMM         Solved              0.086542ms          0.114667ms          0.139041ms          427.23233           
+CVXQP2_M            ojAlgo-ADMM         Stable              25.3549ms           22.373ms            3.80617ms           820155.43           
+QPTEST              ojAlgo-ADMM         Solved              0.029ms             0.050208ms          0.169541ms          4.371875            
+HS51                ojAlgo-ADMM         Solved              0.029167ms          0.03175ms           0.155166ms          2.6645353E-15       
+STCQP2              ojAlgo-ADMM         Stable              17.7924ms           17.7924ms           2.27521ms           22327.313           
+STCQP1              ojAlgo-ADMM         Solved              18.1207ms           18.5263ms           4.90592ms           155143.55           
+
+Iteration 8 with 18 model/solver pairs remaining 2026-12-05T09:23:43.313110Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+CVXQP3_S            ojAlgo-ADMM         Solved              0.727958ms          1.25167ms           0.544209ms          11943.432           
+HS53                ojAlgo-ADMM         Solved              0.014333ms          0.015125ms          0.101584ms          4.0930233           
+DUALC8              ojAlgo-ADMM         Solved              0.098292ms          0.098292ms          0.241083ms          18309.359           
+QAFIRO              ojAlgo-ADMM         Solved              0.546875ms          0.446291ms          0.130916ms          -1.59078            
+HS35MOD             ojAlgo-ADMM         Solved              0.008083ms          0.010625ms          0.078833ms          0.25                
+TAME                ojAlgo-ADMM         Solved              0.012292ms          0.010375ms          0.002583ms          0.0                 
+GENHS28             ojAlgo-ADMM         Solved              0.017208ms          0.0195ms            0.154959ms          0.92717369          
+HS21                ojAlgo-ADMM         Solved              0.009625ms          0.009625ms          0.070459ms          -99.96              
+CVXQP2_S            ojAlgo-ADMM         Solved              0.468958ms          0.886625ms          0.623375ms          8120.9405           
+HS52                ojAlgo-ADMM         Solved              0.009416ms          0.052833ms          0.050459ms          5.3266476           
+HS76                ojAlgo-ADMM         Solved              0.013083ms          0.084375ms          0.196417ms          -4.6818182          
+HS118               ojAlgo-ADMM         Solved              0.059291ms          0.148209ms          0.160042ms          664.82045           
+DUALC5              ojAlgo-ADMM         Solved              0.025208ms          0.086542ms          0.089459ms          427.23233           
+LASER               ojAlgo-ADMM         Solved              5.55596ms           5.55596ms           3.07008ms           2409601.3           
+QPTEST              ojAlgo-ADMM         Solved              0.011334ms          0.029ms             0.038874ms          4.371875            
+HS51                ojAlgo-ADMM         Solved              0.009417ms          0.029167ms          0.022333ms          2.6645353E-15       
+PRIMAL2             ojAlgo-ADMM         Stable              5.17387ms           5.17387ms           0.746374ms          -0.033733676        
+STCQP1              ojAlgo-ADMM         Solved              18.2294ms           18.2294ms           4.90592ms           155143.55           
+
+Iteration 9 with 17 model/solver pairs remaining 2026-12-05T09:23:43.429141Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS53                ojAlgo-ADMM         Solved              0.04525ms           0.015125ms          0.030917ms          4.0930233           
+CVXQP3_S            ojAlgo-ADMM         Solved              0.960292ms          0.960292ms          0.523709ms          11943.432           
+DUALC8              ojAlgo-ADMM         Solved              0.219167ms          0.098292ms          0.150625ms          18309.359           
+HS35MOD             ojAlgo-ADMM         Solved              0.032667ms          0.010625ms          0.024584ms          0.25                
+QAFIRO              ojAlgo-ADMM         Solved              0.665667ms          0.546875ms          0.249708ms          -1.59078            
+GENHS28             ojAlgo-ADMM         Solved              0.046708ms          0.0195ms            0.0295ms            0.92717369          
+TAME                ojAlgo-ADMM         Solved              0.040042ms          0.012292ms          0.029667ms          0.0                 
+HS21                ojAlgo-ADMM         Solved              0.033584ms          0.009625ms          0.024001ms          -99.96              
+HS52                ojAlgo-ADMM         Solved              0.029083ms          0.029083ms          0.043417ms          5.3266476           
+CVXQP2_S            ojAlgo-ADMM         Solved              0.82ms              0.82ms              0.417667ms          8120.9405           
+HS76                ojAlgo-ADMM         Solved              0.0385ms            0.0385ms            0.196417ms          -4.6818182          
+HS118               ojAlgo-ADMM         Solved              0.114417ms          0.114417ms          0.160042ms          664.82045           
+DUALC5              ojAlgo-ADMM         Solved              0.054834ms          0.054834ms          0.061334ms          427.23233           
+QPTEST              ojAlgo-ADMM         Solved              0.022875ms          0.022875ms          0.017666ms          4.371875            
+HS51                ojAlgo-ADMM         Solved              0.037083ms          0.029167ms          0.027666ms          2.6645353E-15       
+LASER               ojAlgo-ADMM         Solved              4.22438ms           4.36542ms           1.33158ms           2409601.3           
+STCQP1              ojAlgo-ADMM         Stable              15.8565ms           18.1207ms           2.37292ms           155143.55           
+
+Iteration 10 with 16 model/solver pairs remaining 2026-12-05T09:23:43.544139Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+CVXQP3_S            ojAlgo-ADMM         Solved              0.798333ms          0.798333ms          0.232334ms          11943.432           
+HS53                ojAlgo-ADMM         Solved              0.068625ms          0.04525ms           0.054292ms          4.0930233           
+DUALC8              ojAlgo-ADMM         Solved              0.182667ms          0.182667ms          0.120875ms          18309.359           
+QAFIRO              ojAlgo-ADMM         Solved              0.750583ms          0.665667ms          0.203708ms          -1.59078            
+TAME                ojAlgo-ADMM         Solved              0.014ms             0.014ms             0.02775ms           0.0                 
+HS35MOD             ojAlgo-ADMM         Solved              0.01075ms           0.01075ms           0.024584ms          0.25                
+GENHS28             ojAlgo-ADMM         Solved              0.02375ms           0.02375ms           0.0295ms            0.92717369          
+HS21                ojAlgo-ADMM         Solved              0.083916ms          0.033584ms          0.074291ms          -99.96              
+HS52                ojAlgo-ADMM         Solved              0.012791ms          0.012791ms          0.019667ms          5.3266476           
+CVXQP2_S            ojAlgo-ADMM         Solved              0.652875ms          0.652875ms          0.351042ms          8120.9405           
+HS76                ojAlgo-ADMM         Solved              0.016042ms          0.016042ms          0.025417ms          -4.6818182          
+HS118               ojAlgo-ADMM         Solved              0.073666ms          0.073666ms          0.055126ms          664.82045           
+QPTEST              ojAlgo-ADMM         Solved              0.01225ms           0.01225ms           0.011541ms          4.371875            
+DUALC5              ojAlgo-ADMM         Solved              0.039958ms          0.039958ms          0.029626ms          427.23233           
+HS51                ojAlgo-ADMM         Solved              0.010209ms          0.010209ms          0.027666ms          2.6645353E-15       
+LASER               ojAlgo-ADMM         Solved              5.3835ms            5.3835ms            1.33158ms           2409601.3           
+
+Iteration 11 with 16 model/solver pairs remaining 2026-12-05T09:23:43.567895Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS53                ojAlgo-ADMM         Solved              0.024792ms          0.04525ms           0.043833ms          4.0930233           
+CVXQP3_S            ojAlgo-ADMM         Solved              0.713875ms          0.798333ms          0.246417ms          11943.432           
+DUALC8              ojAlgo-ADMM         Solved              0.122166ms          0.182667ms          0.097001ms          18309.359           
+HS35MOD             ojAlgo-ADMM         Solved              0.011625ms          0.011625ms          0.021917ms          0.25                
+QAFIRO              ojAlgo-ADMM         Solved              0.574625ms          0.665667ms          0.175958ms          -1.59078            
+TAME                ojAlgo-ADMM         Solved              0.012166ms          0.014ms             0.027876ms          0.0                 
+GENHS28             ojAlgo-ADMM         Solved              0.01725ms           0.02375ms           0.029458ms          0.92717369          
+HS21                ojAlgo-ADMM         Solved              0.014625ms          0.033584ms          0.069291ms          -99.96              
+HS52                ojAlgo-ADMM         Solved              0.011917ms          0.012791ms          0.017166ms          5.3266476           
+HS76                ojAlgo-ADMM         Solved              0.015458ms          0.016042ms          0.023042ms          -4.6818182          
+CVXQP2_S            ojAlgo-ADMM         Solved              0.581875ms          0.652875ms          0.238125ms          8120.9405           
+HS118               ojAlgo-ADMM         Solved              0.067375ms          0.073666ms          0.047042ms          664.82045           
+QPTEST              ojAlgo-ADMM         Solved              0.018708ms          0.018708ms          0.010625ms          4.371875            
+DUALC5              ojAlgo-ADMM         Solved              0.0315ms            0.039958ms          0.023334ms          427.23233           
+HS51                ojAlgo-ADMM         Solved              0.012541ms          0.012541ms          0.026874ms          2.6645353E-15       
+LASER               ojAlgo-ADMM         Solved              4.63617ms           4.63617ms           1.15912ms           2409601.3           
+
+Iteration 12 with 16 model/solver pairs remaining 2026-12-05T09:23:43.594573Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS53                ojAlgo-ADMM         Solved              0.016541ms          0.024792ms          0.052084ms          4.0930233           
+CVXQP3_S            ojAlgo-ADMM         Stable              0.872208ms          0.798333ms          0.158333ms          11943.432           
+DUALC8              ojAlgo-ADMM         Solved              0.099083ms          0.122166ms          0.083584ms          18309.359           
+HS35MOD             ojAlgo-ADMM         Stable              0.012583ms          0.011625ms          0.001833ms          0.25                
+TAME                ojAlgo-ADMM         Stable              0.013167ms          0.013167ms          0.001834ms          0.0                 
+QAFIRO              ojAlgo-ADMM         Solved              0.703667ms          0.703667ms          0.175958ms          -1.59078            
+GENHS28             ojAlgo-ADMM         Solved              0.023083ms          0.023083ms          0.0065ms            0.92717369          
+HS21                ojAlgo-ADMM         Solved              0.015584ms          0.015584ms          0.069291ms          -99.96              
+HS52                ojAlgo-ADMM         Stable              0.012041ms          0.012041ms          8.74E-4ms           5.3266476           
+CVXQP2_S            ojAlgo-ADMM         Solved              0.772334ms          0.652875ms          0.190459ms          8120.9405           
+HS76                ojAlgo-ADMM         Stable              0.016666ms          0.016042ms          0.001208ms          -4.6818182          
+DUALC5              ojAlgo-ADMM         Solved              0.040792ms          0.039958ms          0.009292ms          427.23233           
+HS118               ojAlgo-ADMM         Stable              0.072666ms          0.072666ms          0.006291ms          664.82045           
+HS51                ojAlgo-ADMM         Solved              0.013833ms          0.012541ms          0.003624ms          2.6645353E-15       
+QPTEST              ojAlgo-ADMM         Solved              0.018625ms          0.018625ms          0.006458ms          4.371875            
+LASER               ojAlgo-ADMM         Solved              5.75017ms           5.3835ms            1.114ms             2409601.3           
+
+Iteration 13 with 10 model/solver pairs remaining 2026-12-05T09:23:43.619509Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS53                ojAlgo-ADMM         Solved              0.022041ms          0.022041ms          0.008251ms          4.0930233           
+DUALC8              ojAlgo-ADMM         Solved              0.099625ms          0.099625ms          0.023083ms          18309.359           
+GENHS28             ojAlgo-ADMM         Solved              0.02475ms           0.023083ms          0.0075ms            0.92717369          
+HS21                ojAlgo-ADMM         Solved              0.012041ms          0.014625ms          0.003543ms          -99.96              
+QAFIRO              ojAlgo-ADMM         Solved              0.623792ms          0.623792ms          0.129042ms          -1.59078            
+DUALC5              ojAlgo-ADMM         Solved              0.039917ms          0.039917ms          0.009292ms          427.23233           
+CVXQP2_S            ojAlgo-ADMM         Solved              0.554792ms          0.581875ms          0.217542ms          8120.9405           
+HS51                ojAlgo-ADMM         Solved              0.009833ms          0.012541ms          0.004ms             2.6645353E-15       
+QPTEST              ojAlgo-ADMM         Stable              0.018125ms          0.018625ms          5.83E-4ms           4.371875            
+LASER               ojAlgo-ADMM         Solved              5.04454ms           5.04454ms           1.114ms             2409601.3           
+
+Iteration 14 with 9 model/solver pairs remaining 2026-12-05T09:23:43.641847Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS53                ojAlgo-ADMM         Solved              0.017958ms          0.017958ms          0.0055ms            4.0930233           
+QAFIRO              ojAlgo-ADMM         Solved              0.525709ms          0.623792ms          0.177958ms          -1.59078            
+DUALC8              ojAlgo-ADMM         Solved              0.125834ms          0.099625ms          0.026751ms          18309.359           
+GENHS28             ojAlgo-ADMM         Stable              0.022834ms          0.023083ms          0.001916ms          0.92717369          
+HS21                ojAlgo-ADMM         Solved              0.009334ms          0.012041ms          0.00625ms           -99.96              
+DUALC5              ojAlgo-ADMM         Solved              0.02375ms           0.039917ms          0.017042ms          427.23233           
+HS51                ojAlgo-ADMM         Solved              0.009167ms          0.009833ms          0.004666ms          2.6645353E-15       
+CVXQP2_S            ojAlgo-ADMM         Solved              0.664333ms          0.664333ms          0.217542ms          8120.9405           
+LASER               ojAlgo-ADMM         Stable              4.96583ms           5.04454ms           0.784334ms          2409601.3           
+
+Iteration 15 with 7 model/solver pairs remaining 2026-12-05T09:23:43.664432Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS53                ojAlgo-ADMM         Solved              0.02325ms           0.022041ms          0.005292ms          4.0930233           
+QAFIRO              ojAlgo-ADMM         Stable              0.610167ms          0.610167ms          0.098083ms          -1.59078            
+HS21                ojAlgo-ADMM         Solved              0.015292ms          0.012041ms          0.005958ms          -99.96              
+DUALC8              ojAlgo-ADMM         Solved              0.282875ms          0.125834ms          0.18325ms           18309.359           
+DUALC5              ojAlgo-ADMM         Solved              0.031625ms          0.031625ms          0.016167ms          427.23233           
+CVXQP2_S            ojAlgo-ADMM         Solved              0.535208ms          0.554792ms          0.129125ms          8120.9405           
+HS51                ojAlgo-ADMM         Solved              0.036958ms          0.009833ms          0.027791ms          2.6645353E-15       
+
+Iteration 16 with 6 model/solver pairs remaining 2026-12-05T09:23:43.673805Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS53                ojAlgo-ADMM         Solved              0.014208ms          0.017958ms          0.009042ms          4.0930233           
+HS21                ojAlgo-ADMM         Solved              0.014792ms          0.014792ms          0.005958ms          -99.96              
+DUALC5              ojAlgo-ADMM         Solved              0.033416ms          0.031625ms          0.009666ms          427.23233           
+DUALC8              ojAlgo-ADMM         Solved              0.183708ms          0.183708ms          0.157041ms          18309.359           
+HS51                ojAlgo-ADMM         Solved              0.014917ms          0.014917ms          0.027791ms          2.6645353E-15       
+CVXQP2_S            ojAlgo-ADMM         Solved              0.877167ms          0.664333ms          0.341959ms          8120.9405           
+
+Iteration 17 with 6 model/solver pairs remaining 2026-12-05T09:23:43.679028Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS21                ojAlgo-ADMM         Solved              0.033084ms          0.015292ms          0.018292ms          -99.96              
+HS53                ojAlgo-ADMM         Solved              0.027209ms          0.02325ms           0.013001ms          4.0930233           
+DUALC8              ojAlgo-ADMM         Solved              0.067875ms          0.183708ms          0.215ms             18309.359           
+HS51                ojAlgo-ADMM         Solved              0.009542ms          0.014917ms          0.027416ms          2.6645353E-15       
+DUALC5              ojAlgo-ADMM         Solved              0.042042ms          0.033416ms          0.010417ms          427.23233           
+CVXQP2_S            ojAlgo-ADMM         Solved              0.545333ms          0.545333ms          0.341959ms          8120.9405           
+
+Iteration 18 with 6 model/solver pairs remaining 2026-12-05T09:23:43.686825Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS21                ojAlgo-ADMM         Solved              0.0125ms            0.014792ms          0.020584ms          -99.96              
+HS53                ojAlgo-ADMM         Solved              0.0845ms            0.027209ms          0.070292ms          4.0930233           
+DUALC8              ojAlgo-ADMM         Solved              0.101666ms          0.101666ms          0.115833ms          18309.359           
+DUALC5              ojAlgo-ADMM         Solved              0.03025ms           0.033416ms          0.011792ms          427.23233           
+CVXQP2_S            ojAlgo-ADMM         Solved              0.706875ms          0.706875ms          0.331834ms          8120.9405           
+HS51                ojAlgo-ADMM         Solved              0.015791ms          0.014917ms          0.006249ms          2.6645353E-15       
+
+Iteration 19 with 6 model/solver pairs remaining 2026-12-05T09:23:43.692211Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS53                ojAlgo-ADMM         Solved              0.023416ms          0.027209ms          0.061084ms          4.0930233           
+HS21                ojAlgo-ADMM         Solved              0.029333ms          0.029333ms          0.020584ms          -99.96              
+DUALC8              ojAlgo-ADMM         Solved              0.098541ms          0.098541ms          0.033791ms          18309.359           
+DUALC5              ojAlgo-ADMM         Solved              0.052208ms          0.042042ms          0.021958ms          427.23233           
+HS51                ojAlgo-ADMM         Solved              0.009625ms          0.009625ms          0.006249ms          2.6645353E-15       
+CVXQP2_S            ojAlgo-ADMM         Solved              0.691375ms          0.691375ms          0.161542ms          8120.9405           
+
+Iteration 20 with 6 model/solver pairs remaining 2026-12-05T09:23:43.696490Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS53                ojAlgo-ADMM         Capped              0.018375ms          0.023416ms          0.066125ms          4.0930233           
+HS21                ojAlgo-ADMM         Capped              0.034542ms          0.029333ms          0.022042ms          -99.96              
+DUALC8              ojAlgo-ADMM         Stable              0.1055ms            0.101666ms          0.006959ms          18309.359           
+DUALC5              ojAlgo-ADMM         Capped              0.049833ms          0.049833ms          0.021958ms          427.23233           
+HS51                ojAlgo-ADMM         Capped              0.01375ms           0.01375ms           0.006166ms          2.6645353E-15       
+CVXQP2_S            ojAlgo-ADMM         Stable              0.747875ms          0.706875ms          0.0565ms            8120.9405           
+
+Final Results
+Model               Solver              Status              Time                
+================================================================================
+AUG3D               ojAlgo-ADMM         OPTIMAL             27.4698ms           
+AUG3DC              ojAlgo-ADMM         OPTIMAL             27.5957ms           
+AUG3DCQP            ojAlgo-ADMM         OPTIMAL             67.6477ms           
+AUG3DQP             ojAlgo-ADMM         OPTIMAL             61.8047ms           
+CONT-050            ojAlgo-ADMM         OPTIMAL             574.35ms            
+CVXQP1_L            ojAlgo-ADMM         OPTIMAL             40827.5ms           
+CVXQP1_M            ojAlgo-ADMM         OPTIMAL             40.1769ms           
+CVXQP1_S            ojAlgo-ADMM         OPTIMAL             0.804334ms          
+CVXQP2_L            ojAlgo-ADMM         OPTIMAL             12274.8ms           
+CVXQP2_M            ojAlgo-ADMM         OPTIMAL             22.373ms            
+CVXQP2_S            ojAlgo-ADMM         OPTIMAL             0.706875ms          
+CVXQP3_L            ojAlgo-ADMM         OPTIMAL             64790.8ms           
+CVXQP3_M            ojAlgo-ADMM         OPTIMAL             621.594ms           
+CVXQP3_S            ojAlgo-ADMM         OPTIMAL             0.798333ms          
+DPKLO1              ojAlgo-ADMM         OPTIMAL             0.911042ms          
+DUAL1               ojAlgo-ADMM         OPTIMAL             1.42192ms           
+DUAL2               ojAlgo-ADMM         OPTIMAL             1.67312ms           
+DUAL3               ojAlgo-ADMM         OPTIMAL             2.97662ms           
+DUAL4               ojAlgo-ADMM         OPTIMAL             1.16742ms           
+DUALC1              ojAlgo-ADMM         OPTIMAL             0.483ms             
+DUALC2              ojAlgo-ADMM         OPTIMAL             0.0875ms            
+DUALC5              ojAlgo-ADMM         OPTIMAL             0.049833ms          
+DUALC8              ojAlgo-ADMM         OPTIMAL             0.101666ms          
+EXDATA              ojAlgo-ADMM         OPTIMAL             5172.42ms           
+GENHS28             ojAlgo-ADMM         OPTIMAL             0.023083ms          
+GOULDQP2            ojAlgo-ADMM         OPTIMAL             535.41ms            
+GOULDQP3            ojAlgo-ADMM         OPTIMAL             23.746ms            
+HS118               ojAlgo-ADMM         OPTIMAL             0.072666ms          
+HS21                ojAlgo-ADMM         OPTIMAL             0.029333ms          
+HS268               ojAlgo-ADMM         OPTIMAL             0.038041ms          
+HS35                ojAlgo-ADMM         OPTIMAL             0.018417ms          
+HS35MOD             ojAlgo-ADMM         OPTIMAL             0.011625ms          
+HS51                ojAlgo-ADMM         OPTIMAL             0.01375ms           
+HS52                ojAlgo-ADMM         OPTIMAL             0.012041ms          
+HS53                ojAlgo-ADMM         OPTIMAL             0.023416ms          
+HS76                ojAlgo-ADMM         OPTIMAL             0.016042ms          
+HUES-MOD            ojAlgo-ADMM         OPTIMAL             94.1071ms           
+HUESTIS             ojAlgo-ADMM         OPTIMAL             103.51ms            
+KSIP                ojAlgo-ADMM         WRONG               
+LASER               ojAlgo-ADMM         OPTIMAL             5.04454ms           
+LOTSCHD             ojAlgo-ADMM         OPTIMAL             0.03175ms           
+MOSARQP1            ojAlgo-ADMM         OPTIMAL             54.6447ms           
+MOSARQP2            ojAlgo-ADMM         OPTIMAL             21.6082ms           
+POWELL20            ojAlgo-ADMM         OPTIMAL             361.489ms           
+PRIMAL1             ojAlgo-ADMM         OPTIMAL             2.86242ms           
+PRIMAL2             ojAlgo-ADMM         OPTIMAL             5.17387ms           
+PRIMAL3             ojAlgo-ADMM         OPTIMAL             9.23821ms           
+PRIMAL4             ojAlgo-ADMM         OPTIMAL             14.6074ms           
+PRIMALC1            ojAlgo-ADMM         WRONG               
+PRIMALC2            ojAlgo-ADMM         WRONG               
+PRIMALC5            ojAlgo-ADMM         OPTIMAL             1.59129ms           
+PRIMALC8            ojAlgo-ADMM         WRONG               
+Q25FV47             ojAlgo-ADMM         WRONG               
+QADLITTL            ojAlgo-ADMM         INVALID             
+QAFIRO              ojAlgo-ADMM         OPTIMAL             0.610167ms          
+QBANDM              ojAlgo-ADMM         WRONG               
+QBEACONF            ojAlgo-ADMM         OPTIMAL             76.4378ms           
+QBORE3D             ojAlgo-ADMM         WRONG               
+QBRANDY             ojAlgo-ADMM         WRONG               
+QCAPRI              ojAlgo-ADMM         WRONG               
+QE226               ojAlgo-ADMM         WRONG               
+QETAMACR            ojAlgo-ADMM         WRONG               
+QFFFFF80            ojAlgo-ADMM         WRONG               
+QFORPLAN            ojAlgo-ADMM         WRONG               
+QGFRDXPN            ojAlgo-ADMM         WRONG               
+QGROW15             ojAlgo-ADMM         WRONG               
+QGROW22             ojAlgo-ADMM         WRONG               
+QGROW7              ojAlgo-ADMM         WRONG               
+QISRAEL             ojAlgo-ADMM         WRONG               
+QPCBLEND            ojAlgo-ADMM         OPTIMAL             6.96992ms           
+QPCBOEI1            ojAlgo-ADMM         OPTIMAL             302.771ms           
+QPCBOEI2            ojAlgo-ADMM         WRONG               
+QPCSTAIR            ojAlgo-ADMM         OPTIMAL             110.773ms           
+QPILOTNO            ojAlgo-ADMM         WRONG               
+QPTEST              ojAlgo-ADMM         OPTIMAL             0.018625ms          
+QRECIPE             ojAlgo-ADMM         OPTIMAL             5.55279ms           
+QSC205              ojAlgo-ADMM         OPTIMAL             8.00208ms           
+QSCAGR25            ojAlgo-ADMM         WRONG               
+QSCAGR7             ojAlgo-ADMM         WRONG               
+QSCFXM1             ojAlgo-ADMM         WRONG               
+QSCFXM2             ojAlgo-ADMM         WRONG               
+QSCFXM3             ojAlgo-ADMM         WRONG               
+QSCORPIO            ojAlgo-ADMM         WRONG               
+QSCRS8              ojAlgo-ADMM         WRONG               
+QSCSD1              ojAlgo-ADMM         OPTIMAL             25.3918ms           
+QSCSD6              ojAlgo-ADMM         WRONG               
+QSCSD8              ojAlgo-ADMM         OPTIMAL             254.943ms           
+QSCTAP1             ojAlgo-ADMM         WRONG               
+QSCTAP2             ojAlgo-ADMM         WRONG               
+QSCTAP3             ojAlgo-ADMM         OPTIMAL             1215.86ms           
+QSEBA               ojAlgo-ADMM         WRONG               
+QSHARE1B            ojAlgo-ADMM         WRONG               
+QSHARE2B            ojAlgo-ADMM         WRONG               
+QSHELL              ojAlgo-ADMM         WRONG               
+QSHIP04L            ojAlgo-ADMM         WRONG               
+QSHIP04S            ojAlgo-ADMM         OPTIMAL             101.391ms           
+QSHIP08L            ojAlgo-ADMM         OPTIMAL             1938.4ms            
+QSHIP08S            ojAlgo-ADMM         OPTIMAL             282.503ms           
+QSHIP12L            ojAlgo-ADMM         WRONG               
+QSHIP12S            ojAlgo-ADMM         OPTIMAL             186.625ms           
+QSIERRA             ojAlgo-ADMM         OPTIMAL             851.313ms           
+QSTAIR              ojAlgo-ADMM         WRONG               
+QSTANDAT            ojAlgo-ADMM         OPTIMAL             170.583ms           
+S268                ojAlgo-ADMM         OPTIMAL             0.075292ms          
+STADAT1             ojAlgo-ADMM         OPTIMAL             981.361ms           
+STADAT2             ojAlgo-ADMM         WRONG               
+STCQP1              ojAlgo-ADMM         OPTIMAL             18.1207ms           
+STCQP2              ojAlgo-ADMM         OPTIMAL             17.7924ms           
+TAME                ojAlgo-ADMM         OPTIMAL             0.013167ms          
+VALUES              ojAlgo-ADMM         OPTIMAL             11.1287ms           
+YAO                 ojAlgo-ADMM         WRONG               
+ZECEVIC2            ojAlgo-ADMM         OPTIMAL             0.04875ms           
+
+Models Solved
+Solver              Solved / Total      Share               
+============================================================
+ojAlgo-ADMM         72 / 112            64%                 

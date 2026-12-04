@@ -23,7 +23,6 @@ package org.ojalgo.benchmark.convex.marosmeszaros;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
-import org.ojalgo.benchmark.convex.marosmeszaros.MarosMeszarosModels.ModelInfo;
 import org.ojalgo.concurrent.Parallelism;
 
 /**
@@ -37,7 +36,7 @@ public final class MarosMeszaros4oj extends AbstractMarosMeszaros {
                 Contender.OJALGO_QP_ASET_NULLSPACE_DENSE, Contender.OJALGO_QP_ASET_NULLSPACE_SPARSE, Contender.OJALGO_QP_ASET_PLAIN_DENSE,
                 Contender.OJALGO_QP_ASET_PLAIN_SPARSE);
 
-        AbstractMarosMeszaros.filter(configuration, ModelInfo::isPureQP);
+        // AbstractMarosMeszaros.filter(configuration, ModelInfo::isPureQP);
 
         configuration.parallelism = Parallelism.THREE;
 
