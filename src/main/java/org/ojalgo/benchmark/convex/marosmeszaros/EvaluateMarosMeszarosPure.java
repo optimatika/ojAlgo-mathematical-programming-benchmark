@@ -37,7 +37,7 @@ import org.ojalgo.concurrent.Parallelism;
  * Published results are always produced with parallelism 1 - a single worker. Anything more is only to get
  * results faster.
  */
-public final class EvaluateMarosMeszaros extends AbstractMarosMeszaros {
+public final class EvaluateMarosMeszarosPure extends AbstractMarosMeszaros {
 
     public static void main(final String[] args) {
 
