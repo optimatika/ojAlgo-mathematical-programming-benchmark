@@ -40,8 +40,7 @@ public final class EvaluateMarosMeszarosFull extends AbstractMarosMeszaros {
 
     public static void main(final String[] args) {
 
-        Configuration configuration = AbstractMarosMeszaros.newConfiguration(Contender.OJALGO_QP, Contender.HIPPARCHUS, Contender.CLARABEL, Contender.OSQP,
-                Contender.HIGHS);
+        Configuration configuration = AbstractMarosMeszaros.newConfiguration(Contender.OJALGO_QP, Contender.HIPPARCHUS, Contender.CLARABEL);
 
         configuration.parallelism = Parallelism.THREE;
 
