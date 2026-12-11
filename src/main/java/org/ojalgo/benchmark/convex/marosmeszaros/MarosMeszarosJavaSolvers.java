@@ -24,12 +24,9 @@ package org.ojalgo.benchmark.convex.marosmeszaros;
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
 import org.ojalgo.benchmark.convex.marosmeszaros.MarosMeszarosModels.ModelInfo;
+import org.ojalgo.benchmark.group.JavaBenchmark;
 
-/**
- * The pure Java QP solvers against each other - which is the best Java alternative to ojAlgo. ojAlgo is
- * included as a baseline.
- */
-public final class MarosMeszarosJavaSolvers extends AbstractMarosMeszaros {
+public final class MarosMeszarosJavaSolvers extends AbstractMarosMeszaros implements JavaBenchmark {
 
     public static void main(final String[] args) {
 

@@ -23,11 +23,9 @@ package org.ojalgo.benchmark.integer.miplib;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.ConfigurationBenchmark;
 
-/**
- * The ojAlgo MIP solver variants - dual/primal, dense/sparse - against each other.
- */
-public final class MIPLIB4oj extends AbstractMIPLIB {
+public final class MIPLIB4oj extends AbstractMIPLIB implements ConfigurationBenchmark {
 
     public static void main(final String[] args) {
 

@@ -24,20 +24,10 @@ package org.ojalgo.benchmark.convex.marosmeszaros;
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
 import org.ojalgo.benchmark.convex.marosmeszaros.MarosMeszarosModels.ModelInfo;
+import org.ojalgo.benchmark.group.PublishedBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-/**
- * The standard Maros-Meszaros benchmark. The 4 included solvers are:
- * <ul>
- * <li>ojAlgo
- * <li>The best Java (Open Source) alternative: Hipparchus
- * <li>The best Open Source (Native) alternative: Clarabel
- * <li>One more: OSQP, JOptimizer or what ever you want to experiment with
- * </ul>
- * Published results are always produced with parallelism 1 - a single worker. Anything more is only to get
- * results faster.
- */
-public final class BenchmarkMarosMeszaros extends AbstractMarosMeszaros {
+public final class BenchmarkMarosMeszaros extends AbstractMarosMeszaros implements PublishedBenchmark {
 
     public static void main(final String[] args) {
 

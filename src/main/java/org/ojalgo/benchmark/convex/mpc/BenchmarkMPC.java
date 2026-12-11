@@ -2,18 +2,10 @@ package org.ojalgo.benchmark.convex.mpc;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.PublishedBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-/**
- * qpbenchmark's model predictive control test set, all 64 models. The 4 included solvers are:
- * <ul>
- * <li>ojAlgo
- * <li>The best Java (Open Source) alternative: Hipparchus
- * <li>The best Open Source (Native) alternative: Clarabel
- * <li>One more: HiGHS
- * </ul>
- */
-public final class BenchmarkMPC extends AbstractMPC {
+public final class BenchmarkMPC extends AbstractMPC implements PublishedBenchmark {
 
     public static void main(final String[] args) {
 

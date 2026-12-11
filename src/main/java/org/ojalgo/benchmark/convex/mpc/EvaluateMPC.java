@@ -2,12 +2,10 @@ package org.ojalgo.benchmark.convex.mpc;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.EvaluationBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-/**
- * As {@link BenchmarkMPC}, but with contenders that can't be used in published results.
- */
-public final class EvaluateMPC extends AbstractMPC {
+public final class EvaluateMPC extends AbstractMPC implements EvaluationBenchmark {
 
     public static void main(final String[] args) {
 

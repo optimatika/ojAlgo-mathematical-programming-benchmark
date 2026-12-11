@@ -23,18 +23,10 @@ package org.ojalgo.benchmark.integer.minizinc;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.EvaluationBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-/**
- * The MiniZinc {@link AbstractMiniZinc#EASY_SET}. The 4 included solvers are:
- * <ul>
- * <li>ojAlgo
- * <li>The best Java (Open Source) alternative: Choco
- * <li>The best Open Source (Native) alternative: CP-SAT
- * <li>One more: SCIP
- * </ul>
- */
-public final class EvaluateMiniZinc extends AbstractMiniZinc {
+public final class EvaluateMiniZinc extends AbstractMiniZinc implements EvaluationBenchmark {
 
     public static void main(final String[] args) {
 

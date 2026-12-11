@@ -23,17 +23,10 @@ package org.ojalgo.benchmark.integer.miplib;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.EvaluationBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-/**
- * Different from {@link BenchmarkMIPLIB} in that it:
- * <ul>
- * <li>Add a bit of parallelism to cut execution time in half.
- * <li>Replaced the other slow pure Java solver with a fast native code solver (that we can't use in published
- * results).
- * </ul>
- */
-public final class EvaluateMIPLIB extends AbstractMIPLIB {
+public final class EvaluateMIPLIB extends AbstractMIPLIB implements EvaluationBenchmark {
 
     public static void main(final String[] args) {
 

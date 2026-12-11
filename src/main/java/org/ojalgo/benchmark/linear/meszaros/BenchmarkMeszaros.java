@@ -23,18 +23,10 @@ package org.ojalgo.benchmark.linear.meszaros;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.PublishedBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-/**
- * The standard Meszaros benchmark. The 4 included solvers are:
- * <ul>
- * <li>ojAlgo
- * <li>The best Java (Open Source) alternative: Hipparchus
- * <li>The best Open Source (Native) alternative: HiGHS
- * <li>One more...
- * </ul>
- */
-public final class BenchmarkMeszaros extends AbstractMeszaros {
+public final class BenchmarkMeszaros extends AbstractMeszaros implements PublishedBenchmark {
 
     public static void main(final String[] args) {
 

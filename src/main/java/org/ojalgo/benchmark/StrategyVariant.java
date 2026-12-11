@@ -50,21 +50,23 @@ import org.ojalgo.optimisation.integer.NodeKey;
  * one worker thread per order (sharing the same tree)
  * <li>The cut types used, in the order they are attempted (always the default order), each as the first
  * letter of its {@link CutType#code} – I implied bounds, C clique, K knapsack cover, F flow cover, M mixed
- * integer rounding, G Gomory mixed integer – and a '.' for each type not used
+ * integer rounding, G Gomory mixed integer – and a '.' for each type not used. They are all used at the root;
+ * at the other nodes only those the default also uses there (not implied bounds), see
+ * {@link CutConfiguration#rootTypes} and {@link CutConfiguration#nodeTypes}
  * <li>Separation rounds per node
  * <li>The most cuts one separator may keep per round
  * </ol>
- * Everything else is as {@link IntegerStrategy#DEFAULT}, with the gap tolerance ojAlgo's FlatZinc solver
- * uses ({@link FlatZinc#GAP}). A variant solves with one worker thread in the {@link IntegerSolver} per node
- * order – a single thread with one order, as in the MiniZinc Challenge's single core classes – and stops
- * itself at a time limit, with the best solution it has found, rather than being stopped from outside with
- * nothing.
+ * Everything else is as {@link IntegerStrategy#DEFAULT}, with the gap tolerance ojAlgo's FlatZinc solver uses
+ * ({@link FlatZinc#GAP}). A variant solves with one worker thread in the {@link IntegerSolver} per node order
+ * – a single thread with one order, as in the MiniZinc Challenge's single core classes – and stops itself at
+ * a time limit, with the best solution it has found, rather than being stopped from outside with nothing.
  */
 public record StrategyVariant(String nodes, List<CutType> cuts, int rounds, int maxCuts) {
 
     public static final StrategyVariant DEFAULT;
 
-    private static final List<CutType> DEFAULT_ORDER = IntegerStrategy.DEFAULT.getCutConfiguration().types;
+    private static final List<CutType> DEFAULT_NODE_TYPES = IntegerStrategy.DEFAULT.getCutConfiguration().nodeTypes;
+    private static final List<CutType> DEFAULT_ORDER = IntegerStrategy.DEFAULT.getCutConfiguration().rootTypes;
 
     private static final Map<String, Comparator<NodeKey>> NODES = Map.of("BB", NodeKey.MIN_OBJECTIVE, "DF", NodeKey.DEPTH_FIRST_SEARCH, "BF",
             NodeKey.BREADTH_FIRST_SEARCH, "LD", NodeKey.LARGE_DISPLACEMENT, "SD", NodeKey.SMALL_DISPLACEMENT);
@@ -73,7 +75,7 @@ public record StrategyVariant(String nodes, List<CutType> cuts, int rounds, int 
 
     static {
         CutConfiguration cuts = IntegerStrategy.DEFAULT.getCutConfiguration();
-        DEFAULT = new StrategyVariant("BB", cuts.types, cuts.iterations, cuts.getMaxCuts(Integer.MAX_VALUE));
+        DEFAULT = new StrategyVariant("BB", cuts.rootTypes, cuts.iterations, cuts.getMaxCuts(Integer.MAX_VALUE));
     }
 
     /**
@@ -120,8 +122,8 @@ public record StrategyVariant(String nodes, List<CutType> cuts, int rounds, int 
     }
 
     /**
-     * Every variant that differs from this one in one setting: another node order, one cut type more or
-     * less (or none at all), one round more or less, half or twice as many cuts.
+     * Every variant that differs from this one in one setting: another node order, one cut type more or less
+     * (or none at all), one round more or less, half or twice as many cuts.
      */
     public List<StrategyVariant> neighbours() {
 
@@ -195,8 +197,9 @@ public record StrategyVariant(String nodes, List<CutType> cuts, int rounds, int 
 
     @SuppressWarnings("unchecked")
     public IntegerStrategy toStrategy() {
-        CutConfiguration configuration = IntegerStrategy.DEFAULT.getCutConfiguration().withTypes(cuts.toArray(new CutType[cuts.size()]))
-                .withIterations(rounds).withMaxCuts(10, 3, maxCuts);
+        CutType[] nodeTypes = cuts.stream().filter(DEFAULT_NODE_TYPES::contains).toArray(CutType[]::new);
+        CutConfiguration configuration = IntegerStrategy.DEFAULT.getCutConfiguration().withRootTypes(cuts.toArray(new CutType[cuts.size()]))
+                .withNodeTypes(nodeTypes).withIterations(rounds).withMaxCuts(10, 3, maxCuts);
         Comparator<NodeKey>[] definitions = Arrays.stream(this.orders()).map(NODES::get).toArray(Comparator[]::new);
         return IntegerStrategy.DEFAULT.withGapTolerance(FlatZinc.GAP).withPriorityDefinitions(definitions).withCutConfiguration(configuration);
     }

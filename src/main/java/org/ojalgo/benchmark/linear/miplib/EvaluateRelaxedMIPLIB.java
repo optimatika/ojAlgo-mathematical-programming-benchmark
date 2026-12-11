@@ -23,13 +23,10 @@ package org.ojalgo.benchmark.linear.miplib;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.EvaluationBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-/**
- * As {@link BenchmarkRelaxedMIPLIB}, but adapted to run smoothly - without contenders that time out on many
- * of the models, and with a bit of parallelism.
- */
-public final class EvaluateRelaxedMIPLIB extends AbstractRelaxedMIPLIB {
+public final class EvaluateRelaxedMIPLIB extends AbstractRelaxedMIPLIB implements EvaluationBenchmark {
 
     public static void main(final String[] args) {
 

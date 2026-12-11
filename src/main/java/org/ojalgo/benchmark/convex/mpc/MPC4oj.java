@@ -2,13 +2,10 @@ package org.ojalgo.benchmark.convex.mpc;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.ConfigurationBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-/**
- * Different ojAlgo QP solver configurations against each other - the default, ADMM, and the active set solver
- * with each of its subproblem variants (null space or plain, dense or sparse).
- */
-public final class MPC4oj extends AbstractMPC {
+public final class MPC4oj extends AbstractMPC implements ConfigurationBenchmark {
 
     public static void main(final String[] args) {
 

@@ -23,12 +23,10 @@ package org.ojalgo.benchmark.convex.marosmeszaros;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.ConfigurationBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-/**
- * Different ojAlgo QP solver configurations against each other.
- */
-public final class MarosMeszaros4oj extends AbstractMarosMeszaros {
+public final class MarosMeszaros4oj extends AbstractMarosMeszaros implements ConfigurationBenchmark {
 
     public static void main(final String[] args) {
 

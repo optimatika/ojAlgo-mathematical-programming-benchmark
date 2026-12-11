@@ -23,22 +23,10 @@ package org.ojalgo.benchmark.integer.miplib;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.PublishedBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-/**
- * The standard MIPLIB benchmark. The 4 included solvers are:
- * <ul>
- * <li>ojAlgo
- * <li>The best Java (Open Source) alternative: SSC-LP
- * <li>The best Open Source (Native) alternative: SCIP
- * <li>One more: HiGHS
- * </ul>
- * The models are the {@link AbstractMIPLIB#EASY_SET}.
- * <p>
- * Published results are always produced with parallelism 1 - a single worker. Anything more is only to get
- * results faster.
- */
-public final class BenchmarkMIPLIB extends AbstractMIPLIB {
+public final class BenchmarkMIPLIB extends AbstractMIPLIB implements PublishedBenchmark {
 
     public static void main(final String[] args) {
 

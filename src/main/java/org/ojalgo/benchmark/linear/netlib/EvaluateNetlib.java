@@ -23,9 +23,10 @@ package org.ojalgo.benchmark.linear.netlib;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.EvaluationBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-public final class EvaluateNetlib extends AbstractNetlib {
+public final class EvaluateNetlib extends AbstractNetlib implements EvaluationBenchmark {
 
     public static void main(final String[] args) {
 

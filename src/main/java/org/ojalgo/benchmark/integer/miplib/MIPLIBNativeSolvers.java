@@ -23,14 +23,9 @@ package org.ojalgo.benchmark.integer.miplib;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.NativeBenchmark;
 
-/**
- * The native solvers against each other - which models each of them can solve. ojAlgo is not included.
- * <p>
- * Running this, on the models up to 1k, is what defines the {@link AbstractMIPLIB#EASY_SET} - the models that
- * HiGHS, SCIP and at least one more solve.
- */
-public final class MIPLIBNativeSolvers extends AbstractMIPLIB {
+public final class MIPLIBNativeSolvers extends AbstractMIPLIB implements NativeBenchmark {
 
     public static void main(final String[] args) {
 

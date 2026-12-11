@@ -23,12 +23,9 @@ package org.ojalgo.benchmark.linear.netlib;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.JavaBenchmark;
 
-/**
- * The pure Java LP solvers against each other - which is the best Java alternative to ojAlgo. ojAlgo is
- * included as a baseline.
- */
-public final class NetlibJavaSolvers extends AbstractNetlib {
+public final class NetlibJavaSolvers extends AbstractNetlib implements JavaBenchmark {
 
     public static void main(final String[] args) {
 

@@ -23,11 +23,9 @@ package org.ojalgo.benchmark.linear.netlib;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.ConfigurationBenchmark;
 
-/**
- * Different ojAlgo LP solver configurations against each other.
- */
-public final class Netlib4oj extends AbstractNetlib {
+public final class Netlib4oj extends AbstractNetlib implements ConfigurationBenchmark {
 
     public static void main(final String[] args) {
 

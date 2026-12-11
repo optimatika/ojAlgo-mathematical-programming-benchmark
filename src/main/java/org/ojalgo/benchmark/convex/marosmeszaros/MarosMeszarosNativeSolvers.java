@@ -24,12 +24,10 @@ package org.ojalgo.benchmark.convex.marosmeszaros;
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
 import org.ojalgo.benchmark.convex.marosmeszaros.MarosMeszarosModels.ModelInfo;
+import org.ojalgo.benchmark.group.NativeBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-/**
- * The native QP solvers against each other - which is the best solver over all. ojAlgo is not included.
- */
-public final class MarosMeszarosNativeSolvers extends AbstractMarosMeszaros {
+public final class MarosMeszarosNativeSolvers extends AbstractMarosMeszaros implements NativeBenchmark {
 
     public static void main(final String[] args) {
 
@@ -38,7 +36,7 @@ public final class MarosMeszarosNativeSolvers extends AbstractMarosMeszaros {
 
         AbstractMarosMeszaros.filter(configuration, ModelInfo::isPureQP);
 
-        configuration.parallelism = Parallelism.FOUR;
+        configuration.parallelism = Parallelism.SIX;
 
         AbstractBenchmark.doBenchmark(configuration);
     }

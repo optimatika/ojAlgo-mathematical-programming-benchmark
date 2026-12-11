@@ -23,12 +23,9 @@ package org.ojalgo.benchmark.integer.miplib;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.JavaBenchmark;
 
-/**
- * The pure Java MIP solvers against each other - which is the best Java alternative to ojAlgo. ojAlgo is
- * included as a baseline.
- */
-public final class MIPLIBJavaSolvers extends AbstractMIPLIB {
+public final class MIPLIBJavaSolvers extends AbstractMIPLIB implements JavaBenchmark {
 
     public static void main(final String[] args) {
 

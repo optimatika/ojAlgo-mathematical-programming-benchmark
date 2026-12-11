@@ -23,16 +23,17 @@ package org.ojalgo.benchmark.qplib;
 
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
+import org.ojalgo.benchmark.group.NativeBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-public final class QPLIBNativeSolvers extends AbstractQPLIB {
+public final class QPLIBNativeSolvers extends AbstractQPLIB implements NativeBenchmark {
 
     public static void main(final String[] args) {
 
         Configuration configuration = AbstractQPLIB.newConfiguration(Contender.CLARABEL, Contender.SCIP);
 
         configuration.maxProbSize = 50;
-        configuration.parallelism = Parallelism.EIGHT;
+        configuration.parallelism = Parallelism.SIX;
 
         AbstractBenchmark.doBenchmark(configuration);
     }
