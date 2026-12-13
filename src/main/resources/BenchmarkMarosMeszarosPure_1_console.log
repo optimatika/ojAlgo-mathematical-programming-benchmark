@@ -1,0 +1,982 @@
+
+Environment: 12GB/18threads aarch64 [48GB/18threads, 2MB/18threads, 256kB/1thread, 64kB/1thread]
+Workers: 1, threads per worker: 18, max heap per worker: 12288m
+Models: 48 of 65 within size limits (17 not shipped), solvers: 4
+
+
+Iteration 1 with 192 model/solver pairs remaining 2026-12-13T14:24:11.573526Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+CVXQP1_S            HiGHS               Solved              2.28187ms           2.28187ms           0.0ms               11590.718           
+DUAL1               HiGHS               Solved              3.43933ms           3.43933ms           0.0ms               0.035012966         
+STCQP2              Hipparchus          Solved              140077.0ms          140077.0ms          0.0ms               22327.313           
+HS21                Hipparchus          Solved              0.081625ms          0.081625ms          0.0ms               -99.96              
+CVXQP3_M            Hipparchus          Solved              6650.31ms           6650.31ms           0.0ms               1362828.7           
+LASER               ojAlgo-QP           Solved              6.58521ms           6.58521ms           0.0ms               2409601.3           
+CVXQP3_M            HiGHS               Solved              43.0448ms           43.0448ms           0.0ms               1362828.7           
+CVXQP1_S            Hipparchus          Solved              4.79167ms           4.79167ms           0.0ms               11590.718           
+DUAL1               Hipparchus          Solved              1.56079ms           1.56079ms           0.0ms               0.035012966         
+HS21                HiGHS               Solved              0.410709ms          0.410709ms          0.0ms               -99.96              
+LASER               Clarabel            Solved              9.05146ms           9.05146ms           0.0ms               2409601.3           
+CVXQP3_S            ojAlgo-QP           Solved              1.16575ms           1.16575ms           0.0ms               11943.432           
+QPCSTAIR            Clarabel            Solved              11.456ms            11.456ms            0.0ms               6204387.5           
+CVXQP2_M            ojAlgo-QP           Solved              23.2707ms           23.2707ms           0.0ms               820155.43           
+DUALC1              Hipparchus          Solved              0.263583ms          0.263583ms          0.0ms               6155.2508           
+S268                Clarabel            Solved              0.168542ms          0.168542ms          0.0ms               1.0828098E-6        
+CVXQP2_M            Clarabel            Solved              24.6462ms           24.6462ms           0.0ms               820155.43           
+QPCSTAIR            ojAlgo-QP           Solved              105.996ms           105.996ms           0.0ms               6204387.5           
+DUALC1              HiGHS               Solved              0.267375ms          0.267375ms          0.0ms               6155.2508           
+STCQP1              HiGHS               Solved              17330.7ms           17330.7ms           0.0ms               155143.55           
+GENHS28             Hipparchus          Solved              0.130167ms          0.130167ms          0.0ms               0.92717369          
+CVXQP1_L            Hipparchus          TIMEOUT             
+QPCBOEI2            ojAlgo-QP           Solved              33.4531ms           33.4531ms           0.0ms               8171962.2           
+DUAL2               Hipparchus          Solved              2.80388ms           2.80388ms           0.0ms               0.033733676         
+CVXQP1_L            HiGHS               TIMEOUT             
+HS35MOD             HiGHS               Solved              0.542667ms          0.542667ms          0.0ms               0.25                
+QPCBOEI2            Clarabel            Solved              3.83579ms           3.83579ms           0.0ms               8171962.2           
+GENHS28             HiGHS               Solved              0.3285ms            0.3285ms            0.0ms               0.92717369          
+S268                ojAlgo-QP           Solved              0.3505ms            0.3505ms            0.0ms               -1.8189894E-12      
+DUALC2              HiGHS               Solved              0.309958ms          0.309958ms          0.0ms               3551.3077           
+CVXQP2_L            ojAlgo-QP           Solved              11935.6ms           11935.6ms           0.0ms               8.1842458E7         
+DUALC2              Hipparchus          Solved              0.627291ms          0.627291ms          0.0ms               3551.3077           
+DUAL3               Hipparchus          Solved              3.61529ms           3.61529ms           0.0ms               0.13575584          
+CVXQP2_L            Clarabel            Solved              7963.74ms           7963.74ms           0.0ms               8.1842458E7         
+DUALC5              Clarabel            Solved              0.168041ms          0.168041ms          0.0ms               427.23233           
+HS51                Hipparchus          Solved              0.071417ms          0.071417ms          0.0ms               -8.8817842E-16      
+VALUES              Clarabel            Solved              2.94542ms           2.94542ms           0.0ms               -1.3966211          
+DUALC5              ojAlgo-QP           Solved              0.471125ms          0.471125ms          0.0ms               427.23233           
+QPCSTAIR            HiGHS               TIMEOUT             
+QPCBOEI1            ojAlgo-QP           Solved              293.819ms           293.819ms           0.0ms               1.1503914E7         
+KSIP                Clarabel            Solved              13.1256ms           13.1256ms           0.0ms               0.57579794          
+CVXQP1_M            HiGHS               Solved              51.0376ms           51.0376ms           0.0ms               1087511.6           
+HS35                Hipparchus          Solved              0.110583ms          0.110583ms          0.0ms               0.11111111          
+HUESTIS             Clarabel            WRONG               27.9627ms           INFEASIBLE                              0.0                 
+MOSARQP2            Clarabel            Solved              8.58946ms           8.58946ms           0.0ms               -1597.4821          
+AUG3DCQP            Clarabel            Solved              27.1238ms           27.1238ms           0.0ms               993.36215           
+AUG3DCQP            ojAlgo-QP           Solved              72.3184ms           72.3184ms           0.0ms               993.36215           
+POWELL20            Hipparchus          TIMEOUT             
+QPTEST              Hipparchus          Solved              0.186708ms          0.186708ms          0.0ms               4.371875            
+QPCBOEI1            Clarabel            Solved              9.41967ms           9.41967ms           0.0ms               1.1503914E7         
+CVXQP3_S            Hipparchus          Solved              7.40696ms           7.40696ms           0.0ms               11943.432           
+HS21                ojAlgo-QP           Solved              0.157167ms          0.157167ms          0.0ms               -99.96              
+DUAL4               Clarabel            Solved              2.88508ms           2.88508ms           0.0ms               0.74609086          
+CVXQP2_S            Clarabel            Solved              1.689ms             1.689ms             0.0ms               8120.9405           
+LASER               Hipparchus          Solved              5492.39ms           5492.39ms           0.0ms               2409601.3           
+TAME                Clarabel            Solved              0.243292ms          0.243292ms          0.0ms               0.0                 
+HS35MOD             Clarabel            Solved              0.210959ms          0.210959ms          0.0ms               0.25                
+AUG3DC              HiGHS               Solved              3409.48ms           3409.48ms           0.0ms               771.26244           
+DUAL4               ojAlgo-QP           Solved              3.0825ms            3.0825ms            0.0ms               0.74609084          
+TAME                ojAlgo-QP           Solved              0.121834ms          0.121834ms          0.0ms               0.0                 
+HS35MOD             ojAlgo-QP           Solved              0.249917ms          0.249917ms          0.0ms               0.25                
+MOSARQP2            ojAlgo-QP           Solved              26.1495ms           26.1495ms           0.0ms               -1597.4821          
+HS21                Clarabel            Solved              0.145542ms          0.145542ms          0.0ms               -99.96              
+KSIP                ojAlgo-QP           Solved              38.5767ms           38.5767ms           0.0ms               0.57579794          
+CVXQP2_S            HiGHS               Solved              0.872667ms          0.872667ms          0.0ms               8120.9405           
+HS52                Hipparchus          Solved              0.058834ms          0.058834ms          0.0ms               5.3266476           
+QPCBLEND            Hipparchus          Solved              2.98079ms           2.98079ms           0.0ms               -0.0078425431       
+STCQP1              Hipparchus          Solved              128833.0ms          128833.0ms          0.0ms               155143.55           
+HS76                Hipparchus          Solved              0.047792ms          0.047792ms          0.0ms               -4.6818182          
+CVXQP3_L            Hipparchus          TIMEOUT             
+HUES-MOD            Clarabel            WRONG               92.644ms            INFEASIBLE                              0.0                 
+YAO                 ojAlgo-QP           Solved              3939.65ms           3939.65ms           0.0ms               197.70426           
+CONT-050            Clarabel            Solved              52.0125ms           52.0125ms           0.0ms               -4.5638509          
+CVXQP2_S            ojAlgo-QP           Solved              1.02029ms           1.02029ms           0.0ms               8120.9405           
+YAO                 Clarabel            WRONG               34.1736ms           APPROXIMATE                             114.98994           
+QPCBOEI1            HiGHS               Solved              20.6439ms           20.6439ms           0.0ms               1.1503914E7         
+VALUES              HiGHS               Solved              3.04246ms           3.04246ms           0.0ms               -1.3966211          
+CONT-050            ojAlgo-QP           Solved              599.583ms           599.583ms           0.0ms               -4.5638509          
+CVXQP1_M            ojAlgo-QP           Solved              42.884ms            42.884ms            0.0ms               1087511.6           
+HUES-MOD            ojAlgo-QP           Solved              98.1199ms           98.1199ms           0.0ms               3.4824464E7         
+DUALC8              Hipparchus          Solved              0.330125ms          0.330125ms          0.0ms               18309.359           
+CONT-050            HiGHS               Solved              649.356ms           649.356ms           0.0ms               -4.5638509          
+CVXQP1_M            Clarabel            Solved              39.425ms            39.425ms            0.0ms               1087511.6           
+HUES-MOD            HiGHS               FAILED              167003.0ms          FAILED                                  0.0                 
+YAO                 HiGHS               Solved              54.326ms            54.326ms            0.0ms               197.70426           
+VALUES              ojAlgo-QP           Solved              10.1792ms           10.1792ms           0.0ms               -1.3966211          
+AUG3DCQP            HiGHS               Solved              12468.6ms           12468.6ms           0.0ms               993.36215           
+TAME                Hipparchus          Solved              0.080334ms          0.080334ms          0.0ms               0.0                 
+HS53                Hipparchus          Solved              0.134292ms          0.134292ms          0.0ms               4.0930233           
+HS268               HiGHS               Solved              0.21875ms           0.21875ms           0.0ms               2.8558188E-6        
+HUES-MOD            Hipparchus          TIMEOUT             
+CVXQP2_L            HiGHS               Solved              18649.5ms           18649.5ms           0.0ms               8.1842458E7         
+CVXQP2_L            Hipparchus          TIMEOUT             
+TAME                HiGHS               Solved              0.456083ms          0.456083ms          0.0ms               3.0814879E-33       
+QPCBLEND            Clarabel            Solved              1.65646ms           1.65646ms           0.0ms               -0.0078425428       
+QPTEST              ojAlgo-QP           Solved              0.179958ms          0.179958ms          0.0ms               4.371875            
+QPCBOEI2            Hipparchus          Solved              11.7064ms           11.7064ms           0.0ms               8171962.2           
+KSIP                HiGHS               TIMEOUT             
+HS53                HiGHS               Solved              0.648042ms          0.648042ms          0.0ms               4.0930233           
+QPCBLEND            ojAlgo-QP           Solved              8.49104ms           8.49104ms           0.0ms               -0.0078425431       
+HS35                Clarabel            Solved              0.197ms             0.197ms             0.0ms               0.11111111          
+DUAL2               Clarabel            Solved              5.36571ms           5.36571ms           0.0ms               0.03373368          
+MOSARQP2            HiGHS               FAILED              519.897ms           FAILED                                  0.0                 
+QPCBOEI2            HiGHS               Solved              3.80788ms           3.80788ms           0.0ms               8171962.2           
+CVXQP1_L            ojAlgo-QP           Solved              36368.6ms           36368.6ms           0.0ms               1.087048E8          
+DUAL2               ojAlgo-QP           Solved              1.57067ms           1.57067ms           0.0ms               0.033733676         
+QPTEST              Clarabel            Solved              0.164167ms          0.164167ms          0.0ms               4.371875            
+DUALC5              Hipparchus          Solved              0.242208ms          0.242208ms          0.0ms               427.23233           
+HS268               Hipparchus          Solved              0.09625ms           0.09625ms           0.0ms               1.2732926E-11       
+DUALC5              HiGHS               Solved              0.24775ms           0.24775ms           0.0ms               427.23233           
+HS35                ojAlgo-QP           Solved              0.08975ms           0.08975ms           0.0ms               0.11111111          
+CVXQP1_L            Clarabel            Solved              11011.6ms           11011.6ms           0.0ms               1.087048E8          
+HS51                Clarabel            Solved              0.12675ms           0.12675ms           0.0ms               -1.7763568E-15      
+MOSARQP2            Hipparchus          Solved              960.67ms            960.67ms            0.0ms               -1597.4821          
+HS51                ojAlgo-QP           Solved              0.117ms             0.117ms             0.0ms               0.0                 
+KSIP                Hipparchus          Solved              3.53012ms           3.53012ms           0.0ms               0.57579794          
+S268                HiGHS               Solved              0.220333ms          0.220333ms          0.0ms               2.8558188E-6        
+CVXQP2_M            Hipparchus          Solved              4128.65ms           4128.65ms           0.0ms               820155.43           
+DUALC2              ojAlgo-QP           Solved              0.258708ms          0.258708ms          0.0ms               3551.3077           
+MOSARQP1            Clarabel            Solved              10.5633ms           10.5633ms           0.0ms               -952.87544          
+CVXQP2_M            HiGHS               Solved              26.8202ms           26.8202ms           0.0ms               820155.43           
+DUAL4               HiGHS               Solved              1.45067ms           1.45067ms           0.0ms               0.74609084          
+AUG3DC              ojAlgo-QP           Solved              24.8316ms           24.8316ms           0.0ms               771.26244           
+HS118               HiGHS               Solved              0.219125ms          0.219125ms          0.0ms               664.82045           
+HUESTIS             HiGHS               FAILED              167617.0ms          FAILED                                  0.0                 
+DUALC2              Clarabel            Solved              0.163083ms          0.163083ms          0.0ms               3551.3077           
+S268                Hipparchus          Solved              0.056666ms          0.056666ms          0.0ms               1.2732926E-11       
+AUG3DC              Clarabel            Solved              4.09208ms           4.09208ms           0.0ms               771.26244           
+CVXQP3_M            ojAlgo-QP           Solved              574.553ms           574.553ms           0.0ms               1362828.7           
+CVXQP1_S            Clarabel            Solved              0.853583ms          0.853583ms          0.0ms               11590.718           
+MOSARQP1            HiGHS               TIMEOUT             
+CVXQP3_M            Clarabel            Solved              59.9631ms           59.9631ms           0.0ms               1362828.7           
+DUAL3               Clarabel            Solved              4.90742ms           4.90742ms           0.0ms               0.1357559           
+DUAL3               ojAlgo-QP           Solved              3.57158ms           3.57158ms           0.0ms               0.13575584          
+MOSARQP1            Hipparchus          Solved              27643.3ms           27643.3ms           0.0ms               -952.87544          
+HS118               Clarabel            Solved              0.32ms              0.32ms              0.0ms               664.82045           
+HUESTIS             ojAlgo-QP           Solved              100.199ms           100.199ms           0.0ms               3.4824464E11        
+HUESTIS             Hipparchus          TIMEOUT             
+MOSARQP1            ojAlgo-QP           Solved              57.7371ms           57.7371ms           0.0ms               -952.87544          
+HS118               Hipparchus          Solved              0.868125ms          0.868125ms          0.0ms               664.82045           
+HS118               ojAlgo-QP           Solved              1.71188ms           1.71188ms           0.0ms               664.82045           
+HS35                HiGHS               Solved              0.49375ms           0.49375ms           0.0ms               0.11111111          
+CONT-050            Hipparchus          Solved              58148.4ms           58148.4ms           0.0ms               -4.5638509          
+AUG3DC              Hipparchus          Solved              96245.6ms           96245.6ms           0.0ms               771.26244           
+QPTEST              HiGHS               Solved              0.271708ms          0.271708ms          0.0ms               4.371875            
+DUAL3               HiGHS               Solved              3.51292ms           3.51292ms           0.0ms               0.13575584          
+CVXQP1_M            Hipparchus          Solved              4970.31ms           4970.31ms           0.0ms               1087511.6           
+DUALC1              ojAlgo-QP           Solved              0.348292ms          0.348292ms          0.0ms               6155.2508           
+QPCSTAIR            Hipparchus          Solved              275.137ms           275.137ms           0.0ms               6204387.5           
+DUALC1              Clarabel            Solved              0.3615ms            0.3615ms            0.0ms               6155.2509           
+CVXQP1_S            ojAlgo-QP           Solved              2.61854ms           2.61854ms           0.0ms               11590.718           
+HS51                HiGHS               Solved              0.190667ms          0.190667ms          0.0ms               8.8817842E-16       
+STCQP1              Clarabel            Solved              51.1774ms           51.1774ms           0.0ms               155143.55           
+CVXQP3_L            ojAlgo-QP           Solved              58173.6ms           58173.6ms           0.0ms               1.157111E8          
+HS53                ojAlgo-QP           Solved              0.159042ms          0.159042ms          0.0ms               4.0930233           
+CVXQP3_L            Clarabel            Solved              11077.7ms           11077.7ms           0.0ms               1.157111E8          
+HS268               Clarabel            Solved              0.144292ms          0.144292ms          0.0ms               1.0828098E-6        
+LASER               HiGHS               FAILED              16.6775ms           FAILED                                  0.0                 
+STCQP1              ojAlgo-QP           Solved              12.9902ms           12.9902ms           0.0ms               155143.55           
+DUAL4               Hipparchus          Solved              0.966167ms          0.966167ms          0.0ms               0.74609084          
+QPCBLEND            HiGHS               Solved              1.32996ms           1.32996ms           0.0ms               -0.0078425431       
+HS268               ojAlgo-QP           Solved              0.147708ms          0.147708ms          0.0ms               -1.8189894E-12      
+CVXQP3_S            HiGHS               Solved              0.959084ms          0.959084ms          0.0ms               11943.432           
+HS53                Clarabel            Solved              0.12475ms           0.12475ms           0.0ms               4.0930233           
+GENHS28             ojAlgo-QP           Solved              0.152416ms          0.152416ms          0.0ms               0.92717369          
+GENHS28             Clarabel            Solved              0.097ms             0.097ms             0.0ms               0.92717369          
+POWELL20            Clarabel            Solved              83.2272ms           83.2272ms           0.0ms               5.2089583E10        
+DUAL2               HiGHS               Solved              2.50312ms           2.50312ms           0.0ms               0.033733676         
+POWELL20            ojAlgo-QP           Solved              335.369ms           335.369ms           0.0ms               5.2089583E10        
+HS35MOD             Hipparchus          Solved              0.042625ms          0.042625ms          0.0ms               0.25                
+CVXQP3_L            HiGHS               FAILED              171828.0ms          FAILED                                  5.7347988E9         
+DUALC8              Clarabel            Solved              0.138583ms          0.138583ms          0.0ms               18309.36            
+CVXQP2_S            Hipparchus          Solved              4.40287ms           4.40287ms           0.0ms               8120.9405           
+QPCBOEI1            Hipparchus          Solved              158.164ms           158.164ms           0.0ms               1.1503914E7         
+HS76                HiGHS               Solved              0.166958ms          0.166958ms          0.0ms               -4.6818182          
+AUG3DCQP            Hipparchus          Solved              120037.0ms          120037.0ms          0.0ms               993.36215           
+HS52                HiGHS               Solved              0.158667ms          0.158667ms          0.0ms               5.3266476           
+STCQP2              Clarabel            Solved              46.1897ms           46.1897ms           0.0ms               22327.313           
+DUAL1               Clarabel            Solved              2.43342ms           2.43342ms           0.0ms               0.035012988         
+HS76                ojAlgo-QP           Solved              0.12975ms           0.12975ms           0.0ms               -4.6818182          
+POWELL20            HiGHS               Solved              532.255ms           532.255ms           0.0ms               5.2089583E10        
+DUALC8              HiGHS               Solved              0.277542ms          0.277542ms          0.0ms               18309.359           
+HS52                ojAlgo-QP           Solved              0.094542ms          0.094542ms          0.0ms               5.3266476           
+CVXQP3_S            Clarabel            Solved              0.9425ms            0.9425ms            0.0ms               11943.432           
+STCQP2              ojAlgo-QP           Solved              9.39783ms           9.39783ms           0.0ms               22327.313           
+YAO                 Hipparchus          Solved              23593.5ms           23593.5ms           0.0ms               197.70426           
+DUAL1               ojAlgo-QP           Solved              1.34417ms           1.34417ms           0.0ms               0.035012966         
+STCQP2              HiGHS               Solved              9693.6ms            9693.6ms            0.0ms               22327.313           
+DUALC8              ojAlgo-QP           Solved              0.257625ms          0.257625ms          0.0ms               18309.359           
+HS52                Clarabel            Solved              0.075833ms          0.075833ms          0.0ms               5.3266476           
+HS76                Clarabel            Solved              0.069416ms          0.069416ms          0.0ms               -4.6818182          
+VALUES              Hipparchus          Solved              38.3785ms           38.3785ms           0.0ms               -1.3966211          
+
+Iteration 2 with 174 model/solver pairs remaining 2026-12-13T15:53:36.541873Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+CVXQP1_S            HiGHS               Solved              0.907833ms          1.59485ms           1.37404ms           11590.718           
+DUAL1               HiGHS               Solved              1.56725ms           2.50329ms           1.87208ms           0.035012966         
+STCQP2              Hipparchus          Solved              157788.0ms          148932.0ms          17711.9ms           22327.313           
+HS21                Hipparchus          Solved              0.025375ms          0.0535ms            0.05625ms           -99.96              
+CVXQP3_M            Hipparchus          Solved              7396.65ms           7023.48ms           746.337ms           1362828.7           
+LASER               ojAlgo-QP           Solved              3.32525ms           4.95523ms           3.25996ms           2409601.3           
+CVXQP3_M            HiGHS               Solved              39.1452ms           41.095ms            3.89963ms           1362828.7           
+CVXQP1_S            Hipparchus          Solved              4.72804ms           4.75985ms           0.063625ms          11590.718           
+DUAL1               Hipparchus          Solved              1.34233ms           1.45156ms           0.218458ms          0.035012966         
+HS21                HiGHS               Solved              0.122416ms          0.266562ms          0.288293ms          -99.96              
+LASER               Clarabel            Solved              5.72429ms           7.38788ms           3.32717ms           2409601.3           
+CVXQP3_S            ojAlgo-QP           Solved              0.466333ms          0.816042ms          0.699417ms          11943.432           
+QPCSTAIR            Clarabel            Solved              8.64296ms           10.0495ms           2.81304ms           6204387.5           
+CVXQP2_M            ojAlgo-QP           Solved              16.7798ms           20.0253ms           6.49087ms           820155.43           
+DUALC1              Hipparchus          Solved              0.066042ms          0.164813ms          0.197541ms          6155.2508           
+S268                Clarabel            Solved              0.088667ms          0.128605ms          0.079875ms          1.0828098E-6        
+CVXQP2_M            Clarabel            Solved              21.3659ms           23.0061ms           3.28029ms           820155.43           
+QPCSTAIR            ojAlgo-QP           Solved              98.8884ms           102.442ms           7.10729ms           6204387.5           
+DUALC1              HiGHS               Solved              0.177333ms          0.222354ms          0.090042ms          6155.2508           
+STCQP1              HiGHS               Solved              17367.5ms           17349.1ms           36.8528ms           155143.55           
+GENHS28             Hipparchus          Solved              0.033958ms          0.0820625ms         0.096209ms          0.92717369          
+QPCBOEI2            ojAlgo-QP           Solved              38.8761ms           36.1646ms           5.423ms             8171962.2           
+DUAL2               Hipparchus          Solved              1.50325ms           2.15356ms           1.30063ms           0.033733676         
+HS35MOD             HiGHS               Solved              0.154333ms          0.3485ms            0.388334ms          0.25                
+QPCBOEI2            Clarabel            Solved              2.6405ms            3.23815ms           1.19529ms           8171962.2           
+GENHS28             HiGHS               Solved              0.1535ms            0.241ms             0.175ms             0.92717369          
+S268                ojAlgo-QP           Solved              0.069291ms          0.209895ms          0.281209ms          -1.8189894E-12      
+DUALC2              HiGHS               Solved              0.167083ms          0.238521ms          0.142875ms          3551.3077           
+CVXQP2_L            ojAlgo-QP           Solved              10261.7ms           11098.7ms           1673.88ms           8.1842458E7         
+DUALC2              Hipparchus          Solved              0.063791ms          0.345541ms          0.5635ms            3551.3077           
+DUAL3               Hipparchus          Solved              2.25704ms           2.93617ms           1.35825ms           0.13575584          
+CVXQP2_L            Clarabel            Solved              7747.04ms           7855.39ms           216.704ms           8.1842458E7         
+DUALC5              Clarabel            Solved              0.083916ms          0.125978ms          0.084125ms          427.23233           
+HS51                Hipparchus          Solved              0.014792ms          0.0431045ms         0.056625ms          -8.8817842E-16      
+VALUES              Clarabel            Solved              2.41262ms           2.67902ms           0.532792ms          -1.3966211          
+DUALC5              ojAlgo-QP           Solved              0.106209ms          0.288667ms          0.364916ms          427.23233           
+QPCBOEI1            ojAlgo-QP           Solved              287.042ms           290.43ms            6.77692ms           1.1503914E7         
+KSIP                Clarabel            Solved              9.68887ms           11.4072ms           3.43671ms           0.57579794          
+CVXQP1_M            HiGHS               Solved              50.1108ms           50.5742ms           0.926875ms          1087511.6           
+HS35                Hipparchus          Solved              0.014125ms          0.062354ms          0.096458ms          0.11111111          
+MOSARQP2            Clarabel            Solved              6.34675ms           7.4681ms            2.24271ms           -1597.4821          
+AUG3DCQP            Clarabel            Solved              23.2128ms           25.1683ms           3.911ms             993.36215           
+AUG3DCQP            ojAlgo-QP           Solved              64.9931ms           68.6557ms           7.32529ms           993.36215           
+QPTEST              Hipparchus          Solved              0.01425ms           0.100479ms          0.172458ms          4.371875            
+QPCBOEI1            Clarabel            Solved              6.48983ms           7.95475ms           2.92983ms           1.1503914E7         
+CVXQP3_S            Hipparchus          Solved              9.13267ms           8.26981ms           1.72571ms           11943.432           
+HS21                ojAlgo-QP           Solved              0.029083ms          0.093125ms          0.128084ms          -99.96              
+DUAL4               Clarabel            Solved              1.51342ms           2.19925ms           1.37167ms           0.74609086          
+CVXQP2_S            Clarabel            Solved              0.629541ms          1.15927ms           1.05946ms           8120.9405           
+LASER               Hipparchus          Solved              7308.96ms           6400.68ms           1816.57ms           2409601.3           
+TAME                Clarabel            Solved              0.043667ms          0.14348ms           0.199625ms          0.0                 
+HS35MOD             Clarabel            Solved              0.075166ms          0.143063ms          0.135793ms          0.25                
+AUG3DC              HiGHS               Solved              3464.39ms           3436.94ms           54.9095ms           771.26244           
+DUAL4               ojAlgo-QP           Solved              1.20683ms           2.14467ms           1.87567ms           0.74609084          
+TAME                ojAlgo-QP           Solved              0.035291ms          0.0785625ms         0.086543ms          0.0                 
+HS35MOD             ojAlgo-QP           Solved              0.030834ms          0.140375ms          0.219083ms          0.25                
+MOSARQP2            ojAlgo-QP           Solved              18.3057ms           22.2276ms           7.84383ms           -1597.4821          
+HS21                Clarabel            Solved              0.052083ms          0.0988125ms         0.093459ms          -99.96              
+KSIP                ojAlgo-QP           Solved              42.0295ms           40.3031ms           3.45275ms           0.57579794          
+CVXQP2_S            HiGHS               Solved              0.53225ms           0.702458ms          0.340417ms          8120.9405           
+HS52                Hipparchus          Solved              0.014958ms          0.036896ms          0.043876ms          5.3266476           
+QPCBLEND            Hipparchus          Solved              2.57858ms           2.77969ms           0.402209ms          -0.0078425431       
+STCQP1              Hipparchus          Solved              122143.0ms          125488.0ms          6690.31ms           155143.55           
+HS76                Hipparchus          Solved              0.012708ms          0.03025ms           0.035084ms          -4.6818182          
+YAO                 ojAlgo-QP           Solved              4089.11ms           4014.38ms           149.464ms           197.70426           
+CONT-050            Clarabel            Solved              44.6082ms           48.3103ms           7.40429ms           -4.5638509          
+CVXQP2_S            ojAlgo-QP           Solved              0.393625ms          0.706959ms          0.626667ms          8120.9405           
+QPCBOEI1            HiGHS               Solved              18.071ms            19.3575ms           2.57292ms           1.1503914E7         
+VALUES              HiGHS               Solved              1.815ms             2.42873ms           1.22746ms           -1.3966211          
+CONT-050            ojAlgo-QP           Solved              514.414ms           556.998ms           85.1683ms           -4.5638509          
+CVXQP1_M            ojAlgo-QP           Solved              34.6609ms           38.7725ms           8.22308ms           1087511.6           
+HUES-MOD            ojAlgo-QP           Solved              95.6715ms           96.8957ms           2.44838ms           3.4824464E7         
+DUALC8              Hipparchus          Solved              0.029792ms          0.179958ms          0.300333ms          18309.359           
+CONT-050            HiGHS               Solved              644.479ms           646.918ms           4.87671ms           -4.5638509          
+CVXQP1_M            Clarabel            Solved              36.5921ms           38.0086ms           2.83292ms           1087511.6           
+YAO                 HiGHS               Solved              51.4642ms           52.8951ms           2.86175ms           197.70426           
+VALUES              ojAlgo-QP           Solved              9.91975ms           10.0495ms           0.259458ms          -1.3966211          
+AUG3DCQP            HiGHS               Solved              12593.4ms           12531.0ms           124.861ms           993.36215           
+TAME                Hipparchus          Solved              0.013042ms          0.046688ms          0.067292ms          0.0                 
+HS53                Hipparchus          Solved              0.019459ms          0.0768755ms         0.114833ms          4.0930233           
+HS268               HiGHS               Solved              0.133334ms          0.176042ms          0.085416ms          2.8558188E-6        
+CVXQP2_L            HiGHS               Solved              18240.4ms           18445.0ms           409.106ms           8.1842458E7         
+TAME                HiGHS               Solved              0.106708ms          0.281396ms          0.349375ms          3.0814879E-33       
+QPCBLEND            Clarabel            Solved              0.761833ms          1.20915ms           0.894626ms          -0.0078425428       
+QPTEST              ojAlgo-QP           Solved              0.021833ms          0.100895ms          0.158125ms          4.371875            
+QPCBOEI2            Hipparchus          Solved              9.89417ms           10.8003ms           1.81221ms           8171962.2           
+HS53                HiGHS               Solved              0.115041ms          0.381541ms          0.533001ms          4.0930233           
+QPCBLEND            ojAlgo-QP           Solved              4.43929ms           6.46517ms           4.05175ms           -0.0078425431       
+HS35                Clarabel            Solved              0.042958ms          0.119979ms          0.154042ms          0.11111111          
+DUAL2               Clarabel            Solved              2.68542ms           4.02556ms           2.68029ms           0.03373368          
+QPCBOEI2            HiGHS               Solved              2.96142ms           3.38465ms           0.846458ms          8171962.2           
+CVXQP1_L            ojAlgo-QP           Solved              35480.1ms           35924.3ms           888.438ms           1.087048E8          
+DUAL2               ojAlgo-QP           Solved              1.50679ms           1.53873ms           0.063875ms          0.033733676         
+QPTEST              Clarabel            Solved              0.047625ms          0.105896ms          0.116542ms          4.371875            
+DUALC5              Hipparchus          Solved              0.021ms             0.131604ms          0.221208ms          427.23233           
+HS268               Hipparchus          Solved              0.011333ms          0.0537915ms         0.084917ms          1.2732926E-11       
+DUALC5              HiGHS               Solved              0.143709ms          0.19573ms           0.104041ms          427.23233           
+HS35                ojAlgo-QP           Solved              0.025458ms          0.057604ms          0.064292ms          0.11111111          
+CVXQP1_L            Clarabel            Solved              10787.6ms           10899.6ms           224.012ms           1.087048E8          
+HS51                Clarabel            Solved              0.035125ms          0.0809375ms         0.091625ms          -1.7763568E-15      
+MOSARQP2            Hipparchus          Solved              1071.72ms           1016.19ms           111.049ms           -1597.4821          
+HS51                ojAlgo-QP           Solved              0.043375ms          0.0801875ms         0.073625ms          0.0                 
+KSIP                Hipparchus          Solved              0.682125ms          2.10613ms           2.848ms             0.57579794          
+S268                HiGHS               Solved              0.119791ms          0.170062ms          0.100542ms          2.8558188E-6        
+CVXQP2_M            Hipparchus          Solved              4096.15ms           4112.4ms            32.5018ms           820155.43           
+DUALC2              ojAlgo-QP           Solved              0.08425ms           0.171479ms          0.174458ms          3551.3077           
+MOSARQP1            Clarabel            Solved              9.48517ms           10.0242ms           1.07808ms           -952.87544          
+CVXQP2_M            HiGHS               Solved              24.886ms            25.8531ms           1.93425ms           820155.43           
+DUAL4               HiGHS               Solved              1.22433ms           1.3375ms            0.226333ms          0.74609084          
+AUG3DC              ojAlgo-QP           Solved              23.6122ms           24.2219ms           1.21946ms           771.26244           
+HS118               HiGHS               Solved              0.159542ms          0.189333ms          0.059583ms          664.82045           
+DUALC2              Clarabel            Solved              0.083083ms          0.123083ms          0.08ms              3551.3077           
+S268                Hipparchus          Solved              0.011875ms          0.0342705ms         0.044791ms          1.2732926E-11       
+AUG3DC              Clarabel            Solved              3.25579ms           3.67394ms           0.836292ms          771.26244           
+CVXQP3_M            ojAlgo-QP           Solved              576.875ms           575.714ms           2.32279ms           1362828.7           
+CVXQP1_S            Clarabel            Solved              0.674459ms          0.764021ms          0.179124ms          11590.718           
+CVXQP3_M            Clarabel            Solved              53.8587ms           56.9109ms           6.10438ms           1362828.7           
+DUAL3               Clarabel            Solved              3.25283ms           4.08012ms           1.65458ms           0.1357559           
+DUAL3               ojAlgo-QP           Solved              2.00438ms           2.78798ms           1.56721ms           0.13575584          
+MOSARQP1            Hipparchus          Solved              30440.8ms           29042.0ms           2797.55ms           -952.87544          
+HS118               Clarabel            Solved              0.125ms             0.2225ms            0.195ms             664.82045           
+HUESTIS             ojAlgo-QP           Solved              96.5351ms           98.367ms            3.66375ms           3.4824464E11        
+MOSARQP1            ojAlgo-QP           Solved              46.5296ms           52.1334ms           11.2075ms           -952.87544          
+HS118               Hipparchus          Solved              0.061292ms          0.464709ms          0.806833ms          664.82045           
+HS118               ojAlgo-QP           Solved              0.173833ms          0.942854ms          1.53804ms           664.82045           
+HS35                HiGHS               Solved              0.104666ms          0.299208ms          0.389084ms          0.11111111          
+CONT-050            Hipparchus          Solved              58339.7ms           58244.0ms           191.35ms            -4.5638509          
+AUG3DC              Hipparchus          Solved              97194.0ms           96719.8ms           948.423ms           771.26244           
+QPTEST              HiGHS               Solved              0.102542ms          0.187125ms          0.169166ms          4.371875            
+DUAL3               HiGHS               Solved              2.95279ms           3.23285ms           0.560124ms          0.13575584          
+CVXQP1_M            Hipparchus          Solved              5244.91ms           5107.61ms           274.596ms           1087511.6           
+DUALC1              ojAlgo-QP           Solved              0.103292ms          0.225792ms          0.245ms             6155.2508           
+QPCSTAIR            Hipparchus          Solved              275.075ms           275.106ms           0.062208ms          6204387.5           
+DUALC1              Clarabel            Solved              0.107667ms          0.234584ms          0.253833ms          6155.2509           
+CVXQP1_S            ojAlgo-QP           Solved              0.50075ms           1.55965ms           2.11779ms           11590.718           
+HS51                HiGHS               Solved              0.109791ms          0.150229ms          0.080876ms          8.8817842E-16       
+STCQP1              Clarabel            Solved              41.7163ms           46.4468ms           9.46108ms           155143.55           
+CVXQP3_L            ojAlgo-QP           Solved              58730.2ms           58451.9ms           556.624ms           1.157111E8          
+HS53                ojAlgo-QP           Solved              0.034834ms          0.096938ms          0.124208ms          4.0930233           
+CVXQP3_L            Clarabel            Solved              11115.4ms           11096.5ms           37.6812ms           1.157111E8          
+HS268               Clarabel            Solved              0.059041ms          0.101667ms          0.085251ms          1.0828098E-6        
+STCQP1              ojAlgo-QP           Solved              7.19292ms           10.0916ms           5.79729ms           155143.55           
+DUAL4               Hipparchus          Solved              0.9595ms            0.962834ms          0.006667ms          0.74609084          
+QPCBLEND            HiGHS               Solved              0.99325ms           1.1616ms            0.336708ms          -0.0078425431       
+HS268               ojAlgo-QP           Solved              0.037875ms          0.0927915ms         0.109833ms          -1.8189894E-12      
+CVXQP3_S            HiGHS               Solved              0.810875ms          0.88498ms           0.148209ms          11943.432           
+HS53                Clarabel            Solved              0.051791ms          0.0882705ms         0.072959ms          4.0930233           
+GENHS28             ojAlgo-QP           Solved              0.067417ms          0.109917ms          0.084999ms          0.92717369          
+GENHS28             Clarabel            Solved              0.031625ms          0.0643125ms         0.065375ms          0.92717369          
+POWELL20            Clarabel            Solved              78.9805ms           81.1039ms           4.24671ms           5.2089583E10        
+DUAL2               HiGHS               Solved              2.09029ms           2.29671ms           0.412833ms          0.033733676         
+POWELL20            ojAlgo-QP           Solved              330.859ms           333.114ms           4.50983ms           5.2089583E10        
+HS35MOD             Hipparchus          Solved              0.010125ms          0.026375ms          0.0325ms            0.25                
+DUALC8              Clarabel            Solved              0.098667ms          0.118625ms          0.039916ms          18309.36            
+CVXQP2_S            Hipparchus          Solved              4.06971ms           4.23629ms           0.333167ms          8120.9405           
+QPCBOEI1            Hipparchus          Solved              159.621ms           158.892ms           1.45725ms           1.1503914E7         
+HS76                HiGHS               Solved              0.120875ms          0.143917ms          0.046083ms          -4.6818182          
+AUG3DCQP            Hipparchus          Solved              123456.0ms          121746.0ms          3418.86ms           993.36215           
+HS52                HiGHS               Solved              0.11475ms           0.136709ms          0.043917ms          5.3266476           
+STCQP2              Clarabel            Solved              45.4686ms           45.8291ms           0.721084ms          22327.313           
+DUAL1               Clarabel            Solved              2.371ms             2.40221ms           0.062416ms          0.035012988         
+HS76                ojAlgo-QP           Solved              0.048208ms          0.088979ms          0.081542ms          -4.6818182          
+POWELL20            HiGHS               Solved              532.86ms            532.558ms           0.605167ms          5.2089583E10        
+DUALC8              HiGHS               Solved              0.210167ms          0.243855ms          0.067375ms          18309.359           
+HS52                ojAlgo-QP           Solved              0.030459ms          0.0625005ms         0.064083ms          5.3266476           
+CVXQP3_S            Clarabel            Solved              0.855542ms          0.899021ms          0.086958ms          11943.432           
+STCQP2              ojAlgo-QP           Solved              8.89692ms           9.14737ms           0.500917ms          22327.313           
+YAO                 Hipparchus          Solved              23748.5ms           23671.0ms           154.944ms           197.70426           
+DUAL1               ojAlgo-QP           Solved              1.17875ms           1.26146ms           0.165417ms          0.035012966         
+STCQP2              HiGHS               Solved              9821.76ms           9757.68ms           128.162ms           22327.313           
+DUALC8              ojAlgo-QP           Solved              0.091583ms          0.174604ms          0.166042ms          18309.359           
+HS52                Clarabel            Solved              0.030167ms          0.053ms             0.045666ms          5.3266476           
+HS76                Clarabel            Solved              0.05475ms           0.062083ms          0.014666ms          -4.6818182          
+VALUES              Hipparchus          Solved              40.055ms            39.2168ms           1.67642ms           -1.3966211          
+
+Iteration 3 with 174 model/solver pairs remaining 2026-12-13T16:24:48.980860Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+CVXQP1_S            HiGHS               Solved              0.976292ms          0.976292ms          1.37404ms           11590.718           
+DUAL1               HiGHS               Solved              1.51763ms           1.56725ms           1.92171ms           0.035012966         
+STCQP2              Hipparchus          Stable              160308.0ms          157788.0ms          20231.2ms           22327.313           
+HS21                Hipparchus          Solved              0.011084ms          0.025375ms          0.070541ms          -99.96              
+CVXQP3_M            Hipparchus          Stable              7698.23ms           7396.65ms           1047.92ms           1362828.7           
+LASER               ojAlgo-QP           Solved              3.06887ms           3.32525ms           3.51633ms           2409601.3           
+CVXQP3_M            HiGHS               Stable              39.3607ms           39.3607ms           3.89963ms           1362828.7           
+CVXQP1_S            Hipparchus          Stable              4.95638ms           4.79167ms           0.228333ms          11590.718           
+DUAL1               Hipparchus          Stable              1.38958ms           1.38958ms           0.218458ms          0.035012966         
+HS21                HiGHS               Solved              0.103ms             0.122416ms          0.307709ms          -99.96              
+LASER               Clarabel            Solved              5.75667ms           5.75667ms           3.32717ms           2409601.3           
+CVXQP3_S            ojAlgo-QP           Solved              0.4265ms            0.466333ms          0.73925ms           11943.432           
+QPCSTAIR            Clarabel            Solved              8.70483ms           8.70483ms           2.81304ms           6204387.5           
+CVXQP2_M            ojAlgo-QP           Solved              16.6295ms           16.7798ms           6.64125ms           820155.43           
+DUALC1              Hipparchus          Solved              0.034625ms          0.066042ms          0.228958ms          6155.2508           
+S268                Clarabel            Solved              0.059166ms          0.088667ms          0.109376ms          1.0828098E-6        
+CVXQP2_M            Clarabel            Stable              21.0223ms           21.3659ms           3.62392ms           820155.43           
+QPCSTAIR            ojAlgo-QP           Stable              97.9967ms           98.8884ms           7.999ms             6204387.5           
+DUALC1              HiGHS               Solved              0.19075ms           0.19075ms           0.090042ms          6155.2508           
+STCQP1              HiGHS               Stable              17646.5ms           17367.5ms           315.819ms           155143.55           
+GENHS28             Hipparchus          Solved              0.015208ms          0.033958ms          0.114959ms          0.92717369          
+QPCBOEI2            ojAlgo-QP           Stable              32.9965ms           33.4531ms           5.87954ms           8171962.2           
+DUAL2               Hipparchus          Solved              1.35567ms           1.50325ms           1.44821ms           0.033733676         
+HS35MOD             HiGHS               Solved              0.103958ms          0.154333ms          0.438709ms          0.25                
+QPCBOEI2            Clarabel            Solved              2.50058ms           2.6405ms            1.33521ms           8171962.2           
+GENHS28             HiGHS               Solved              0.116666ms          0.1535ms            0.211834ms          0.92717369          
+S268                ojAlgo-QP           Solved              0.042958ms          0.069291ms          0.307542ms          -1.8189894E-12      
+DUALC2              HiGHS               Solved              0.132ms             0.167083ms          0.177958ms          3551.3077           
+CVXQP2_L            ojAlgo-QP           Stable              10325.8ms           10325.8ms           1673.88ms           8.1842458E7         
+DUALC2              Hipparchus          Solved              0.0355ms            0.063791ms          0.591791ms          3551.3077           
+DUAL3               Hipparchus          Solved              2.27637ms           2.27637ms           1.35825ms           0.13575584          
+CVXQP2_L            Clarabel            Stable              7835.79ms           7835.79ms           216.704ms           8.1842458E7         
+DUALC5              Clarabel            Solved              0.060417ms          0.083916ms          0.107624ms          427.23233           
+HS51                Hipparchus          Solved              0.008ms             0.014792ms          0.063417ms          -8.8817842E-16      
+VALUES              Clarabel            Solved              2.33471ms           2.41262ms           0.610709ms          -1.3966211          
+DUALC5              ojAlgo-QP           Solved              0.069459ms          0.106209ms          0.401666ms          427.23233           
+QPCBOEI1            ojAlgo-QP           Stable              287.477ms           287.477ms           6.77692ms           1.1503914E7         
+KSIP                Clarabel            Solved              9.34829ms           9.68887ms           3.77729ms           0.57579794          
+CVXQP1_M            HiGHS               Stable              47.43ms             50.1108ms           3.60767ms           1087511.6           
+HS35                Hipparchus          Solved              0.0075ms            0.014125ms          0.103083ms          0.11111111          
+MOSARQP2            Clarabel            Solved              6.17621ms           6.34675ms           2.41325ms           -1597.4821          
+AUG3DCQP            Clarabel            Stable              22.8837ms           23.2128ms           4.24008ms           993.36215           
+AUG3DCQP            ojAlgo-QP           Stable              64.0429ms           64.9931ms           8.27546ms           993.36215           
+QPTEST              Hipparchus          Solved              0.007208ms          0.01425ms           0.1795ms            4.371875            
+QPCBOEI1            Clarabel            Solved              6.44646ms           6.48983ms           2.97321ms           1.1503914E7         
+CVXQP3_S            Hipparchus          Solved              6.60008ms           7.40696ms           2.53258ms           11943.432           
+HS21                ojAlgo-QP           Solved              0.012458ms          0.029083ms          0.144709ms          -99.96              
+DUAL4               Clarabel            Solved              1.52992ms           1.52992ms           1.37167ms           0.74609086          
+CVXQP2_S            Clarabel            Solved              0.576375ms          0.629541ms          1.11262ms           8120.9405           
+LASER               Hipparchus          Solved              7193.85ms           7193.85ms           1816.57ms           2409601.3           
+TAME                Clarabel            Solved              0.027ms             0.043667ms          0.216292ms          0.0                 
+HS35MOD             Clarabel            Solved              0.043292ms          0.075166ms          0.167667ms          0.25                
+AUG3DC              HiGHS               Stable              3498.52ms           3464.39ms           89.0364ms           771.26244           
+DUAL4               ojAlgo-QP           Solved              1.15446ms           1.20683ms           1.92804ms           0.74609084          
+TAME                ojAlgo-QP           Solved              0.023167ms          0.035291ms          0.098667ms          0.0                 
+HS35MOD             ojAlgo-QP           Solved              0.014292ms          0.030834ms          0.235625ms          0.25                
+MOSARQP2            ojAlgo-QP           Solved              18.2052ms           18.3057ms           7.94429ms           -1597.4821          
+HS21                Clarabel            Solved              0.036208ms          0.052083ms          0.109334ms          -99.96              
+KSIP                ojAlgo-QP           Stable              37.6976ms           38.5767ms           4.33187ms           0.57579794          
+CVXQP2_S            HiGHS               Solved              0.668ms             0.668ms             0.340417ms          8120.9405           
+HS52                Hipparchus          Solved              0.006875ms          0.014958ms          0.051959ms          5.3266476           
+QPCBLEND            Hipparchus          Stable              2.59821ms           2.59821ms           0.402209ms          -0.0078425431       
+STCQP1              Hipparchus          Stable              122237.0ms          122237.0ms          6690.31ms           155143.55           
+HS76                Hipparchus          Solved              0.009167ms          0.012708ms          0.038625ms          -4.6818182          
+YAO                 ojAlgo-QP           Stable              4082.77ms           4082.77ms           149.464ms           197.70426           
+CONT-050            Clarabel            Stable              44.2877ms           44.6082ms           7.72479ms           -4.5638509          
+CVXQP2_S            ojAlgo-QP           Solved              0.392084ms          0.393625ms          0.628208ms          8120.9405           
+QPCBOEI1            HiGHS               Stable              18.3575ms           18.3575ms           2.57292ms           1.1503914E7         
+VALUES              HiGHS               Solved              1.805ms             1.815ms             1.23746ms           -1.3966211          
+CONT-050            ojAlgo-QP           Stable              519.3ms             519.3ms             85.1683ms           -4.5638509          
+CVXQP1_M            ojAlgo-QP           Solved              34.942ms            34.942ms            8.22308ms           1087511.6           
+HUES-MOD            ojAlgo-QP           Stable              97.1445ms           97.1445ms           2.44838ms           3.4824464E7         
+DUALC8              Hipparchus          Solved              0.022916ms          0.029792ms          0.307209ms          18309.359           
+CONT-050            HiGHS               Stable              654.869ms           649.356ms           10.3898ms           -4.5638509          
+CVXQP1_M            Clarabel            Stable              37.4796ms           37.4796ms           2.83292ms           1087511.6           
+YAO                 HiGHS               Stable              53.2925ms           53.2925ms           2.86175ms           197.70426           
+VALUES              ojAlgo-QP           Stable              9.81533ms           9.91975ms           0.363874ms          -1.3966211          
+AUG3DCQP            HiGHS               Stable              13088.0ms           12593.4ms           619.466ms           993.36215           
+TAME                Hipparchus          Solved              0.006208ms          0.013042ms          0.074126ms          0.0                 
+HS53                Hipparchus          Solved              0.010791ms          0.019459ms          0.123501ms          4.0930233           
+HS268               HiGHS               Solved              0.117459ms          0.133334ms          0.101291ms          2.8558188E-6        
+CVXQP2_L            HiGHS               Stable              19186.2ms           18649.5ms           945.726ms           8.1842458E7         
+TAME                HiGHS               Solved              0.093709ms          0.106708ms          0.362374ms          3.0814879E-33       
+QPCBLEND            Clarabel            Solved              0.689875ms          0.761833ms          0.966584ms          -0.0078425428       
+QPTEST              ojAlgo-QP           Solved              0.012334ms          0.021833ms          0.167624ms          4.371875            
+QPCBOEI2            Hipparchus          Stable              9.92854ms           9.92854ms           1.81221ms           8171962.2           
+HS53                HiGHS               Solved              0.112083ms          0.115041ms          0.535959ms          4.0930233           
+QPCBLEND            ojAlgo-QP           Solved              3.97592ms           4.43929ms           4.51512ms           -0.0078425431       
+HS35                Clarabel            Solved              0.03175ms           0.042958ms          0.16525ms           0.11111111          
+DUAL2               Clarabel            Solved              2.44221ms           2.68542ms           2.9235ms            0.03373368          
+QPCBOEI2            HiGHS               Solved              2.79271ms           2.96142ms           1.01517ms           8171962.2           
+CVXQP1_L            ojAlgo-QP           Stable              35857.4ms           35857.4ms           888.438ms           1.087048E8          
+DUAL2               ojAlgo-QP           Stable              1.39329ms           1.50679ms           0.177375ms          0.033733676         
+QPTEST              Clarabel            Solved              0.030708ms          0.047625ms          0.133459ms          4.371875            
+DUALC5              Hipparchus          Solved              0.016959ms          0.021ms             0.225249ms          427.23233           
+HS268               Hipparchus          Solved              0.007583ms          0.011333ms          0.088667ms          1.2732926E-11       
+DUALC5              HiGHS               Solved              0.13325ms           0.143709ms          0.1145ms            427.23233           
+HS35                ojAlgo-QP           Solved              0.011ms             0.025458ms          0.07875ms           0.11111111          
+CVXQP1_L            Clarabel            Stable              10812.7ms           10812.7ms           224.012ms           1.087048E8          
+HS51                Clarabel            Solved              0.020125ms          0.035125ms          0.106625ms          -1.7763568E-15      
+MOSARQP2            Hipparchus          Stable              1071.88ms           1071.72ms           111.211ms           -1597.4821          
+HS51                ojAlgo-QP           Solved              0.030208ms          0.043375ms          0.086792ms          0.0                 
+KSIP                Hipparchus          Solved              0.692583ms          0.692583ms          2.848ms             0.57579794          
+S268                HiGHS               Solved              0.137625ms          0.137625ms          0.100542ms          2.8558188E-6        
+CVXQP2_M            Hipparchus          Stable              4097.81ms           4097.81ms           32.5018ms           820155.43           
+DUALC2              ojAlgo-QP           Solved              0.058ms             0.08425ms           0.200708ms          3551.3077           
+MOSARQP1            Clarabel            Stable              9.63017ms           9.63017ms           1.07808ms           -952.87544          
+CVXQP2_M            HiGHS               Stable              24.9078ms           24.9078ms           1.93425ms           820155.43           
+DUAL4               HiGHS               Solved              1.04763ms           1.22433ms           0.403041ms          0.74609084          
+AUG3DC              ojAlgo-QP           Stable              23.4762ms           23.6122ms           1.35542ms           771.26244           
+HS118               HiGHS               Solved              0.125375ms          0.159542ms          0.09375ms           664.82045           
+DUALC2              Clarabel            Solved              0.077541ms          0.083083ms          0.085542ms          3551.3077           
+S268                Hipparchus          Solved              0.006416ms          0.011875ms          0.05025ms           1.2732926E-11       
+AUG3DC              Clarabel            Solved              3.28142ms           3.28142ms           0.836292ms          771.26244           
+CVXQP3_M            ojAlgo-QP           Stable              575.544ms           575.544ms           2.32279ms           1362828.7           
+CVXQP1_S            Clarabel            Solved              0.60875ms           0.674459ms          0.244833ms          11590.718           
+CVXQP3_M            Clarabel            Stable              54.2725ms           54.2725ms           6.10438ms           1362828.7           
+DUAL3               Clarabel            Solved              3.21917ms           3.25283ms           1.68825ms           0.1357559           
+DUAL3               ojAlgo-QP           Solved              1.90458ms           2.00438ms           1.667ms             0.13575584          
+MOSARQP1            Hipparchus          Stable              30247.7ms           30247.7ms           2797.55ms           -952.87544          
+HS118               Clarabel            Solved              0.114916ms          0.125ms             0.205084ms          664.82045           
+HUESTIS             ojAlgo-QP           Stable              99.613ms            99.613ms            3.66375ms           3.4824464E11        
+MOSARQP1            ojAlgo-QP           Solved              46.6967ms           46.6967ms           11.2075ms           -952.87544          
+HS118               Hipparchus          Solved              0.052208ms          0.061292ms          0.815917ms          664.82045           
+HS118               ojAlgo-QP           Solved              0.117125ms          0.173833ms          1.59475ms           664.82045           
+HS35                HiGHS               Solved              0.106625ms          0.106625ms          0.389084ms          0.11111111          
+CONT-050            Hipparchus          Stable              58410.0ms           58339.7ms           261.611ms           -4.5638509          
+AUG3DC              Hipparchus          Stable              96193.4ms           96245.6ms           1000.6ms            771.26244           
+QPTEST              HiGHS               Solved              0.093042ms          0.102542ms          0.178666ms          4.371875            
+DUAL3               HiGHS               Solved              2.39571ms           2.95279ms           1.11721ms           0.13575584          
+CVXQP1_M            Hipparchus          Stable              5052.85ms           5052.85ms           274.596ms           1087511.6           
+DUALC1              ojAlgo-QP           Solved              0.059458ms          0.103292ms          0.288834ms          6155.2508           
+QPCSTAIR            Hipparchus          Stable              273.128ms           275.075ms           2.00887ms           6204387.5           
+DUALC1              Clarabel            Solved              0.105042ms          0.107667ms          0.256458ms          6155.2509           
+CVXQP1_S            ojAlgo-QP           Solved              0.498125ms          0.50075ms           2.12042ms           11590.718           
+HS51                HiGHS               Solved              0.10125ms           0.109791ms          0.089417ms          8.8817842E-16       
+STCQP1              Clarabel            Solved              41.1525ms           41.7163ms           10.0248ms           155143.55           
+CVXQP3_L            ojAlgo-QP           Stable              58183.9ms           58183.9ms           556.624ms           1.157111E8          
+HS53                ojAlgo-QP           Solved              0.020458ms          0.034834ms          0.138584ms          4.0930233           
+CVXQP3_L            Clarabel            Stable              11059.6ms           11077.7ms           55.8044ms           1.157111E8          
+HS268               Clarabel            Solved              0.050708ms          0.059041ms          0.093584ms          1.0828098E-6        
+STCQP1              ojAlgo-QP           Solved              7.42008ms           7.42008ms           5.79729ms           155143.55           
+DUAL4               Hipparchus          Stable              0.870292ms          0.9595ms            0.095875ms          0.74609084          
+QPCBLEND            HiGHS               Solved              0.982375ms          0.99325ms           0.347583ms          -0.0078425431       
+HS268               ojAlgo-QP           Solved              0.024458ms          0.037875ms          0.12325ms           -1.8189894E-12      
+CVXQP3_S            HiGHS               Solved              0.760333ms          0.810875ms          0.198751ms          11943.432           
+HS53                Clarabel            Solved              0.038084ms          0.051791ms          0.086666ms          4.0930233           
+GENHS28             ojAlgo-QP           Solved              0.049542ms          0.067417ms          0.102874ms          0.92717369          
+GENHS28             Clarabel            Solved              0.028083ms          0.031625ms          0.068917ms          0.92717369          
+POWELL20            Clarabel            Stable              79.1653ms           79.1653ms           4.24671ms           5.2089583E10        
+DUAL2               HiGHS               Stable              2.13096ms           2.13096ms           0.412833ms          0.033733676         
+POWELL20            ojAlgo-QP           Stable              333.154ms           333.154ms           4.50983ms           5.2089583E10        
+HS35MOD             Hipparchus          Solved              0.006458ms          0.010125ms          0.036167ms          0.25                
+DUALC8              Clarabel            Solved              0.0905ms            0.098667ms          0.048083ms          18309.36            
+CVXQP2_S            Hipparchus          Stable              4.05337ms           4.06971ms           0.3495ms            8120.9405           
+QPCBOEI1            Hipparchus          Stable              158.704ms           158.704ms           1.45725ms           1.1503914E7         
+HS76                HiGHS               Solved              0.114709ms          0.120875ms          0.052249ms          -4.6818182          
+AUG3DCQP            Hipparchus          Stable              120439.0ms          120439.0ms          3418.86ms           993.36215           
+HS52                HiGHS               Solved              0.10875ms           0.11475ms           0.049917ms          5.3266476           
+STCQP2              Clarabel            Stable              42.8395ms           45.4686ms           3.35021ms           22327.313           
+DUAL1               Clarabel            Stable              1.96383ms           2.371ms             0.469583ms          0.035012988         
+HS76                ojAlgo-QP           Solved              0.022583ms          0.048208ms          0.107167ms          -4.6818182          
+POWELL20            HiGHS               Stable              527.348ms           532.255ms           5.51229ms           5.2089583E10        
+DUALC8              HiGHS               Solved              0.186334ms          0.210167ms          0.091208ms          18309.359           
+HS52                ojAlgo-QP           Solved              0.028125ms          0.030459ms          0.066417ms          5.3266476           
+CVXQP3_S            Clarabel            Stable              0.925167ms          0.925167ms          0.086958ms          11943.432           
+STCQP2              ojAlgo-QP           Stable              8.84838ms           8.89692ms           0.549458ms          22327.313           
+YAO                 Hipparchus          Stable              22877.7ms           23593.5ms           870.751ms           197.70426           
+DUAL1               ojAlgo-QP           Stable              1.18817ms           1.18817ms           0.165417ms          0.035012966         
+STCQP2              HiGHS               Stable              9744.53ms           9744.53ms           128.162ms           22327.313           
+DUALC8              ojAlgo-QP           Solved              0.0675ms            0.091583ms          0.190125ms          18309.359           
+HS52                Clarabel            Solved              0.020542ms          0.030167ms          0.055291ms          5.3266476           
+HS76                Clarabel            Solved              0.037125ms          0.05475ms           0.032291ms          -4.6818182          
+VALUES              Hipparchus          Stable              39.6412ms           39.6412ms           1.67642ms           -1.3966211          
+
+Iteration 4 with 109 model/solver pairs remaining 2026-12-13T16:55:56.952526Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+CVXQP1_S            HiGHS               Stable              1.01833ms           0.976292ms          0.1105ms            11590.718           
+DUAL1               HiGHS               Stable              1.61467ms           1.56725ms           0.097042ms          0.035012966         
+HS21                Hipparchus          Solved              0.005042ms          0.011084ms          0.020333ms          -99.96              
+LASER               ojAlgo-QP           Stable              3.31742ms           3.31742ms           0.256375ms          2409601.3           
+HS21                HiGHS               Stable              0.106583ms          0.106583ms          0.019416ms          -99.96              
+LASER               Clarabel            Stable              5.80667ms           5.75667ms           0.082374ms          2409601.3           
+CVXQP3_S            ojAlgo-QP           Stable              0.484666ms          0.466333ms          0.058166ms          11943.432           
+QPCSTAIR            Clarabel            Stable              8.84833ms           8.70483ms           0.205375ms          6204387.5           
+CVXQP2_M            ojAlgo-QP           Stable              16.7608ms           16.7608ms           0.150375ms          820155.43           
+DUALC1              Hipparchus          Solved              0.026583ms          0.034625ms          0.039459ms          6155.2508           
+S268                Clarabel            Solved              0.051417ms          0.059166ms          0.03725ms           1.0828098E-6        
+DUALC1              HiGHS               Stable              0.167334ms          0.177333ms          0.023416ms          6155.2508           
+GENHS28             Hipparchus          Solved              0.013958ms          0.015208ms          0.02ms              0.92717369          
+DUAL2               Hipparchus          Solved              1.11992ms           1.35567ms           0.383333ms          0.033733676         
+HS35MOD             HiGHS               Solved              0.095833ms          0.103958ms          0.0585ms            0.25                
+QPCBOEI2            Clarabel            Stable              2.47667ms           2.50058ms           0.163833ms          8171962.2           
+GENHS28             HiGHS               Solved              0.113583ms          0.116666ms          0.039917ms          0.92717369          
+S268                ojAlgo-QP           Solved              0.019166ms          0.042958ms          0.050125ms          -1.8189894E-12      
+DUALC2              HiGHS               Solved              0.133292ms          0.133292ms          0.035083ms          3551.3077           
+DUALC2              Hipparchus          Solved              0.023459ms          0.0355ms            0.040332ms          3551.3077           
+DUAL3               Hipparchus          Stable              2.09233ms           2.25704ms           0.184041ms          0.13575584          
+DUALC5              Clarabel            Solved              0.057041ms          0.060417ms          0.026875ms          427.23233           
+HS51                Hipparchus          Solved              0.0055ms            0.008ms             0.009292ms          -8.8817842E-16      
+VALUES              Clarabel            Stable              2.07517ms           2.33471ms           0.337459ms          -1.3966211          
+DUALC5              ojAlgo-QP           Solved              0.0325ms            0.069459ms          0.073709ms          427.23233           
+KSIP                Clarabel            Stable              8.74179ms           9.34829ms           0.947083ms          0.57579794          
+HS35                Hipparchus          Solved              0.004791ms          0.0075ms            0.009334ms          0.11111111          
+MOSARQP2            Clarabel            Stable              5.98467ms           6.17621ms           0.362083ms          -1597.4821          
+QPTEST              Hipparchus          Solved              0.005667ms          0.007208ms          0.008583ms          4.371875            
+QPCBOEI1            Clarabel            Stable              6.317ms             6.44646ms           0.172833ms          1.1503914E7         
+CVXQP3_S            Hipparchus          Solved              6.45708ms           6.60008ms           2.67558ms           11943.432           
+HS21                ojAlgo-QP           Solved              0.0095ms            0.012458ms          0.019583ms          -99.96              
+DUAL4               Clarabel            Stable              1.52471ms           1.52471ms           0.0165ms            0.74609086          
+CVXQP2_S            Clarabel            Stable              0.607292ms          0.607292ms          0.053166ms          8120.9405           
+LASER               Hipparchus          Stable              7061.41ms           7193.85ms           247.546ms           2409601.3           
+TAME                Clarabel            Solved              0.027958ms          0.027958ms          0.016667ms          0.0                 
+HS35MOD             Clarabel            Solved              0.039583ms          0.043292ms          0.035583ms          0.25                
+DUAL4               ojAlgo-QP           Stable              1.20029ms           1.20029ms           0.052375ms          0.74609084          
+TAME                ojAlgo-QP           Solved              0.011375ms          0.023167ms          0.023916ms          0.0                 
+HS35MOD             ojAlgo-QP           Solved              0.010583ms          0.014292ms          0.020251ms          0.25                
+MOSARQP2            ojAlgo-QP           Stable              17.9853ms           18.2052ms           0.320375ms          -1597.4821          
+HS21                Clarabel            Solved              0.03125ms           0.036208ms          0.020833ms          -99.96              
+CVXQP2_S            HiGHS               Solved              0.489542ms          0.53225ms           0.178458ms          8120.9405           
+HS52                Hipparchus          Solved              0.006333ms          0.006875ms          0.008625ms          5.3266476           
+HS76                Hipparchus          Solved              0.006042ms          0.009167ms          0.006666ms          -4.6818182          
+CVXQP2_S            ojAlgo-QP           Stable              0.381917ms          0.392084ms          0.011708ms          8120.9405           
+VALUES              HiGHS               Stable              1.73558ms           1.805ms             0.079417ms          -1.3966211          
+CVXQP1_M            ojAlgo-QP           Stable              34.5291ms           34.6609ms           0.412875ms          1087511.6           
+DUALC8              Hipparchus          Solved              0.026208ms          0.026208ms          0.006876ms          18309.359           
+TAME                Hipparchus          Solved              0.006042ms          0.006208ms          0.007ms             0.0                 
+HS53                Hipparchus          Solved              0.010333ms          0.010791ms          0.009126ms          4.0930233           
+HS268               HiGHS               Stable              0.119709ms          0.119709ms          0.015875ms          2.8558188E-6        
+TAME                HiGHS               Stable              0.090417ms          0.093709ms          0.016291ms          3.0814879E-33       
+QPCBLEND            Clarabel            Stable              0.690333ms          0.690333ms          0.071958ms          -0.0078425428       
+QPTEST              ojAlgo-QP           Solved              0.008417ms          0.012334ms          0.013416ms          4.371875            
+HS53                HiGHS               Stable              0.104917ms          0.112083ms          0.010124ms          4.0930233           
+QPCBLEND            ojAlgo-QP           Stable              3.81158ms           3.97592ms           0.627708ms          -0.0078425431       
+HS35                Clarabel            Solved              0.030042ms          0.03175ms           0.012916ms          0.11111111          
+DUAL2               Clarabel            Stable              2.63346ms           2.63346ms           0.243208ms          0.03373368          
+QPCBOEI2            HiGHS               Stable              2.88946ms           2.88946ms           0.168709ms          8171962.2           
+QPTEST              Clarabel            Solved              0.033875ms          0.033875ms          0.016917ms          4.371875            
+DUALC5              Hipparchus          Solved              0.015875ms          0.016959ms          0.005125ms          427.23233           
+HS268               Hipparchus          Solved              0.006708ms          0.007583ms          0.004625ms          1.2732926E-11       
+DUALC5              HiGHS               Stable              0.12975ms           0.13325ms           0.013959ms          427.23233           
+HS35                ojAlgo-QP           Solved              0.008167ms          0.011ms             0.017291ms          0.11111111          
+HS51                Clarabel            Solved              0.021292ms          0.021292ms          0.015ms             -1.7763568E-15      
+HS51                ojAlgo-QP           Solved              0.018875ms          0.030208ms          0.0245ms            0.0                 
+KSIP                Hipparchus          Stable              0.649375ms          0.682125ms          0.043208ms          0.57579794          
+S268                HiGHS               Stable              0.115542ms          0.119791ms          0.022083ms          2.8558188E-6        
+DUALC2              ojAlgo-QP           Solved              0.039834ms          0.058ms             0.044416ms          3551.3077           
+DUAL4               HiGHS               Stable              1.09979ms           1.09979ms           0.176708ms          0.74609084          
+HS118               HiGHS               Solved              0.13925ms           0.13925ms           0.034167ms          664.82045           
+DUALC2              Clarabel            Stable              0.06975ms           0.077541ms          0.013333ms          3551.3077           
+S268                Hipparchus          Solved              0.006709ms          0.006709ms          0.005459ms          1.2732926E-11       
+AUG3DC              Clarabel            Stable              3.20992ms           3.25579ms           0.071499ms          771.26244           
+CVXQP1_S            Clarabel            Stable              0.642667ms          0.642667ms          0.065709ms          11590.718           
+DUAL3               Clarabel            Stable              3.09242ms           3.21917ms           0.160417ms          0.1357559           
+DUAL3               ojAlgo-QP           Stable              1.89292ms           1.90458ms           0.111458ms          0.13575584          
+HS118               Clarabel            Stable              0.109459ms          0.114916ms          0.015541ms          664.82045           
+MOSARQP1            ojAlgo-QP           Stable              46.3892ms           46.5296ms           0.3075ms            -952.87544          
+HS118               Hipparchus          Stable              0.054291ms          0.054291ms          0.009084ms          664.82045           
+HS118               ojAlgo-QP           Solved              0.109917ms          0.117125ms          0.063916ms          664.82045           
+HS35                HiGHS               Stable              0.098ms             0.104666ms          0.008625ms          0.11111111          
+QPTEST              HiGHS               Stable              0.084125ms          0.093042ms          0.018417ms          4.371875            
+DUAL3               HiGHS               Solved              2.51587ms           2.51587ms           0.557084ms          0.13575584          
+DUALC1              ojAlgo-QP           Solved              0.047416ms          0.059458ms          0.055876ms          6155.2508           
+DUALC1              Clarabel            Stable              0.099417ms          0.105042ms          0.00825ms           6155.2509           
+CVXQP1_S            ojAlgo-QP           Stable              0.450292ms          0.498125ms          0.050458ms          11590.718           
+HS51                HiGHS               Stable              0.095916ms          0.10125ms           0.013875ms          8.8817842E-16       
+STCQP1              Clarabel            Stable              40.9061ms           41.1525ms           0.810167ms          155143.55           
+HS53                ojAlgo-QP           Solved              0.014667ms          0.020458ms          0.020167ms          4.0930233           
+HS268               Clarabel            Stable              0.052125ms          0.052125ms          0.008333ms          1.0828098E-6        
+STCQP1              ojAlgo-QP           Stable              7.14117ms           7.19292ms           0.278916ms          155143.55           
+QPCBLEND            HiGHS               Stable              1.04117ms           0.99325ms           0.058791ms          -0.0078425431       
+HS268               ojAlgo-QP           Solved              0.018458ms          0.024458ms          0.019417ms          -1.8189894E-12      
+CVXQP3_S            HiGHS               Stable              0.743875ms          0.760333ms          0.067ms             11943.432           
+HS53                Clarabel            Solved              0.038708ms          0.038708ms          0.013707ms          4.0930233           
+GENHS28             ojAlgo-QP           Solved              0.045458ms          0.049542ms          0.021959ms          0.92717369          
+GENHS28             Clarabel            Solved              0.025292ms          0.028083ms          0.006333ms          0.92717369          
+HS35MOD             Hipparchus          Solved              0.006875ms          0.006875ms          0.003667ms          0.25                
+DUALC8              Clarabel            Stable              0.08175ms           0.0905ms            0.016917ms          18309.36            
+HS76                HiGHS               Stable              0.102292ms          0.114709ms          0.018583ms          -4.6818182          
+HS52                HiGHS               Stable              0.09675ms           0.10875ms           0.018ms             5.3266476           
+HS76                ojAlgo-QP           Solved              0.015959ms          0.022583ms          0.032249ms          -4.6818182          
+DUALC8              HiGHS               Stable              0.185709ms          0.186334ms          0.024458ms          18309.359           
+HS52                ojAlgo-QP           Solved              0.017416ms          0.028125ms          0.013043ms          5.3266476           
+DUALC8              ojAlgo-QP           Solved              0.048ms             0.0675ms            0.043583ms          18309.359           
+HS52                Clarabel            Solved              0.022041ms          0.022041ms          0.009625ms          5.3266476           
+HS76                Clarabel            Solved              0.034583ms          0.037125ms          0.020167ms          -4.6818182          
+
+Iteration 5 with 53 model/solver pairs remaining 2026-12-13T16:56:19.080441Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS21                Hipparchus          Solved              0.005875ms          0.005875ms          0.006042ms          -99.96              
+DUALC1              Hipparchus          Solved              0.027375ms          0.027375ms          0.008042ms          6155.2508           
+S268                Clarabel            Stable              0.052833ms          0.052833ms          0.007749ms          1.0828098E-6        
+GENHS28             Hipparchus          Stable              0.014333ms          0.014333ms          0.00125ms           0.92717369          
+DUAL2               Hipparchus          Solved              1.10121ms           1.11992ms           0.254458ms          0.033733676         
+HS35MOD             HiGHS               Stable              0.085584ms          0.095833ms          0.018374ms          0.25                
+GENHS28             HiGHS               Stable              0.105417ms          0.113583ms          0.011249ms          0.92717369          
+S268                ojAlgo-QP           Solved              0.017042ms          0.019166ms          0.025916ms          -1.8189894E-12      
+DUALC2              HiGHS               Stable              0.132625ms          0.132625ms          0.001292ms          3551.3077           
+DUALC2              Hipparchus          Solved              0.024875ms          0.024875ms          0.012041ms          3551.3077           
+DUALC5              Clarabel            Stable              0.058417ms          0.058417ms          0.003376ms          427.23233           
+HS51                Hipparchus          Solved              0.006875ms          0.006875ms          0.0025ms            -8.8817842E-16      
+DUALC5              ojAlgo-QP           Solved              0.036875ms          0.036875ms          0.036959ms          427.23233           
+HS35                Hipparchus          Solved              0.004666ms          0.004791ms          0.002834ms          0.11111111          
+QPTEST              Hipparchus          Solved              0.005666ms          0.005667ms          0.001542ms          4.371875            
+CVXQP3_S            Hipparchus          Stable              6.46692ms           6.46692ms           0.142999ms          11943.432           
+HS21                ojAlgo-QP           Solved              0.007667ms          0.0095ms            0.004791ms          -99.96              
+TAME                Clarabel            Stable              0.026333ms          0.027ms             0.001625ms          0.0                 
+HS35MOD             Clarabel            Stable              0.036667ms          0.039583ms          0.006625ms          0.25                
+TAME                ojAlgo-QP           Solved              0.010875ms          0.011375ms          0.012292ms          0.0                 
+HS35MOD             ojAlgo-QP           Solved              0.008791ms          0.010583ms          0.005501ms          0.25                
+HS21                Clarabel            Stable              0.034125ms          0.034125ms          0.004958ms          -99.96              
+CVXQP2_S            HiGHS               Solved              0.499875ms          0.499875ms          0.178458ms          8120.9405           
+HS52                Hipparchus          Stable              0.005833ms          0.006333ms          0.001042ms          5.3266476           
+HS76                Hipparchus          Solved              0.006125ms          0.006125ms          0.003125ms          -4.6818182          
+DUALC8              Hipparchus          Solved              0.021ms             0.022916ms          0.005208ms          18309.359           
+TAME                Hipparchus          Stable              0.006ms             0.006042ms          2.08E-4ms           0.0                 
+HS53                Hipparchus          Stable              0.01ms              0.010333ms          7.91E-4ms           4.0930233           
+QPTEST              ojAlgo-QP           Solved              0.008ms             0.008417ms          0.004334ms          4.371875            
+HS35                Clarabel            Stable              0.031041ms          0.031041ms          0.001708ms          0.11111111          
+QPTEST              Clarabel            Stable              0.032375ms          0.032375ms          0.003167ms          4.371875            
+DUALC5              Hipparchus          Stable              0.0165ms            0.0165ms            0.001084ms          427.23233           
+HS268               Hipparchus          Stable              0.006458ms          0.006708ms          0.001125ms          1.2732926E-11       
+HS35                ojAlgo-QP           Solved              0.007416ms          0.008167ms          0.003584ms          0.11111111          
+HS51                Clarabel            Stable              0.019458ms          0.020125ms          0.001834ms          -1.7763568E-15      
+HS51                ojAlgo-QP           Solved              0.01725ms           0.018875ms          0.012958ms          0.0                 
+DUALC2              ojAlgo-QP           Solved              0.038417ms          0.039834ms          0.019583ms          3551.3077           
+HS118               HiGHS               Stable              0.127125ms          0.127125ms          0.013875ms          664.82045           
+S268                Hipparchus          Stable              0.00675ms           0.006709ms          3.34E-4ms           1.2732926E-11       
+HS118               ojAlgo-QP           Stable              0.109458ms          0.109917ms          0.007667ms          664.82045           
+DUAL3               HiGHS               Stable              2.75ms              2.51587ms           0.354292ms          0.13575584          
+DUALC1              ojAlgo-QP           Solved              0.052583ms          0.052583ms          0.012042ms          6155.2508           
+HS53                ojAlgo-QP           Solved              0.013625ms          0.014667ms          0.006833ms          4.0930233           
+HS268               ojAlgo-QP           Solved              0.017167ms          0.018458ms          0.007291ms          -1.8189894E-12      
+HS53                Clarabel            Stable              0.038375ms          0.038375ms          6.24E-4ms           4.0930233           
+GENHS28             ojAlgo-QP           Stable              0.042875ms          0.045458ms          0.006667ms          0.92717369          
+GENHS28             Clarabel            Stable              0.026ms             0.026ms             0.002791ms          0.92717369          
+HS35MOD             Hipparchus          Stable              0.0065ms            0.0065ms            4.17E-4ms           0.25                
+HS76                ojAlgo-QP           Solved              0.017208ms          0.017208ms          0.006624ms          -4.6818182          
+HS52                ojAlgo-QP           Solved              0.01575ms           0.017416ms          0.012375ms          5.3266476           
+DUALC8              ojAlgo-QP           Solved              0.045792ms          0.048ms             0.021708ms          18309.359           
+HS52                Clarabel            Stable              0.020708ms          0.020708ms          0.001499ms          5.3266476           
+HS76                Clarabel            Stable              0.032042ms          0.034583ms          0.005083ms          -4.6818182          
+
+Iteration 6 with 25 model/solver pairs remaining 2026-12-13T16:56:19.143671Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS21                Hipparchus          Stable              0.00525ms           0.00525ms           8.33E-4ms           -99.96              
+DUALC1              Hipparchus          Stable              0.027084ms          0.027084ms          7.92E-4ms           6155.2508           
+DUAL2               Hipparchus          Stable              1.12262ms           1.11992ms           0.021417ms          0.033733676         
+S268                ojAlgo-QP           Stable              0.017791ms          0.017791ms          0.002124ms          -1.8189894E-12      
+DUALC2              Hipparchus          Stable              0.024709ms          0.024709ms          0.001416ms          3551.3077           
+HS51                Hipparchus          Solved              0.005625ms          0.005625ms          0.001375ms          -8.8817842E-16      
+DUALC5              ojAlgo-QP           Stable              0.036375ms          0.036375ms          0.004375ms          427.23233           
+HS35                Hipparchus          Stable              0.005042ms          0.004791ms          3.76E-4ms           0.11111111          
+QPTEST              Hipparchus          Stable              0.00625ms           0.005667ms          5.84E-4ms           4.371875            
+HS21                ojAlgo-QP           Solved              0.00725ms           0.007667ms          0.00225ms           -99.96              
+TAME                ojAlgo-QP           Stable              0.009375ms          0.010875ms          0.002ms             0.0                 
+HS35MOD             ojAlgo-QP           Solved              0.007791ms          0.008791ms          0.002792ms          0.25                
+CVXQP2_S            HiGHS               Stable              0.56825ms           0.499875ms          0.078708ms          8120.9405           
+HS76                Hipparchus          Stable              0.006833ms          0.006125ms          7.91E-4ms           -4.6818182          
+DUALC8              Hipparchus          Solved              0.019958ms          0.021ms             0.00625ms           18309.359           
+QPTEST              ojAlgo-QP           Stable              0.007041ms          0.008ms             0.001376ms          4.371875            
+HS35                ojAlgo-QP           Stable              0.007041ms          0.007416ms          0.001126ms          0.11111111          
+HS51                ojAlgo-QP           Solved              0.024167ms          0.018875ms          0.006917ms          0.0                 
+DUALC2              ojAlgo-QP           Stable              0.035791ms          0.038417ms          0.004043ms          3551.3077           
+DUALC1              ojAlgo-QP           Stable              0.048459ms          0.048459ms          0.005167ms          6155.2508           
+HS53                ojAlgo-QP           Stable              0.012375ms          0.013625ms          0.002292ms          4.0930233           
+HS268               ojAlgo-QP           Solved              0.01425ms           0.017167ms          0.004208ms          -1.8189894E-12      
+HS76                ojAlgo-QP           Stable              0.015709ms          0.015959ms          0.001499ms          -4.6818182          
+HS52                ojAlgo-QP           Stable              0.01625ms           0.01625ms           0.001666ms          5.3266476           
+DUALC8              ojAlgo-QP           Stable              0.043792ms          0.045792ms          0.004208ms          18309.359           
+
+Iteration 7 with 6 model/solver pairs remaining 2026-12-13T16:56:19.163553Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS51                Hipparchus          Solved              0.00575ms           0.00575ms           0.00125ms           -8.8817842E-16      
+HS21                ojAlgo-QP           Stable              0.006375ms          0.00725ms           0.001292ms          -99.96              
+HS35MOD             ojAlgo-QP           Stable              0.007458ms          0.007791ms          0.001333ms          0.25                
+DUALC8              Hipparchus          Stable              0.021167ms          0.021ms             0.001209ms          18309.359           
+HS51                ojAlgo-QP           Solved              0.016416ms          0.01725ms           0.007751ms          0.0                 
+HS268               ojAlgo-QP           Solved              0.013167ms          0.01425ms           0.004ms             -1.8189894E-12      
+
+Iteration 8 with 3 model/solver pairs remaining 2026-12-13T16:56:19.166766Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS51                Hipparchus          Stable              0.005584ms          0.005625ms          1.66E-4ms           -8.8817842E-16      
+HS51                ojAlgo-QP           Solved              0.014417ms          0.016416ms          0.00975ms           0.0                 
+HS268               ojAlgo-QP           Stable              0.014084ms          0.014084ms          0.001083ms          -1.8189894E-12      
+
+Iteration 9 with 1 model/solver pairs remaining 2026-12-13T16:56:19.167983Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+HS51                ojAlgo-QP           Stable              0.015042ms          0.015042ms          0.001999ms          0.0                 
+
+Final Results
+Model               Solver              Status              Time                
+================================================================================
+AUG3DC              Clarabel            OPTIMAL             3.25579ms           
+AUG3DC              HiGHS               OPTIMAL             3464.39ms           
+AUG3DC              Hipparchus          OPTIMAL             96245.6ms           
+AUG3DC              ojAlgo-QP           OPTIMAL             23.6122ms           
+AUG3DCQP            Clarabel            OPTIMAL             23.2128ms           
+AUG3DCQP            HiGHS               OPTIMAL             12593.4ms           
+AUG3DCQP            Hipparchus          OPTIMAL             120439.0ms          
+AUG3DCQP            ojAlgo-QP           OPTIMAL             64.9931ms           
+CONT-050            Clarabel            OPTIMAL             44.6082ms           
+CONT-050            HiGHS               OPTIMAL             649.356ms           
+CONT-050            Hipparchus          OPTIMAL             58339.7ms           
+CONT-050            ojAlgo-QP           OPTIMAL             519.3ms             
+CVXQP1_L            Clarabel            OPTIMAL             10812.7ms           
+CVXQP1_L            HiGHS               TIMEOUT             
+CVXQP1_L            Hipparchus          TIMEOUT             
+CVXQP1_L            ojAlgo-QP           OPTIMAL             35857.4ms           
+CVXQP1_M            Clarabel            OPTIMAL             37.4796ms           
+CVXQP1_M            HiGHS               OPTIMAL             50.1108ms           
+CVXQP1_M            Hipparchus          OPTIMAL             5052.85ms           
+CVXQP1_M            ojAlgo-QP           OPTIMAL             34.6609ms           
+CVXQP1_S            Clarabel            OPTIMAL             0.642667ms          
+CVXQP1_S            HiGHS               OPTIMAL             0.976292ms          
+CVXQP1_S            Hipparchus          OPTIMAL             4.79167ms           
+CVXQP1_S            ojAlgo-QP           OPTIMAL             0.498125ms          
+CVXQP2_L            Clarabel            OPTIMAL             7835.79ms           
+CVXQP2_L            HiGHS               OPTIMAL             18649.5ms           
+CVXQP2_L            Hipparchus          TIMEOUT             
+CVXQP2_L            ojAlgo-QP           OPTIMAL             10325.8ms           
+CVXQP2_M            Clarabel            OPTIMAL             21.3659ms           
+CVXQP2_M            HiGHS               OPTIMAL             24.9078ms           
+CVXQP2_M            Hipparchus          OPTIMAL             4097.81ms           
+CVXQP2_M            ojAlgo-QP           OPTIMAL             16.7608ms           
+CVXQP2_S            Clarabel            OPTIMAL             0.607292ms          
+CVXQP2_S            HiGHS               OPTIMAL             0.499875ms          
+CVXQP2_S            Hipparchus          OPTIMAL             4.06971ms           
+CVXQP2_S            ojAlgo-QP           OPTIMAL             0.392084ms          
+CVXQP3_L            Clarabel            OPTIMAL             11077.7ms           
+CVXQP3_L            HiGHS               FAILED              
+CVXQP3_L            Hipparchus          TIMEOUT             
+CVXQP3_L            ojAlgo-QP           OPTIMAL             58183.9ms           
+CVXQP3_M            Clarabel            OPTIMAL             54.2725ms           
+CVXQP3_M            HiGHS               OPTIMAL             39.3607ms           
+CVXQP3_M            Hipparchus          OPTIMAL             7396.65ms           
+CVXQP3_M            ojAlgo-QP           OPTIMAL             575.544ms           
+CVXQP3_S            Clarabel            OPTIMAL             0.925167ms          
+CVXQP3_S            HiGHS               OPTIMAL             0.760333ms          
+CVXQP3_S            Hipparchus          OPTIMAL             6.46692ms           
+CVXQP3_S            ojAlgo-QP           OPTIMAL             0.466333ms          
+DUAL1               Clarabel            OPTIMAL             2.371ms             
+DUAL1               HiGHS               OPTIMAL             1.56725ms           
+DUAL1               Hipparchus          OPTIMAL             1.38958ms           
+DUAL1               ojAlgo-QP           OPTIMAL             1.18817ms           
+DUAL2               Clarabel            OPTIMAL             2.63346ms           
+DUAL2               HiGHS               OPTIMAL             2.13096ms           
+DUAL2               Hipparchus          OPTIMAL             1.11992ms           
+DUAL2               ojAlgo-QP           OPTIMAL             1.50679ms           
+DUAL3               Clarabel            OPTIMAL             3.21917ms           
+DUAL3               HiGHS               OPTIMAL             2.51587ms           
+DUAL3               Hipparchus          OPTIMAL             2.25704ms           
+DUAL3               ojAlgo-QP           OPTIMAL             1.90458ms           
+DUAL4               Clarabel            OPTIMAL             1.52471ms           
+DUAL4               HiGHS               OPTIMAL             1.09979ms           
+DUAL4               Hipparchus          OPTIMAL             0.9595ms            
+DUAL4               ojAlgo-QP           OPTIMAL             1.20029ms           
+DUALC1              Clarabel            OPTIMAL             0.105042ms          
+DUALC1              HiGHS               OPTIMAL             0.177333ms          
+DUALC1              Hipparchus          OPTIMAL             0.027084ms          
+DUALC1              ojAlgo-QP           OPTIMAL             0.048459ms          
+DUALC2              Clarabel            OPTIMAL             0.077541ms          
+DUALC2              HiGHS               OPTIMAL             0.132625ms          
+DUALC2              Hipparchus          OPTIMAL             0.024709ms          
+DUALC2              ojAlgo-QP           OPTIMAL             0.038417ms          
+DUALC5              Clarabel            OPTIMAL             0.058417ms          
+DUALC5              HiGHS               OPTIMAL             0.13325ms           
+DUALC5              Hipparchus          OPTIMAL             0.0165ms            
+DUALC5              ojAlgo-QP           OPTIMAL             0.036375ms          
+DUALC8              Clarabel            OPTIMAL             0.0905ms            
+DUALC8              HiGHS               OPTIMAL             0.186334ms          
+DUALC8              Hipparchus          OPTIMAL             0.021ms             
+DUALC8              ojAlgo-QP           OPTIMAL             0.045792ms          
+GENHS28             Clarabel            OPTIMAL             0.026ms             
+GENHS28             HiGHS               OPTIMAL             0.113583ms          
+GENHS28             Hipparchus          OPTIMAL             0.014333ms          
+GENHS28             ojAlgo-QP           OPTIMAL             0.045458ms          
+HS118               Clarabel            OPTIMAL             0.114916ms          
+HS118               HiGHS               OPTIMAL             0.127125ms          
+HS118               Hipparchus          OPTIMAL             0.054291ms          
+HS118               ojAlgo-QP           OPTIMAL             0.109917ms          
+HS21                Clarabel            OPTIMAL             0.034125ms          
+HS21                HiGHS               OPTIMAL             0.106583ms          
+HS21                Hipparchus          OPTIMAL             0.00525ms           
+HS21                ojAlgo-QP           OPTIMAL             0.00725ms           
+HS268               Clarabel            OPTIMAL             0.052125ms          
+HS268               HiGHS               OPTIMAL             0.119709ms          
+HS268               Hipparchus          OPTIMAL             0.006708ms          
+HS268               ojAlgo-QP           OPTIMAL             0.014084ms          
+HS35                Clarabel            OPTIMAL             0.031041ms          
+HS35                HiGHS               OPTIMAL             0.104666ms          
+HS35                Hipparchus          OPTIMAL             0.004791ms          
+HS35                ojAlgo-QP           OPTIMAL             0.007416ms          
+HS35MOD             Clarabel            OPTIMAL             0.039583ms          
+HS35MOD             HiGHS               OPTIMAL             0.095833ms          
+HS35MOD             Hipparchus          OPTIMAL             0.0065ms            
+HS35MOD             ojAlgo-QP           OPTIMAL             0.007791ms          
+HS51                Clarabel            OPTIMAL             0.020125ms          
+HS51                HiGHS               OPTIMAL             0.10125ms           
+HS51                Hipparchus          OPTIMAL             0.005625ms          
+HS51                ojAlgo-QP           OPTIMAL             0.015042ms          
+HS52                Clarabel            OPTIMAL             0.020708ms          
+HS52                HiGHS               OPTIMAL             0.10875ms           
+HS52                Hipparchus          OPTIMAL             0.006333ms          
+HS52                ojAlgo-QP           OPTIMAL             0.01625ms           
+HS53                Clarabel            OPTIMAL             0.038375ms          
+HS53                HiGHS               OPTIMAL             0.112083ms          
+HS53                Hipparchus          OPTIMAL             0.010333ms          
+HS53                ojAlgo-QP           OPTIMAL             0.013625ms          
+HS76                Clarabel            OPTIMAL             0.034583ms          
+HS76                HiGHS               OPTIMAL             0.114709ms          
+HS76                Hipparchus          OPTIMAL             0.006125ms          
+HS76                ojAlgo-QP           OPTIMAL             0.015959ms          
+HUES-MOD            Clarabel            WRONG               
+HUES-MOD            HiGHS               FAILED              
+HUES-MOD            Hipparchus          TIMEOUT             
+HUES-MOD            ojAlgo-QP           OPTIMAL             97.1445ms           
+HUESTIS             Clarabel            WRONG               
+HUESTIS             HiGHS               FAILED              
+HUESTIS             Hipparchus          TIMEOUT             
+HUESTIS             ojAlgo-QP           OPTIMAL             99.613ms            
+KSIP                Clarabel            OPTIMAL             9.34829ms           
+KSIP                HiGHS               TIMEOUT             
+KSIP                Hipparchus          OPTIMAL             0.682125ms          
+KSIP                ojAlgo-QP           OPTIMAL             38.5767ms           
+LASER               Clarabel            OPTIMAL             5.75667ms           
+LASER               HiGHS               FAILED              
+LASER               Hipparchus          OPTIMAL             7193.85ms           
+LASER               ojAlgo-QP           OPTIMAL             3.31742ms           
+MOSARQP1            Clarabel            OPTIMAL             9.63017ms           
+MOSARQP1            HiGHS               TIMEOUT             
+MOSARQP1            Hipparchus          OPTIMAL             30247.7ms           
+MOSARQP1            ojAlgo-QP           OPTIMAL             46.5296ms           
+MOSARQP2            Clarabel            OPTIMAL             6.17621ms           
+MOSARQP2            HiGHS               FAILED              
+MOSARQP2            Hipparchus          OPTIMAL             1071.72ms           
+MOSARQP2            ojAlgo-QP           OPTIMAL             18.2052ms           
+POWELL20            Clarabel            OPTIMAL             79.1653ms           
+POWELL20            HiGHS               OPTIMAL             532.255ms           
+POWELL20            Hipparchus          TIMEOUT             
+POWELL20            ojAlgo-QP           OPTIMAL             333.154ms           
+QPCBLEND            Clarabel            OPTIMAL             0.690333ms          
+QPCBLEND            HiGHS               OPTIMAL             0.99325ms           
+QPCBLEND            Hipparchus          OPTIMAL             2.59821ms           
+QPCBLEND            ojAlgo-QP           OPTIMAL             3.97592ms           
+QPCBOEI1            Clarabel            OPTIMAL             6.44646ms           
+QPCBOEI1            HiGHS               OPTIMAL             18.3575ms           
+QPCBOEI1            Hipparchus          OPTIMAL             158.704ms           
+QPCBOEI1            ojAlgo-QP           OPTIMAL             287.477ms           
+QPCBOEI2            Clarabel            OPTIMAL             2.50058ms           
+QPCBOEI2            HiGHS               OPTIMAL             2.88946ms           
+QPCBOEI2            Hipparchus          OPTIMAL             9.92854ms           
+QPCBOEI2            ojAlgo-QP           OPTIMAL             33.4531ms           
+QPCSTAIR            Clarabel            OPTIMAL             8.70483ms           
+QPCSTAIR            HiGHS               TIMEOUT             
+QPCSTAIR            Hipparchus          OPTIMAL             275.075ms           
+QPCSTAIR            ojAlgo-QP           OPTIMAL             98.8884ms           
+QPTEST              Clarabel            OPTIMAL             0.032375ms          
+QPTEST              HiGHS               OPTIMAL             0.093042ms          
+QPTEST              Hipparchus          OPTIMAL             0.005667ms          
+QPTEST              ojAlgo-QP           OPTIMAL             0.008ms             
+S268                Clarabel            OPTIMAL             0.052833ms          
+S268                HiGHS               OPTIMAL             0.119791ms          
+S268                Hipparchus          OPTIMAL             0.006709ms          
+S268                ojAlgo-QP           OPTIMAL             0.017791ms          
+STCQP1              Clarabel            OPTIMAL             41.1525ms           
+STCQP1              HiGHS               OPTIMAL             17367.5ms           
+STCQP1              Hipparchus          OPTIMAL             122237.0ms          
+STCQP1              ojAlgo-QP           OPTIMAL             7.19292ms           
+STCQP2              Clarabel            OPTIMAL             45.4686ms           
+STCQP2              HiGHS               OPTIMAL             9744.53ms           
+STCQP2              Hipparchus          OPTIMAL             157788.0ms          
+STCQP2              ojAlgo-QP           OPTIMAL             8.89692ms           
+TAME                Clarabel            OPTIMAL             0.027ms             
+TAME                HiGHS               OPTIMAL             0.093709ms          
+TAME                Hipparchus          OPTIMAL             0.006042ms          
+TAME                ojAlgo-QP           OPTIMAL             0.010875ms          
+VALUES              Clarabel            OPTIMAL             2.33471ms           
+VALUES              HiGHS               OPTIMAL             1.805ms             
+VALUES              Hipparchus          OPTIMAL             39.6412ms           
+VALUES              ojAlgo-QP           OPTIMAL             9.91975ms           
+YAO                 Clarabel            WRONG               
+YAO                 HiGHS               OPTIMAL             53.2925ms           
+YAO                 Hipparchus          OPTIMAL             23593.5ms           
+YAO                 ojAlgo-QP           OPTIMAL             4082.77ms           
+
+Models Solved
+Solver              Solved / Total      Share               
+============================================================
+Clarabel            45 / 48             94%                 
+HiGHS               39 / 48             81%                 
+Hipparchus          42 / 48             88%                 
+ojAlgo-QP           48 / 48             100%                

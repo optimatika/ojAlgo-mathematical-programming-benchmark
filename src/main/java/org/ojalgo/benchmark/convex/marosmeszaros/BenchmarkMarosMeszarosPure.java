@@ -27,7 +27,7 @@ import org.ojalgo.benchmark.convex.marosmeszaros.MarosMeszarosModels.ModelInfo;
 import org.ojalgo.benchmark.group.PublishedBenchmark;
 import org.ojalgo.concurrent.Parallelism;
 
-public final class BenchmarkMarosMeszaros extends AbstractMarosMeszaros implements PublishedBenchmark {
+public final class BenchmarkMarosMeszarosPure extends AbstractMarosMeszaros implements PublishedBenchmark {
 
     public static void main(final String[] args) {
 
