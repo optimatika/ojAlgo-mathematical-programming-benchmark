@@ -68,7 +68,7 @@ public record StrategyVariant(String nodes, List<CutType> cuts, int rounds, int 
     private static final List<CutType> DEFAULT_NODE_TYPES = IntegerStrategy.DEFAULT.getCutConfiguration().nodeTypes;
     private static final List<CutType> DEFAULT_ORDER = IntegerStrategy.DEFAULT.getCutConfiguration().rootTypes;
 
-    private static final Map<String, Comparator<NodeKey>> NODES = Map.of("BB", NodeKey.MIN_OBJECTIVE, "DF", NodeKey.DEPTH_FIRST_SEARCH, "BF",
+    private static final Map<String, Comparator<NodeKey>> NODES = Map.of("BB", NodeKey.BEST_BOUND_SEARCH, "DF", NodeKey.DEPTH_FIRST_SEARCH, "BF",
             NodeKey.BREADTH_FIRST_SEARCH, "LD", NodeKey.LARGE_DISPLACEMENT, "SD", NodeKey.SMALL_DISPLACEMENT);
 
     static final String PREFIX = "MIP-";
