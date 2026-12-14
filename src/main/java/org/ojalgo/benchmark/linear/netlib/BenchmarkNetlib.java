@@ -30,7 +30,7 @@ public final class BenchmarkNetlib extends AbstractNetlib implements PublishedBe
 
     public static void main(final String[] args) {
 
-        Configuration configuration = AbstractNetlib.newConfiguration(Contender.OJALGO_LP, Contender.HIPPARCHUS, Contender.HIGHS, Contender.SCIP);
+        Configuration configuration = AbstractNetlib.newConfiguration(Contender.OJALGO_LP, Contender.HIPPARCHUS, Contender.SSCLP, Contender.HIGHS);
 
         configuration.parallelism = Parallelism.ONE;
 
