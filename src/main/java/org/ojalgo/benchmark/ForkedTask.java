@@ -30,6 +30,10 @@ public abstract class ForkedTask {
         public final int nbVariables;
         public final String result;
         /**
+         * The slowest solve so far, ms - in this pass, or in an earlier one if that was slower.
+         */
+        public final double slowest;
+        /**
          * The median of the last three solve times, ms - with only two, their mean, with only one, that one.
          * NaN if there is no result.
          */
@@ -41,11 +45,12 @@ public abstract class ForkedTask {
          */
         public final boolean valid;
 
-        ReturnValue(final String result, final double time, final boolean consistent, final int nbVariables, final int nbExpressions, final double density,
-                final boolean valid) {
+        ReturnValue(final String result, final double time, final double slowest, final boolean consistent, final int nbVariables,
+                final int nbExpressions, final double density, final boolean valid) {
             super();
             this.result = result;
             this.time = time;
+            this.slowest = slowest;
             this.consistent = consistent;
             this.nbVariables = nbVariables;
             this.nbExpressions = nbExpressions;
@@ -56,11 +61,11 @@ public abstract class ForkedTask {
     }
 
     /**
-     * Another solve is started only if this many times the slowest one so far fits in what is left of the
-     * budget. The times of a solver that isn't deterministic can vary a lot, and a solve that doesn't finish
-     * in time loses everything the fork has measured.
+     * Another solve is started only if this many times the slowest one so far, in any pass, fits in what is
+     * left of the budget. The times of a solver that isn't deterministic can vary a lot, and a solve that
+     * doesn't finish in time loses everything the fork has measured.
      */
-    private static final double MARGIN = 1.5;
+    private static final double MARGIN = 2.0;
     /**
      * The share of {@code maxWaitTime} the solve loop leaves unused, so that the fork returns what it has
      * measured before the caller gives up on it.
@@ -68,13 +73,15 @@ public abstract class ForkedTask {
     private static final double RESERVE = 0.1;
 
     static final MethodDescriptor DESCRIPTOR = MethodDescriptor.of(ForkedTask.class, "execute", String.class, String.class, long.class, int.class, int.class,
-            String.class, boolean.class, boolean.class);
+            double.class, String.class, boolean.class, boolean.class);
 
     /**
      * @param maxSolves   The number of times to solve the model. Anything less than 1 means "as many as fit
      *                    within {@code maxWaitTime}, less {@link #RESERVE}, or until the times stabilise" -
      *                    repeat that many times to get a reliable measurement. Pass 1 to solve once, which is
      *                    all that's needed when the question is whether the solver manages at all.
+     * @param slowestTime The slowest solve in the earlier passes, ms, or 0 if there are none. Counts when
+     *                    deciding if there is time for another solve. The first solve is always made.
      * @param libraryPath Absolute path to the native library to use, or empty to let the integration find one
      *                    itself. Loading it here, before the integration initialises, is what makes it the
      *                    one the integration binds to.
@@ -86,7 +93,7 @@ public abstract class ForkedTask {
      *                    removed before the model is simplified. Validation is then against the relaxation.
      */
     public static ReturnValue execute(final String modelFilePath, final String contenderSolverName, final long maxWaitTime, final int threads,
-            final int maxSolves, final String libraryPath, final boolean validate, final boolean relax) {
+            final int maxSolves, final double slowestTime, final String libraryPath, final boolean validate, final boolean relax) {
 
         long start = System.nanoTime();
 
@@ -95,7 +102,7 @@ public abstract class ForkedTask {
         // and resetting count, not only the solves - less a reserve for what isn't covered: the hand-over,
         // validating and returning the result, and the next solve taking longer than expected.
         double budget = (1D - RESERVE) * maxWaitTime;
-        double slowestTime = 0D;
+        double slowest = slowestTime;
         double remainingTime = budget;
         int nbSolves = 0;
 
@@ -146,13 +153,13 @@ public abstract class ForkedTask {
 
                 TimedResult<Result> meassured = AbstractBenchmark.meassure(simplified, integration);
 
-                slowestTime = Math.max(slowestTime, meassured.duration.convertTo(CalendarDateUnit.MILLIS).measure);
+                slowest = Math.max(slowest, meassured.duration.convertTo(CalendarDateUnit.MILLIS).measure);
                 remainingTime = budget - (System.nanoTime() - start) / 1_000_000D;
                 nbSolves++;
 
                 resultsSet.add(meassured);
 
-            } while (nbSolves != maxSolves && MARGIN * slowestTime <= remainingTime && resultsSet.result().getState().isOptimal()
+            } while (nbSolves != maxSolves && MARGIN * slowest <= remainingTime && resultsSet.result().getState().isOptimal()
                     && !resultsSet.isStable());
 
         } catch (IOException cause) {
@@ -165,11 +172,11 @@ public abstract class ForkedTask {
 
             boolean valid = !validate || solved.validate(result, AbstractBenchmark.ACCURACY);
 
-            return new ReturnValue(result.toString(), resultsSet.medianTime(), resultsSet.isConsistent(), nbVariables, nbExpressions, density, valid);
+            return new ReturnValue(result.toString(), resultsSet.medianTime(), slowest, resultsSet.isConsistent(), nbVariables, nbExpressions, density, valid);
 
         } else {
 
-            return new ReturnValue(null, Double.NaN, true, nbVariables, nbExpressions, density, false);
+            return new ReturnValue(null, Double.NaN, slowest, true, nbVariables, nbExpressions, density, false);
         }
     }
 

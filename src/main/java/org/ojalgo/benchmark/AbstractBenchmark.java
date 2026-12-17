@@ -317,6 +317,10 @@ public abstract class AbstractBenchmark {
          */
         private double myRange = Double.NaN;
         private Optimisation.Result myResult = null;
+        /**
+         * The slowest solve of all, not only the last ones, ms
+         */
+        private double mySlowest = 0D;
         private final double myTimeAccuracy;
         private final NumberContext myValueAccuracy;
 
@@ -351,6 +355,8 @@ public abstract class AbstractBenchmark {
             Optimisation.Result result = Optimisation.Result.parse(returnValue.result);
 
             this.add(result, returnValue.time);
+
+            mySlowest = Math.max(mySlowest, returnValue.slowest);
 
             return result;
         }
@@ -440,6 +446,14 @@ public abstract class AbstractBenchmark {
          */
         public Result result() {
             return myResult;
+        }
+
+        /**
+         * The slowest solve in any of the forked tasks, ms, 0 if there are none. All the solves count, not
+         * only the last three, and not only the medians the forked tasks return.
+         */
+        public double slowestTime() {
+            return mySlowest;
         }
 
         private void add(final Result result) {
@@ -807,13 +821,15 @@ public abstract class AbstractBenchmark {
         int maxSolves = configuration.maxIterations <= 1 ? 1 : 0;
 
         // Capability is decided on the first pass; later passes only refine the timing.
-        boolean firstPass = !totResults.containsKey(modelSolverPair);
+        ResultsSet earlierPasses = totResults.get(modelSolverPair);
+        boolean firstPass = earlierPasses == null;
+        double slowestTime = firstPass ? 0D : earlierPasses.slowestTime();
 
         Future<ForkedTask.ReturnValue> future = null;
         try {
 
             future = executor.execute(ForkedTask.DESCRIPTOR, workerOptions, path, modelSolverPair.solver, configuration.maxWaitTime, threadsPerWorker,
-                    maxSolves, configuration.libraries.getOrDefault(modelSolverPair.solver, ""), firstPass, configuration.relax);
+                    maxSolves, slowestTime, configuration.libraries.getOrDefault(modelSolverPair.solver, ""), firstPass, configuration.relax);
 
             ReturnValue subResults = future.get(configuration.maxWaitTime, TimeUnit.MILLISECONDS);
 
@@ -963,7 +979,7 @@ public abstract class AbstractBenchmark {
         try {
 
             future = executor.execute(ForkedTask.DESCRIPTOR, workerOptions, configuration.path(model), solver, configuration.maxWaitTime, threadsPerWorker, 1,
-                    configuration.libraries.getOrDefault(solver, ""), true, configuration.relax);
+                    0D, configuration.libraries.getOrDefault(solver, ""), true, configuration.relax);
 
             ReturnValue returnValue = future.get(configuration.maxWaitTime, TimeUnit.MILLISECONDS);
 
