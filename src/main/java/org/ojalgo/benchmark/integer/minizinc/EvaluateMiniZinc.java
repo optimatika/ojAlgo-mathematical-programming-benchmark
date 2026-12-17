@@ -30,13 +30,12 @@ public final class EvaluateMiniZinc extends AbstractMiniZinc implements Evaluati
 
     public static void main(final String[] args) {
 
-        Configuration configuration = AbstractMiniZinc.newConfiguration(Contender.OJALGO_MIP, Contender.CHOCO, Contender.CPSAT, Contender.SCIP,
-                Contender.CPLEX);
+        Configuration configuration = AbstractMiniZinc.newConfiguration(Contender.OJALGO_MIP, Contender.CPLEX, Contender.SCIP, Contender.HIGHS,
+                Contender.CPSAT);
 
         configuration.models.retainAll(EASY_SET);
         configuration.maxProbSize = 1_000;
-
-        configuration.parallelism = Parallelism.TWO;
+        configuration.parallelism = Parallelism.SIX;
 
         AbstractBenchmark.doBenchmark(configuration);
     }

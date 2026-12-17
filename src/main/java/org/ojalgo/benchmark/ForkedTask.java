@@ -56,6 +56,12 @@ public abstract class ForkedTask {
     }
 
     /**
+     * Another solve is started only if this many times the slowest one so far fits in what is left of the
+     * budget. The times of a solver that isn't deterministic can vary a lot, and a solve that doesn't finish
+     * in time loses everything the fork has measured.
+     */
+    private static final double MARGIN = 1.5;
+    /**
      * The share of {@code maxWaitTime} the solve loop leaves unused, so that the fork returns what it has
      * measured before the caller gives up on it.
      */
@@ -87,11 +93,9 @@ public abstract class ForkedTask {
         // ms. The caller gives up on this fork maxWaitTime after handing it over, and then everything measured
         // here is lost. So the budget is the wall-clock time since this method started - parsing, simplifying
         // and resetting count, not only the solves - less a reserve for what isn't covered: the hand-over,
-        // validating and returning the result, and the next solve taking longer than the latest one.
+        // validating and returning the result, and the next solve taking longer than expected.
         double budget = (1D - RESERVE) * maxWaitTime;
-        // The next solve is assumed to take as long as the latest one did - before the first, the whole budget,
-        // which just fits.
-        double instanceTime = budget;
+        double slowestTime = 0D;
         double remainingTime = budget;
         int nbSolves = 0;
 
@@ -142,13 +146,14 @@ public abstract class ForkedTask {
 
                 TimedResult<Result> meassured = AbstractBenchmark.meassure(simplified, integration);
 
-                instanceTime = meassured.duration.convertTo(CalendarDateUnit.MILLIS).measure;
+                slowestTime = Math.max(slowestTime, meassured.duration.convertTo(CalendarDateUnit.MILLIS).measure);
                 remainingTime = budget - (System.nanoTime() - start) / 1_000_000D;
                 nbSolves++;
 
                 resultsSet.add(meassured);
 
-            } while (nbSolves != maxSolves && instanceTime <= remainingTime && resultsSet.result().getState().isOptimal() && !resultsSet.isStable());
+            } while (nbSolves != maxSolves && MARGIN * slowestTime <= remainingTime && resultsSet.result().getState().isOptimal()
+                    && !resultsSet.isStable());
 
         } catch (IOException cause) {
             throw new RuntimeException(cause);

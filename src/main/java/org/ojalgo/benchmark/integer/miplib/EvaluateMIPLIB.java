@@ -33,8 +33,8 @@ public final class EvaluateMIPLIB extends AbstractMIPLIB implements EvaluationBe
         Configuration configuration = AbstractMIPLIB.newConfiguration(Contender.OJALGO_MIP, Contender.CPLEX, Contender.SCIP, Contender.HIGHS);
 
         configuration.models.retainAll(EASY_SET);
-
-        configuration.parallelism = Parallelism.TWO;
+        configuration.maxProbSize = 1_000;
+        configuration.parallelism = Parallelism.SIX;
 
         AbstractBenchmark.doBenchmark(configuration);
     }
