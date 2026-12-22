@@ -24,18 +24,22 @@ package org.ojalgo.benchmark.integer.miplib;
 import org.ojalgo.benchmark.AbstractBenchmark;
 import org.ojalgo.benchmark.Contender;
 import org.ojalgo.benchmark.group.JavaBenchmark;
+import org.ojalgo.concurrent.Parallelism;
 
 public final class MIPLIBJavaSolvers extends AbstractMIPLIB implements JavaBenchmark {
 
     public static void main(final String[] args) {
 
-        Configuration configuration = AbstractMIPLIB.newConfiguration(Contender.OJALGO_MIP, Contender.SSCLP, Contender.CHOCO);
+        Configuration configuration = AbstractMIPLIB.newConfiguration(Contender.OJALGO_MIP, Contender.SSCLP);
 
         configuration.models.retainAll(EASY_SET);
-        configuration.models.removeAll(UNSTABLE);
+        // configuration.models.removeAll(UNSTABLE);
 
         // configuration.parallelism = Parallelism.TWO;
-        // configuration.parallelism = Parallelism.THREE;
+        configuration.parallelism = Parallelism.THREE;
+        configuration.threadsPerWorker = Parallelism.THREE;
+
+        configuration.minProbSize = 100;
 
         AbstractBenchmark.doBenchmark(configuration);
     }

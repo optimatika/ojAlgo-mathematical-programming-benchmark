@@ -71,7 +71,8 @@ public abstract class AbstractBenchmark {
         /**
          * Distinguishes the output files of different runs of the same benchmark class - different solver
          * builds, different size ranges... The files are named after the class whose main method ran the
-         * benchmark, then this label (if any), then the number of workers.
+         * benchmark, then this label (if any), then the number of workers and the number of threads per
+         * worker.
          */
         public String label = null;
         /**
@@ -138,6 +139,20 @@ public abstract class AbstractBenchmark {
          */
         public boolean relax = false;
         public final String[] solvers;
+        /**
+         * The number of threads each worker may use, or null to divide all the machine's threads equally
+         * between the {@link #parallelism} workers. Set it to use fewer threads than there are - with
+         * {@link #parallelism} workers there are this many times that many in all.
+         * <p>
+         * The number is passed to the solvers as their parallelism - as it always is - and, when set here,
+         * also to the worker JVMs as {@code -XX:ActiveProcessorCount}. That way the JVM's own thread pools,
+         * and solvers that size themselves from the processor count rather than from the options, keep to it
+         * too. Native solvers don't see the JVM setting - they only have the options.
+         * <p>
+         * The number of threads per worker actually used - set here or divided - is part of the output files'
+         * names.
+         */
+        public ParallelismSupplier threadsPerWorker = null;
         /**
          * Expected (optimal) objective values, keyed by model name - from the model set's metadata, where
          * there is any. A model without one is solved once with a reference solver before the benchmark
@@ -568,8 +583,8 @@ public abstract class AbstractBenchmark {
      * shipped (more than 10k variables or constraints), so missing files are only counted.
      * <p>
      * Writes two files to {@link #OUTPUT_DIR}, both named after the class whose main method called this -
-     * plus {@link Configuration#label} and the number of workers: the results, {@code *_output.csv}, and
-     * everything logged, {@code *_console.log}.
+     * plus {@link Configuration#label}, the number of workers and the number of threads per worker: the
+     * results, {@code *_output.csv}, and everything logged, {@code *_console.log}.
      *
      * @return How every model/solver pair ended
      */
@@ -578,8 +593,9 @@ public abstract class AbstractBenchmark {
         Class<?> benchmark = StackWalker.getInstance(StackWalker.Option.RETAIN_CLASS_REFERENCE).getCallerClass();
 
         int workers = configuration.parallelism.getAsInt();
+        int threadsPerWorker = AbstractBenchmark.threadsPerWorker(configuration, workers);
 
-        String name = benchmark.getSimpleName() + (configuration.label != null ? "_" + configuration.label : "") + "_" + workers;
+        String name = benchmark.getSimpleName() + (configuration.label != null ? "_" + configuration.label : "") + "_" + workers + "_" + threadsPerWorker;
 
         try (BasicLogger.BasicWriter log = new BasicLogger.BasicWriter(new Tee(System.out, OUTPUT_DIR + name + "_console.log"))) {
             return AbstractBenchmark.doBenchmark(configuration, log, OUTPUT_DIR + name + "_output.csv");
@@ -640,16 +656,18 @@ public abstract class AbstractBenchmark {
         }
 
         int workers = configuration.parallelism.getAsInt();
-        int threadsPerWorker = Parallelism.THREADS.divideBy(workers).getAsInt();
+        boolean threadsConfigured = configuration.threadsPerWorker != null;
+        int threadsPerWorker = AbstractBenchmark.threadsPerWorker(configuration, workers);
 
         int iterations = 0;
         Set<ModelSolverPair> iterDone = ConcurrentHashMap.newKeySet();
 
-        ProcessOptions workerOptions = AbstractBenchmark.newWorkerOptions(log, workers);
+        ProcessOptions workerOptions = AbstractBenchmark.newWorkerOptions(log, workers, threadsConfigured ? threadsPerWorker : 0);
 
         log.println();
         log.println("Environment: {}", OjAlgoUtils.ENVIRONMENT);
-        log.println("Workers: {}, threads per worker: {}, max heap per worker: {}", workers, threadsPerWorker, workerOptions.xmx);
+        log.println("Workers: {}, threads per worker: {}{}, max heap per worker: {}", workers, threadsPerWorker, threadsConfigured ? " (configured)" : "",
+                workerOptions.xmx);
         log.println("Models: {} of {} within size limits ({} not shipped), solvers: {}", modDim.size(), configuration.models.size(), nbMissing,
                 configuration.solvers.length);
 
@@ -779,6 +797,17 @@ public abstract class AbstractBenchmark {
             return value;
         }
         return new BigDecimal(value).round(new MathContext(digits)).doubleValue();
+    }
+
+    /**
+     * {@link Configuration#threadsPerWorker} if set, otherwise all the machine's threads divided between
+     * the workers (rounded up).
+     */
+    private static int threadsPerWorker(final Configuration configuration, final int workers) {
+        if (configuration.threadsPerWorker != null) {
+            return Math.max(1, configuration.threadsPerWorker.getAsInt());
+        }
+        return Parallelism.THREADS.divideBy(workers).getAsInt();
     }
 
     /**
@@ -1050,8 +1079,12 @@ public abstract class AbstractBenchmark {
      * are - so 4 or more may together claim all of it, or more. Instead three quarters of the RAM is shared
      * equally between the workers, whatever their number, but no worker gets more than that quarter. The rest
      * is for the OS, the main JVM and the native solvers' own memory.
+     * <p>
+     * With a positive number of processors, the workers' JVMs see that many and no more
+     * ({@code -XX:ActiveProcessorCount}) - see {@link Configuration#threadsPerWorker}. Otherwise they see
+     * them all.
      */
-    static ProcessOptions newWorkerOptions(final BasicLogger log, final int workers) {
+    static ProcessOptions newWorkerOptions(final BasicLogger log, final int workers, final int processors) {
 
         Properties settings = new Properties();
 
@@ -1098,6 +1131,10 @@ public abstract class AbstractBenchmark {
             builder.systemProperty("java.library.path", String.join(File.pathSeparator, libraryPath));
         }
         env.forEach(builder::env);
+
+        if (processors > 0) {
+            builder.addJvmArg("-XX:ActiveProcessorCount=" + processors);
+        }
 
         return builder.build();
     }

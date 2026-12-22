@@ -46,6 +46,8 @@ Each line-up is ojAlgo, the best Java (open source) alternative, the best open s
 
 Published results are always produced with a single worker - `configuration.parallelism = Parallelism.ONE`. More workers are only used to get results faster. Published results are kept under `results/<year>/<month>/`.
 
+By default the machine's threads are divided equally between the workers, and each solver is told to use its worker's share. To use fewer, set the number of threads per worker - `configuration.threadsPerWorker = Parallelism.FOUR` - and the workers' JVMs also see only that many processors (`-XX:ActiveProcessorCount`), so the JVM's own thread pools, and solvers that size themselves from the processor count, keep to it too. Native solvers only get the number through their options.
+
 ## Tuning ojAlgo's MIP solver
 
 `TuneMiniZinc` searches for the ojAlgo MIP configuration - node order, cut types, cut rounds and cuts per round - that does best on one category of the MiniZinc models (the category is the first argument). It starts from the default configuration, tries every configuration that differs from the best so far in one setting - measuring the best so far and the default again alongside - and moves on while that improves the score by at least 5%. The models the default configuration solves in less than half a second are left out.
@@ -161,12 +163,12 @@ Only the solver's name is passed to the worker JVMs, so a new solver configurati
 
 ## Output files
 
-Each run writes two files to `./src/main/resources/`, named after the class whose `main` method ran it, then `configuration.label` (if set), then the number of workers:
+Each run writes two files to `./src/main/resources/`, named after the class whose `main` method ran it, then `configuration.label` (if set), then the number of workers and the number of threads per worker:
 
-- `<MainClass>[_<label>]_<workers>_output.csv` - the results, one line per model/solver pair
-- `<MainClass>[_<label>]_<workers>_console.log` - everything logged during the run
+- `<MainClass>[_<label>]_<workers>_<threads>_output.csv` - the results, one line per model/solver pair
+- `<MainClass>[_<label>]_<workers>_<threads>_console.log` - everything logged during the run
 
-For example `BenchmarkNetlib_1_output.csv`. Use `label` to keep different runs of the same class apart - different solver builds, different size ranges...
+For example `BenchmarkNetlib_1_18_output.csv`. The number of threads per worker is the one actually used - `configuration.threadsPerWorker` if set, otherwise the machine's threads divided between the workers, rounded up. Use `label` to keep different runs of the same class apart - different solver builds, different size ranges...
 
 ## Native solvers
 

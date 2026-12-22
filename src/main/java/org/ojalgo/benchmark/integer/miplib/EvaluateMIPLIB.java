@@ -30,10 +30,11 @@ public final class EvaluateMIPLIB extends AbstractMIPLIB implements EvaluationBe
 
     public static void main(final String[] args) {
 
-        Configuration configuration = AbstractMIPLIB.newConfiguration(Contender.OJALGO_MIP, Contender.SCIP, Contender.HIGHS);
+        Configuration configuration = AbstractMIPLIB.newConfiguration(Contender.OJALGO_MIP, Contender.SSCLP, Contender.SCIP, Contender.HIGHS);
 
         configuration.models.retainAll(EASY_SET);
         configuration.parallelism = Parallelism.TWO;
+        configuration.threadsPerWorker = null;
 
         AbstractBenchmark.doBenchmark(configuration);
     }

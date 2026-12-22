@@ -1,0 +1,992 @@
+
+Environment: 12GB/18threads aarch64 [48GB/18threads, 2MB/18threads, 256kB/1thread, 64kB/1thread]
+Workers: 3, threads per worker: 3 (configured), max heap per worker: 12288m
+Models: 84 of 104 within size limits (0 not shipped), solvers: 2
+
+
+Iteration 1 with 168 model/solver pairs remaining 2026-12-18T11:52:10.620735Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+supportcase16       SSC-LP              Solved              99.9776ms           99.9776ms           0.0ms               288.0               
+mik-250-20-75-5     SSC-LP              Solved              30830.4ms           30830.4ms           0.0ms               -51532.0            
+blend2              SSC-LP              Solved              379.008ms           379.008ms           0.0ms               7.598985            
+set1cl              ojAlgo-MIP          Solved              43.4215ms           43.4215ms           0.0ms               6484.25             
+egout               SSC-LP              Solved              7.64288ms           7.64288ms           0.0ms               568.1007            
+cracpb1             ojAlgo-MIP          Solved              83.3877ms           83.3877ms           0.0ms               22199.0             
+r50x360             ojAlgo-MIP          TIMEOUT             
+ran16x16            ojAlgo-MIP          TIMEOUT             
+prod2               ojAlgo-MIP          Solved              111135.0ms          111135.0ms          0.0ms               -62.0               
+neos-3610051-istra  ojAlgo-MIP          Solved              20531.5ms           20531.5ms           0.0ms               49.0                
+rgn                 ojAlgo-MIP          Solved              152.031ms           152.031ms           0.0ms               82.199999           
+bienst1             ojAlgo-MIP          Solved              6523.26ms           6523.26ms           0.0ms               46.75               
+mik-250-1-100-1     ojAlgo-MIP          TIMEOUT             
+pp08aCUTS           ojAlgo-MIP          Solved              20031.8ms           20031.8ms           0.0ms               7350.0              
+ic97_tension        ojAlgo-MIP          Solved              198345.0ms          198345.0ms          0.0ms               3942.0              
+noswot              SSC-LP              TIMEOUT             
+fixnet6             SSC-LP              Solved              634.965ms           634.965ms           0.0ms               3983.0              
+timtab1CUTS         SSC-LP              Solved              135901.0ms          135901.0ms          0.0ms               764772.0            
+egout               ojAlgo-MIP          Solved              29.7695ms           29.7695ms           0.0ms               568.1007            
+set1cl              SSC-LP              Solved              18.6465ms           18.6465ms           0.0ms               6484.25             
+neos-5192052-neckar SSC-LP              Solved              2.42925ms           2.42925ms           0.0ms               -1.167E7            
+sp150x300d          SSC-LP              WRONG               23.8425ms           != 69.0                                 71.0                
+opt1217             SSC-LP              FAILED              206192.0ms          FAILED                                  -192.0              
+mik-250-20-75-4     ojAlgo-MIP          Solved              68039.5ms           68039.5ms           0.0ms               -52301.0            
+p0282               SSC-LP              Solved              82.9446ms           82.9446ms           0.0ms               258411.0            
+bell3b              SSC-LP              Solved              260.885ms           260.885ms           0.0ms               1.1786161E7         
+prod1               SSC-LP              TIMEOUT             
+mik-250-20-75-5     ojAlgo-MIP          Solved              13629.7ms           13629.7ms           0.0ms               -51532.0            
+neos-3610051-istra  SSC-LP              TIMEOUT             
+blend2              ojAlgo-MIP          Solved              655.123ms           655.123ms           0.0ms               7.598985            
+supportcase16       ojAlgo-MIP          Solved              51.0931ms           51.0931ms           0.0ms               288.0               
+ran16x16            SSC-LP              TIMEOUT             
+22433               ojAlgo-MIP          Solved              120.451ms           120.451ms           0.0ms               21477.0             
+mod008              ojAlgo-MIP          Solved              205.278ms           205.278ms           0.0ms               307.0               
+r50x360             SSC-LP              TIMEOUT             
+enlight8            SSC-LP              Solved              22398.2ms           22398.2ms           0.0ms               27.0                
+neos-911880         ojAlgo-MIP          TIMEOUT             
+cracpb1             SSC-LP              FAILED              284529.0ms          FAILED                                  273884.5            
+rgn                 SSC-LP              Solved              91.2656ms           91.2656ms           0.0ms               82.199999           
+pp08aCUTS           SSC-LP              Solved              8326.17ms           8326.17ms           0.0ms               7350.0              
+bienst1             SSC-LP              TIMEOUT             
+neos-3610040-iskar  ojAlgo-MIP          Solved              4707.93ms           4707.93ms           0.0ms               37.0                
+neos-911970         SSC-LP              TIMEOUT             
+misc03              ojAlgo-MIP          Solved              83.3903ms           83.3903ms           0.0ms               3360.0              
+p0282               ojAlgo-MIP          Solved              219.865ms           219.865ms           0.0ms               258411.0            
+timtab1CUTS         ojAlgo-MIP          TIMEOUT             
+mas76               ojAlgo-MIP          Solved              12700.8ms           12700.8ms           0.0ms               40005.054           
+graphdraw-gemcutter ojAlgo-MIP          Solved              291926.0ms          291926.0ms          0.0ms               7118.5              
+23588               ojAlgo-MIP          Solved              227.945ms           227.945ms           0.0ms               8090.0              
+timtab1             SSC-LP              TIMEOUT             
+bell5               ojAlgo-MIP          Solved              1009.81ms           1009.81ms           0.0ms               8966406.5           
+bell3a              SSC-LP              Solved              938.68ms            938.68ms            0.0ms               878430.32           
+sp150x300d          ojAlgo-MIP          TIMEOUT             
+enlight8            ojAlgo-MIP          Solved              1429.24ms           1429.24ms           0.0ms               27.0                
+pigeon-08           ojAlgo-MIP          Solved              164224.0ms          164224.0ms          0.0ms               -7000.0             
+bell5               SSC-LP              Solved              12485.8ms           12485.8ms           0.0ms               8966406.5           
+enlight_hard        ojAlgo-MIP          Solved              113115.0ms          113115.0ms          0.0ms               37.0                
+dfn-gwin-UUM        ojAlgo-MIP          TIMEOUT             
+pigeon-08           SSC-LP              TIMEOUT             
+f2gap40400          SSC-LP              Solved              418.275ms           418.275ms           0.0ms               20772.0             
+23588               SSC-LP              Solved              512.026ms           512.026ms           0.0ms               8090.0              
+graphdraw-gemcutter SSC-LP              Solved              77895.5ms           77895.5ms           0.0ms               7118.5              
+neos-911970         ojAlgo-MIP          TIMEOUT             
+timtab1             ojAlgo-MIP          TIMEOUT             
+bienst2             SSC-LP              TIMEOUT             
+fixnet4             SSC-LP              Solved              296.891ms           296.891ms           0.0ms               8936.0              
+dcmulti             SSC-LP              Solved              258.831ms           258.831ms           0.0ms               188182.0            
+mod008              SSC-LP              Solved              95.0715ms           95.0715ms           0.0ms               307.0               
+neos-911880         SSC-LP              TIMEOUT             
+misc03              SSC-LP              Solved              166.377ms           166.377ms           0.0ms               3360.0              
+neos-3610040-iskar  SSC-LP              Solved              2458.09ms           2458.09ms           0.0ms               37.0                
+neos17              ojAlgo-MIP          TIMEOUT             
+mas76               SSC-LP              Solved              8851.42ms           8851.42ms           0.0ms               40005.054           
+fixnet3             SSC-LP              Solved              60.3745ms           60.3745ms           0.0ms               51973.0             
+neos-3611447-jijia  ojAlgo-MIP          Solved              9685.21ms           9685.21ms           0.0ms               107.0               
+bell4               ojAlgo-MIP          TIMEOUT             
+bienst2             ojAlgo-MIP          Solved              47249.5ms           47249.5ms           0.0ms               54.6                
+f2gap40400          ojAlgo-MIP          Solved              66.0896ms           66.0896ms           0.0ms               20772.0             
+noswot              ojAlgo-MIP          TIMEOUT             
+neos-3611447-jijia  SSC-LP              Solved              1296.16ms           1296.16ms           0.0ms               107.0               
+neos-2624317-amur   ojAlgo-MIP          TIMEOUT             
+misc05              ojAlgo-MIP          Solved              138.761ms           138.761ms           0.0ms               2984.5              
+bppc8-02            ojAlgo-MIP          Solved              591.865ms           591.865ms           0.0ms               507.0               
+pp08a               SSC-LP              Solved              8564.6ms            8564.6ms            0.0ms               7350.0              
+gen                 ojAlgo-MIP          Solved              31.6535ms           31.6535ms           0.0ms               112313.36           
+p0291               SSC-LP              Solved              13.6163ms           13.6163ms           0.0ms               5223.749            
+enigma              ojAlgo-MIP          Solved              76.6401ms           76.6401ms           0.0ms               0.0                 
+enlight_hard        SSC-LP              TIMEOUT             
+set1al              ojAlgo-MIP          Solved              51.7593ms           51.7593ms           0.0ms               15869.75            
+dcmulti             ojAlgo-MIP          Solved              256.39ms            256.39ms            0.0ms               188186.5            
+mik-250-20-75-1     ojAlgo-MIP          Solved              7869.98ms           7869.98ms           0.0ms               -49716.0            
+neos-1425699        ojAlgo-MIP          Solved              1.55492ms           1.55492ms           0.0ms               3.179699E9          
+gt2                 ojAlgo-MIP          Solved              71.0162ms           71.0162ms           0.0ms               21166.0             
+p0548               ojAlgo-MIP          Solved              2272.3ms            2272.3ms            0.0ms               8691.0              
+fixnet3             ojAlgo-MIP          Solved              233.034ms           233.034ms           0.0ms               51973.0             
+mik-250-20-75-1     SSC-LP              Solved              20416.9ms           20416.9ms           0.0ms               -49716.0            
+nexp-50-20-1-1      ojAlgo-MIP          TIMEOUT             
+vpm2                ojAlgo-MIP          Solved              23691.1ms           23691.1ms           0.0ms               13.75               
+exp-1-500-5-5       SSC-LP              TIMEOUT             
+misc05              SSC-LP              Solved              164.847ms           164.847ms           0.0ms               2984.5              
+vpm1                SSC-LP              Solved              235.493ms           235.493ms           0.0ms               20.0                
+nexp-50-20-1-1      SSC-LP              TIMEOUT             
+enlight13           ojAlgo-MIP          TIMEOUT             
+gen                 SSC-LP              Solved              104.511ms           104.511ms           0.0ms               112313.36           
+rlp1                SSC-LP              FAILED              215459.0ms          FAILED                                  0.0                 
+modglob             ojAlgo-MIP          TIMEOUT             
+enigma              SSC-LP              Solved              52.0359ms           52.0359ms           0.0ms               0.0                 
+rout                SSC-LP              Solved              73333.3ms           73333.3ms           0.0ms               1077.56             
+ran12x21            ojAlgo-MIP          Solved              185315.0ms          185315.0ms          0.0ms               3664.0              
+neos-3610173-itata  SSC-LP              TIMEOUT             
+set1al              SSC-LP              Solved              93.8277ms           93.8277ms           0.0ms               15869.75            
+neos-2624317-amur   SSC-LP              TIMEOUT             
+neos-1425699        SSC-LP              Solved              5.35321ms           5.35321ms           0.0ms               3.179699E9          
+p0201               ojAlgo-MIP          Solved              176.681ms           176.681ms           0.0ms               7615.0              
+aflow30a            ojAlgo-MIP          Solved              55727.4ms           55727.4ms           0.0ms               1158.0              
+gt2                 SSC-LP              Solved              189.538ms           189.538ms           0.0ms               21166.0             
+bppc8-02            SSC-LP              Solved              2947.4ms            2947.4ms            0.0ms               507.0               
+neos17              SSC-LP              TIMEOUT             
+mik-250-20-75-2     SSC-LP              Solved              29139.1ms           29139.1ms           0.0ms               -50768.0            
+bell4               SSC-LP              Solved              191.13ms            191.13ms            0.0ms               1.8541484E7         
+set1ch              SSC-LP              TIMEOUT             
+rout                ojAlgo-MIP          Solved              198261.0ms          198261.0ms          0.0ms               1077.56             
+fixnet4             ojAlgo-MIP          Solved              935.957ms           935.957ms           0.0ms               8936.0              
+vpm2                SSC-LP              Solved              10371.4ms           10371.4ms           0.0ms               13.75               
+rlp1                ojAlgo-MIP          TIMEOUT             
+ran12x21            SSC-LP              Solved              212857.0ms          212857.0ms          0.0ms               3664.0              
+enlight13           SSC-LP              TIMEOUT             
+vpm1                ojAlgo-MIP          Solved              83.5412ms           83.5412ms           0.0ms               20.0                
+ran13x13            SSC-LP              Solved              42022.6ms           42022.6ms           0.0ms               3252.0              
+neos-3610173-itata  ojAlgo-MIP          Solved              10023.1ms           10023.1ms           0.0ms               148.0               
+supportcase14       SSC-LP              Solved              51.4622ms           51.4622ms           0.0ms               288.0               
+misc07              ojAlgo-MIP          Solved              4741.44ms           4741.44ms           0.0ms               2810.0              
+neos-5192052-neckar ojAlgo-MIP          Solved              2.46571ms           2.46571ms           0.0ms               -1.167E7            
+modglob             SSC-LP              Solved              32705.2ms           32705.2ms           0.0ms               2.0740508E7         
+dfn-gwin-UUM        SSC-LP              Solved              134001.0ms          134001.0ms          0.0ms               38752.0             
+mik-250-20-75-3     SSC-LP              Solved              23624.1ms           23624.1ms           0.0ms               -52242.0            
+beavma              ojAlgo-MIP          Solved              3368.19ms           3368.19ms           0.0ms               383285.0            
+air01               SSC-LP              Solved              7.16871ms           7.16871ms           0.0ms               6796.0              
+mik-250-20-75-3     ojAlgo-MIP          Solved              14196.1ms           14196.1ms           0.0ms               -52242.0            
+bell3a              ojAlgo-MIP          Solved              782.635ms           782.635ms           0.0ms               878430.32           
+misc07              SSC-LP              Solved              4608.61ms           4608.61ms           0.0ms               2810.0              
+exp-1-500-5-5       ojAlgo-MIP          TIMEOUT             
+neos-3611689-kaihu  ojAlgo-MIP          Solved              6343.13ms           6343.13ms           0.0ms               119.0               
+ran13x13            ojAlgo-MIP          Solved              49208.8ms           49208.8ms           0.0ms               3252.0              
+22433               SSC-LP              Solved              368.038ms           368.038ms           0.0ms               21477.0             
+p0291               ojAlgo-MIP          Solved              22.5485ms           22.5485ms           0.0ms               5223.749            
+mik-250-20-75-4     SSC-LP              Solved              141240.0ms          141240.0ms          0.0ms               -52301.0            
+pp08a               ojAlgo-MIP          Solved              21401.4ms           21401.4ms           0.0ms               7350.0              
+neos-1430701        ojAlgo-MIP          TIMEOUT             
+gsvm2rl3            SSC-LP              TIMEOUT             
+mik-250-20-75-2     ojAlgo-MIP          Solved              13685.7ms           13685.7ms           0.0ms               -50768.0            
+fixnet6             ojAlgo-MIP          Solved              2295.22ms           2295.22ms           0.0ms               3983.0              
+p0201               SSC-LP              Solved              235.298ms           235.298ms           0.0ms               7615.0              
+aflow30a            SSC-LP              Solved              97774.2ms           97774.2ms           0.0ms               1158.0              
+neos-1430701        SSC-LP              TIMEOUT             
+supportcase14       ojAlgo-MIP          Solved              36.0345ms           36.0345ms           0.0ms               288.0               
+bell3b              ojAlgo-MIP          Solved              504.082ms           504.082ms           0.0ms               1.1786515E7         
+ic97_tension        SSC-LP              TIMEOUT             
+prod1               ojAlgo-MIP          Solved              15472.5ms           15472.5ms           0.0ms               -56.0               
+set1ch              ojAlgo-MIP          TIMEOUT             
+air01               ojAlgo-MIP          Solved              22.2545ms           22.2545ms           0.0ms               6796.0              
+opt1217             ojAlgo-MIP          TIMEOUT             
+p0548               SSC-LP              Solved              124.236ms           124.236ms           0.0ms               8691.0              
+neos-3611689-kaihu  SSC-LP              Solved              8926.31ms           8926.31ms           0.0ms               119.0               
+prod2               SSC-LP              TIMEOUT             
+gsvm2rl3            ojAlgo-MIP          TIMEOUT             
+beavma              SSC-LP              TIMEOUT             
+mik-250-1-100-1     SSC-LP              TIMEOUT             
+
+Iteration 2 with 117 model/solver pairs remaining 2026-12-18T13:46:55.146430Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+supportcase16       SSC-LP              Solved              83.9501ms           91.9639ms           16.0275ms           288.0               
+set1cl              ojAlgo-MIP          Solved              31.0626ms           37.2421ms           12.3589ms           6484.25             
+egout               SSC-LP              Solved              10.2355ms           8.93919ms           2.59262ms           568.1007            
+cracpb1             ojAlgo-MIP          Solved              74.8788ms           79.1333ms           8.50888ms           22199.0             
+neos-3610051-istra  ojAlgo-MIP          Solved              19821.4ms           20176.4ms           710.068ms           49.0                
+blend2              SSC-LP              Solved              49405.5ms           24892.2ms           49026.5ms           7.598985            
+rgn                 ojAlgo-MIP          Solved              189.313ms           170.672ms           37.2823ms           82.199999           
+mik-250-20-75-5     SSC-LP              Solved              32059.0ms           31444.7ms           1228.61ms           -51532.0            
+prod2               ojAlgo-MIP          Solved              56853.7ms           83994.3ms           54281.2ms           -62.0               
+bienst1             ojAlgo-MIP          Solved              6638.21ms           6580.73ms           114.951ms           46.75               
+pp08aCUTS           ojAlgo-MIP          Solved              18092.5ms           19062.2ms           1939.25ms           7350.0              
+fixnet6             SSC-LP              Solved              571.847ms           603.406ms           63.1182ms           3983.0              
+egout               ojAlgo-MIP          Solved              22.525ms            26.1473ms           7.2445ms            568.1007            
+set1cl              SSC-LP              Solved              32.4674ms           25.5569ms           13.821ms            6484.25             
+neos-5192052-neckar SSC-LP              Solved              3.85142ms           3.14033ms           1.42217ms           -1.167E7            
+ic97_tension        ojAlgo-MIP          Solved              108115.0ms          153230.0ms          90230.1ms           3942.0              
+p0282               SSC-LP              Solved              236.852ms           159.898ms           153.908ms           258411.0            
+bell3b              SSC-LP              Solved              269.715ms           265.3ms             8.82996ms           1.1786161E7         
+mik-250-20-75-5     ojAlgo-MIP          Solved              10622.5ms           12126.1ms           3007.19ms           -51532.0            
+blend2              ojAlgo-MIP          Solved              409.699ms           532.411ms           245.424ms           7.598985            
+supportcase16       ojAlgo-MIP          Solved              32.1385ms           41.6158ms           18.9546ms           288.0               
+22433               ojAlgo-MIP          Solved              96.1666ms           108.309ms           24.2845ms           21477.0             
+mod008              ojAlgo-MIP          Solved              85.4431ms           145.36ms            119.835ms           307.0               
+timtab1CUTS         SSC-LP              Solved              125599.0ms          130750.0ms          10302.4ms           764772.0            
+pp08aCUTS           SSC-LP              Solved              8645.39ms           8485.78ms           319.215ms           7350.0              
+rgn                 SSC-LP              Solved              84.6428ms           87.9542ms           6.62275ms           82.199999           
+mik-250-20-75-4     ojAlgo-MIP          Solved              64746.5ms           66393.0ms           3292.97ms           -52301.0            
+neos-3610040-iskar  ojAlgo-MIP          Solved              4414.9ms            4561.42ms           293.033ms           37.0                
+misc03              ojAlgo-MIP          Solved              57.8265ms           70.6084ms           25.5638ms           3360.0              
+p0282               ojAlgo-MIP          Solved              139.565ms           179.715ms           80.2998ms           258411.0            
+mas76               ojAlgo-MIP          Solved              14669.0ms           13684.9ms           1968.28ms           40005.054           
+23588               ojAlgo-MIP          Solved              297.447ms           262.696ms           69.5019ms           8090.0              
+enlight8            SSC-LP              Solved              16498.6ms           19448.4ms           5899.62ms           27.0                
+bell5               ojAlgo-MIP          Solved              925.34ms            967.577ms           84.4721ms           8966406.5           
+bell3a              SSC-LP              Solved              949.732ms           944.206ms           11.0524ms           878430.32           
+pigeon-08           ojAlgo-MIP          Solved              192399.0ms          178311.0ms          28175.5ms           -7000.0             
+graphdraw-gemcutter ojAlgo-MIP          Solved              268743.0ms          280334.0ms          23182.8ms           7118.5              
+enlight8            ojAlgo-MIP          Solved              1031.18ms           1230.21ms           398.057ms           27.0                
+f2gap40400          SSC-LP              Solved              427.836ms           423.056ms           9.56088ms           20772.0             
+23588               SSC-LP              Solved              549.632ms           530.829ms           37.6068ms           8090.0              
+bell5               SSC-LP              Solved              11550.8ms           12018.3ms           934.928ms           8966406.5           
+fixnet4             SSC-LP              Solved              302.673ms           299.782ms           5.78192ms           8936.0              
+dcmulti             SSC-LP              Solved              273.79ms            266.31ms            14.9585ms           188182.0            
+mod008              SSC-LP              Solved              96.8296ms           95.9505ms           1.75808ms           307.0               
+misc03              SSC-LP              Solved              107.123ms           136.75ms            59.2539ms           3360.0              
+neos-3610040-iskar  SSC-LP              Solved              2207.78ms           2332.93ms           250.316ms           37.0                
+neos-3611447-jijia  ojAlgo-MIP          Solved              8179.27ms           8932.24ms           1505.94ms           107.0               
+graphdraw-gemcutter SSC-LP              Solved              116874.0ms          97385.0ms           38979.0ms           7118.5              
+fixnet3             SSC-LP              Solved              77.9828ms           69.1786ms           17.6083ms           51973.0             
+mas76               SSC-LP              Solved              7922.33ms           8386.87ms           929.092ms           40005.054           
+f2gap40400          ojAlgo-MIP          Solved              69.5041ms           67.7969ms           3.41446ms           20772.0             
+neos-3611447-jijia  SSC-LP              Solved              1396.45ms           1346.31ms           100.29ms            107.0               
+misc05              ojAlgo-MIP          Solved              113.718ms           126.239ms           25.0428ms           2984.5              
+bppc8-02            ojAlgo-MIP          Solved              610.359ms           601.112ms           18.494ms            507.0               
+pp08a               SSC-LP              Solved              7548.62ms           8056.61ms           1015.98ms           7350.0              
+gen                 ojAlgo-MIP          Solved              16.684ms            24.1688ms           14.9695ms           112313.36           
+p0291               SSC-LP              Solved              13.1224ms           13.3693ms           0.493917ms          5223.749            
+enigma              ojAlgo-MIP          Solved              17.3871ms           47.0136ms           59.253ms            0.0                 
+enlight_hard        ojAlgo-MIP          Solved              211618.0ms          162367.0ms          98502.7ms           37.0                
+set1al              ojAlgo-MIP          Solved              23.4324ms           37.5959ms           28.327ms            15869.75            
+dcmulti             ojAlgo-MIP          Solved              230.295ms           243.343ms           26.0954ms           188186.5            
+mik-250-20-75-1     SSC-LP              Solved              20835.5ms           20626.2ms           418.619ms           -49716.0            
+neos-1425699        ojAlgo-MIP          Solved              1.38613ms           1.47052ms           0.168791ms          3.179699E9          
+gt2                 ojAlgo-MIP          Solved              24.9669ms           47.9915ms           46.0493ms           21166.0             
+mik-250-20-75-1     ojAlgo-MIP          Solved              8287.44ms           8078.71ms           417.459ms           -49716.0            
+fixnet3             ojAlgo-MIP          Solved              331.061ms           282.048ms           98.0273ms           51973.0             
+p0548               ojAlgo-MIP          Solved              2145.68ms           2208.99ms           126.611ms           8691.0              
+misc05              SSC-LP              Solved              168.681ms           166.764ms           3.83325ms           2984.5              
+vpm1                SSC-LP              Solved              139.914ms           187.703ms           95.579ms            20.0                
+gen                 SSC-LP              Solved              16.9976ms           60.7545ms           87.5137ms           112313.36           
+bienst2             ojAlgo-MIP          Solved              59277.5ms           53263.5ms           12028.1ms           54.6                
+enigma              SSC-LP              Solved              29.9827ms           41.0093ms           22.0532ms           0.0                 
+vpm2                ojAlgo-MIP          Solved              23349.9ms           23520.5ms           341.115ms           13.75               
+set1al              SSC-LP              Solved              67.8416ms           80.8346ms           25.9861ms           15869.75            
+rout                SSC-LP              Solved              99527.5ms           86430.4ms           26194.1ms           1077.56             
+neos-1425699        SSC-LP              Solved              0.976667ms          3.16494ms           4.37654ms           3.179699E9          
+p0201               ojAlgo-MIP          Solved              87.9901ms           132.335ms           88.6906ms           7615.0              
+gt2                 SSC-LP              Solved              30.1949ms           109.866ms           159.343ms           21166.0             
+bppc8-02            SSC-LP              Solved              3406.81ms           3177.1ms            459.404ms           507.0               
+aflow30a            ojAlgo-MIP          Solved              52349.6ms           54038.5ms           3377.78ms           1158.0              
+bell4               SSC-LP              Solved              203.317ms           197.224ms           12.1872ms           1.8541484E7         
+mik-250-20-75-2     SSC-LP              Solved              29544.4ms           29341.7ms           405.22ms            -50768.0            
+fixnet4             ojAlgo-MIP          Solved              1150.73ms           1043.34ms           214.776ms           8936.0              
+vpm2                SSC-LP              Solved              11766.0ms           11068.7ms           1394.63ms           13.75               
+ran12x21            ojAlgo-MIP          Solved              257011.0ms          221163.0ms          71695.6ms           3664.0              
+rout                ojAlgo-MIP          Solved              253989.0ms          226125.0ms          55728.2ms           1077.56             
+ran13x13            SSC-LP              Solved              55591.3ms           48807.0ms           13568.7ms           3252.0              
+vpm1                ojAlgo-MIP          Solved              30.7662ms           57.1537ms           52.775ms            20.0                
+neos-3610173-itata  ojAlgo-MIP          Solved              8173.57ms           9098.32ms           1849.5ms            148.0               
+supportcase14       SSC-LP              Solved              47.8561ms           49.6592ms           3.60608ms           288.0               
+misc07              ojAlgo-MIP          Solved              4818.75ms           4780.1ms            77.3098ms           2810.0              
+neos-5192052-neckar ojAlgo-MIP          Solved              2.38229ms           2.424ms             0.083416ms          -1.167E7            
+ran12x21            SSC-LP              UNSTABLE            
+modglob             SSC-LP              Solved              34271.7ms           33488.4ms           1566.48ms           2.0740508E7         
+mik-250-20-75-3     SSC-LP              Solved              23020.0ms           23322.0ms           604.06ms            -52242.0            
+beavma              ojAlgo-MIP          Solved              3471.66ms           3419.92ms           103.469ms           383285.0            
+air01               SSC-LP              Solved              6.06883ms           6.61877ms           1.09987ms           6796.0              
+dfn-gwin-UUM        SSC-LP              Solved              111996.0ms          122999.0ms          22005.5ms           38752.0             
+bell3a              ojAlgo-MIP          Solved              796.44ms            789.537ms           13.8045ms           878430.32           
+misc07              SSC-LP              Solved              3712.14ms           4160.38ms           896.47ms            2810.0              
+mik-250-20-75-3     ojAlgo-MIP          Solved              12194.5ms           13195.3ms           2001.63ms           -52242.0            
+22433               SSC-LP              Solved              425.886ms           396.962ms           57.8477ms           21477.0             
+p0291               ojAlgo-MIP          Solved              20.2974ms           21.423ms            2.25108ms           5223.749            
+neos-3611689-kaihu  ojAlgo-MIP          Solved              6260.08ms           6301.6ms            83.0453ms           119.0               
+ran13x13            ojAlgo-MIP          Solved              48530.8ms           48869.8ms           678.006ms           3252.0              
+pp08a               ojAlgo-MIP          Solved              25284.2ms           23342.8ms           3882.85ms           7350.0              
+fixnet6             ojAlgo-MIP          Solved              1784.53ms           2039.87ms           510.695ms           3983.0              
+p0201               SSC-LP              Solved              284.843ms           260.071ms           49.5444ms           7615.0              
+mik-250-20-75-4     SSC-LP              Solved              144799.0ms          143020.0ms          3558.7ms            -52301.0            
+supportcase14       ojAlgo-MIP          Solved              14.0878ms           25.0612ms           21.9468ms           288.0               
+mik-250-20-75-2     ojAlgo-MIP          Solved              11686.7ms           12686.2ms           1998.97ms           -50768.0            
+prod1               ojAlgo-MIP          Solved              14044.1ms           14758.3ms           1428.39ms           -56.0               
+air01               ojAlgo-MIP          Solved              11.4503ms           16.8524ms           10.8042ms           6796.0              
+p0548               SSC-LP              Solved              126.724ms           125.48ms            2.48767ms           8691.0              
+bell3b              ojAlgo-MIP          Solved              497.054ms           500.568ms           7.02792ms           1.1786515E7         
+aflow30a            SSC-LP              Solved              82597.1ms           90185.7ms           15177.1ms           1158.0              
+neos-3611689-kaihu  SSC-LP              Solved              6802.69ms           7864.5ms            2123.62ms           119.0               
+
+Iteration 3 with 116 model/solver pairs remaining 2026-12-18T14:18:56.641617Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+supportcase16       SSC-LP              Solved              29.6967ms           83.9501ms           70.2809ms           288.0               
+set1cl              ojAlgo-MIP          Solved              16.1737ms           31.0626ms           27.2479ms           6484.25             
+egout               SSC-LP              Solved              7.24221ms           7.64288ms           2.99329ms           568.1007            
+cracpb1             ojAlgo-MIP          Solved              26.8989ms           74.8788ms           56.4888ms           22199.0             
+mik-250-20-75-5     SSC-LP              Stable              32256.6ms           32059.0ms           1426.23ms           -51532.0            
+blend2              SSC-LP              Solved              51742.5ms           49405.5ms           51363.5ms           7.598985            
+rgn                 ojAlgo-MIP          Solved              119.681ms           152.031ms           69.6324ms           82.199999           
+prod2               ojAlgo-MIP          Solved              74009.6ms           74009.6ms           54281.2ms           -62.0               
+bienst1             ojAlgo-MIP          Stable              6470.2ms            6523.26ms           168.009ms           46.75               
+neos-3610051-istra  ojAlgo-MIP          Solved              15257.3ms           19821.4ms           5274.2ms            49.0                
+pp08aCUTS           ojAlgo-MIP          Stable              18392.2ms           18392.2ms           1939.25ms           7350.0              
+fixnet6             SSC-LP              Solved              715.224ms           634.965ms           143.377ms           3983.0              
+egout               ojAlgo-MIP          Solved              23.3269ms           23.3269ms           7.2445ms            568.1007            
+set1cl              SSC-LP              Solved              16.3071ms           18.6465ms           16.1603ms           6484.25             
+neos-5192052-neckar SSC-LP              Solved              2.48625ms           2.48625ms           1.42217ms           -1.167E7            
+ic97_tension        ojAlgo-MIP          Solved              124984.0ms          124984.0ms          90230.1ms           3942.0              
+p0282               SSC-LP              Solved              112.635ms           112.635ms           153.908ms           258411.0            
+bell3b              SSC-LP              Stable              264.217ms           264.217ms           8.82996ms           1.1786161E7         
+timtab1CUTS         SSC-LP              Stable              148387.0ms          135901.0ms          22788.3ms           764772.0            
+blend2              ojAlgo-MIP          Solved              481.465ms           481.465ms           245.424ms           7.598985            
+supportcase16       ojAlgo-MIP          Solved              51.2258ms           51.0931ms           19.0873ms           288.0               
+22433               ojAlgo-MIP          Solved              128.948ms           120.451ms           32.7813ms           21477.0             
+mod008              ojAlgo-MIP          Solved              97.4029ms           97.4029ms           119.835ms           307.0               
+mik-250-20-75-5     ojAlgo-MIP          Solved              15094.4ms           13629.7ms           4471.9ms            -51532.0            
+mik-250-20-75-4     ojAlgo-MIP          Stable              76680.3ms           68039.5ms           11933.8ms           -52301.0            
+rgn                 SSC-LP              Stable              84.5368ms           84.6428ms           6.72879ms           82.199999           
+pp08aCUTS           SSC-LP              Stable              8449.09ms           8449.09ms           319.215ms           7350.0              
+neos-3610040-iskar  ojAlgo-MIP          Solved              5998.28ms           4707.93ms           1583.38ms           37.0                
+misc03              ojAlgo-MIP          Solved              57.1746ms           57.8265ms           26.2157ms           3360.0              
+p0282               ojAlgo-MIP          Solved              99.0217ms           139.565ms           120.843ms           258411.0            
+mas76               ojAlgo-MIP          Stable              13322.4ms           13322.4ms           1968.28ms           40005.054           
+23588               ojAlgo-MIP          Solved              335.454ms           297.447ms           107.509ms           8090.0              
+enlight8            SSC-LP              Solved              29172.2ms           22398.2ms           12673.6ms           27.0                
+bell5               ojAlgo-MIP          Stable              1020.37ms           1009.81ms           95.0265ms           8966406.5           
+bell3a              SSC-LP              Stable              960.802ms           949.732ms           22.1223ms           878430.32           
+pigeon-08           ojAlgo-MIP          Stable              190412.0ms          190412.0ms          28175.5ms           -7000.0             
+graphdraw-gemcutter ojAlgo-MIP          Stable              275885.0ms          275885.0ms          23182.8ms           7118.5              
+bell5               SSC-LP              Stable              12825.2ms           12485.8ms           1274.32ms           8966406.5           
+f2gap40400          SSC-LP              Stable              438.358ms           427.836ms           20.0822ms           20772.0             
+23588               SSC-LP              Stable              597.475ms           549.632ms           85.4496ms           8090.0              
+graphdraw-gemcutter SSC-LP              Solved              69122.6ms           77895.5ms           47751.9ms           7118.5              
+fixnet4             SSC-LP              Stable              308.581ms           302.673ms           11.69ms             8936.0              
+dcmulti             SSC-LP              Stable              274.446ms           273.79ms            15.6149ms           188182.0            
+mod008              SSC-LP              Solved              185.117ms           96.8296ms           90.0459ms           307.0               
+misc03              SSC-LP              Solved              111.997ms           111.997ms           59.2539ms           3360.0              
+neos-3610040-iskar  SSC-LP              Stable              2325.78ms           2325.78ms           250.316ms           37.0                
+enlight8            ojAlgo-MIP          Solved              839.153ms           1031.18ms           590.084ms           27.0                
+mas76               SSC-LP              Stable              8759.11ms           8759.11ms           929.092ms           40005.054           
+fixnet3             SSC-LP              Solved              63.2426ms           63.2426ms           17.6083ms           51973.0             
+neos-3611447-jijia  ojAlgo-MIP          Solved              11139.6ms           9685.21ms           2960.36ms           107.0               
+f2gap40400          ojAlgo-MIP          Stable              74.8312ms           69.5041ms           8.74162ms           20772.0             
+neos-3611447-jijia  SSC-LP              Stable              1460.21ms           1396.45ms           164.052ms           107.0               
+misc05              ojAlgo-MIP          Solved              98.1322ms           113.718ms           40.6285ms           2984.5              
+bppc8-02            ojAlgo-MIP          Stable              560.399ms           591.865ms           49.9606ms           507.0               
+pp08a               SSC-LP              Stable              8338.72ms           8338.72ms           1015.98ms           7350.0              
+gen                 ojAlgo-MIP          Solved              12.4497ms           16.684ms            19.2038ms           112313.36           
+p0291               SSC-LP              Stable              11.3942ms           13.1224ms           2.22204ms           5223.749            
+enigma              ojAlgo-MIP          Solved              45.3143ms           45.3143ms           59.253ms            0.0                 
+mik-250-20-75-1     SSC-LP              Stable              20227.0ms           20416.9ms           608.545ms           -49716.0            
+set1al              ojAlgo-MIP          Solved              21.9812ms           23.4324ms           29.7781ms           15869.75            
+dcmulti             ojAlgo-MIP          Solved              201.316ms           230.295ms           55.0745ms           188186.5            
+mik-250-20-75-1     ojAlgo-MIP          Stable              8774.33ms           8287.44ms           904.349ms           -49716.0            
+neos-1425699        ojAlgo-MIP          Solved              1.22521ms           1.38613ms           0.329708ms          3.179699E9          
+gt2                 ojAlgo-MIP          Solved              74.4773ms           71.0162ms           49.5104ms           21166.0             
+p0548               ojAlgo-MIP          Stable              2058.2ms            2145.68ms           214.094ms           8691.0              
+fixnet3             ojAlgo-MIP          Solved              247.409ms           247.409ms           98.0273ms           51973.0             
+enlight_hard        ojAlgo-MIP          UNSTABLE            
+misc05              SSC-LP              Stable              199.499ms           168.681ms           34.6515ms           2984.5              
+vpm1                SSC-LP              Solved              129.144ms           139.914ms           106.348ms           20.0                
+gen                 SSC-LP              Solved              19.6672ms           19.6672ms           87.5137ms           112313.36           
+bienst2             ojAlgo-MIP          Solved              59588.4ms           59277.5ms           12338.9ms           54.6                
+enigma              SSC-LP              Solved              129.033ms           52.0359ms           99.0501ms           0.0                 
+vpm2                ojAlgo-MIP          Stable              26741.7ms           23691.1ms           3391.76ms           13.75               
+set1al              SSC-LP              Solved              75.1004ms           75.1004ms           25.9861ms           15869.75            
+rout                SSC-LP              Solved              84542.3ms           84542.3ms           26194.1ms           1077.56             
+neos-1425699        SSC-LP              Solved              1.40117ms           1.40117ms           4.37654ms           3.179699E9          
+p0201               ojAlgo-MIP          Solved              122.171ms           122.171ms           88.6906ms           7615.0              
+gt2                 SSC-LP              Solved              28.8529ms           30.1949ms           160.685ms           21166.0             
+bppc8-02            SSC-LP              Solved              2553.79ms           2947.4ms            853.015ms           507.0               
+mik-250-20-75-2     SSC-LP              Stable              28320.1ms           29139.1ms           1224.21ms           -50768.0            
+bell4               SSC-LP              Stable              175.529ms           191.13ms            27.7884ms           1.8541484E7         
+ran12x21            ojAlgo-MIP          Solved              294423.0ms          257011.0ms          109108.0ms          3664.0              
+fixnet4             ojAlgo-MIP          Solved              1238.0ms            1150.73ms           302.046ms           8936.0              
+aflow30a            ojAlgo-MIP          Stable              55987.5ms           55727.4ms           3637.9ms            1158.0              
+vpm2                SSC-LP              Stable              11006.0ms           11006.0ms           1394.63ms           13.75               
+neos-3610173-itata  ojAlgo-MIP          Solved              13241.2ms           10023.1ms           5067.66ms           148.0               
+vpm1                ojAlgo-MIP          Solved              30.7649ms           30.7662ms           52.7763ms           20.0                
+rout                ojAlgo-MIP          Solved              169341.0ms          198261.0ms          84648.0ms           1077.56             
+supportcase14       SSC-LP              Stable              46.4564ms           47.8561ms           5.00579ms           288.0               
+misc07              ojAlgo-MIP          Stable              4513.82ms           4741.44ms           304.936ms           2810.0              
+neos-5192052-neckar ojAlgo-MIP          Solved              2.91621ms           2.46571ms           0.533917ms          -1.167E7            
+ran13x13            SSC-LP              Solved              56257.5ms           55591.3ms           14234.9ms           3252.0              
+modglob             SSC-LP              Stable              32893.6ms           32893.6ms           1566.48ms           2.0740508E7         
+mik-250-20-75-3     SSC-LP              Stable              20851.3ms           23020.0ms           2772.72ms           -52242.0            
+beavma              ojAlgo-MIP          Stable              3984.86ms           3471.66ms           616.677ms           383285.0            
+air01               SSC-LP              Solved              3.6075ms            6.06883ms           3.56121ms           6796.0              
+dfn-gwin-UUM        SSC-LP              Stable              119401.0ms          119401.0ms          22005.5ms           38752.0             
+bell3a              ojAlgo-MIP          Stable              879.214ms           796.44ms            96.579ms            878430.32           
+mik-250-20-75-3     ojAlgo-MIP          Stable              13371.8ms           13371.8ms           2001.63ms           -52242.0            
+neos-3611689-kaihu  ojAlgo-MIP          Solved              8165.43ms           6343.13ms           1905.35ms           119.0               
+22433               SSC-LP              Stable              416.915ms           416.915ms           57.8477ms           21477.0             
+p0291               ojAlgo-MIP          Stable              19.3776ms           20.2974ms           3.17088ms           5223.749            
+ran13x13            ojAlgo-MIP          Stable              45293.3ms           48530.8ms           3915.51ms           3252.0              
+misc07              SSC-LP              Solved              5576.76ms           4608.61ms           1864.62ms           2810.0              
+pp08a               ojAlgo-MIP          Stable              25135.6ms           25135.6ms           3882.85ms           7350.0              
+fixnet6             ojAlgo-MIP          Solved              1893.09ms           1893.09ms           510.695ms           3983.0              
+p0201               SSC-LP              Solved              223.468ms           235.298ms           61.3752ms           7615.0              
+mik-250-20-75-2     ojAlgo-MIP          Solved              20548.0ms           13685.7ms           8861.3ms            -50768.0            
+supportcase14       ojAlgo-MIP          Solved              13.8103ms           14.0878ms           22.2242ms           288.0               
+bell3b              ojAlgo-MIP          Stable              595.44ms            504.082ms           98.3855ms           1.1786515E7         
+mik-250-20-75-4     SSC-LP              Stable              147495.0ms          144799.0ms          6255.07ms           -52301.0            
+air01               ojAlgo-MIP          Solved              9.94213ms           11.4503ms           12.3123ms           6796.0              
+p0548               SSC-LP              Stable              121.393ms           124.236ms           5.33121ms           8691.0              
+prod1               ojAlgo-MIP          Stable              15221.0ms           15221.0ms           1428.39ms           -56.0               
+neos-3611689-kaihu  SSC-LP              Solved              8861.44ms           8861.44ms           2123.62ms           119.0               
+aflow30a            SSC-LP              Stable              86979.8ms           86979.8ms           15177.1ms           1158.0              
+
+Iteration 4 with 64 model/solver pairs remaining 2026-12-18T14:49:46.048178Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              18.0418ms           18.0418ms           14.889ms            6484.25             
+egout               SSC-LP              Solved              6.633ms             7.24221ms           3.6025ms            568.1007            
+supportcase16       SSC-LP              Solved              37.8518ms           37.8518ms           54.2534ms           288.0               
+cracpb1             ojAlgo-MIP          Solved              28.439ms            28.439ms            47.9799ms           22199.0             
+blend2              SSC-LP              Solved              269.429ms           49405.5ms           51473.1ms           7.598985            
+rgn                 ojAlgo-MIP          Solved              106.7ms             119.681ms           82.6137ms           82.199999           
+neos-3610051-istra  ojAlgo-MIP          Solved              25292.0ms           19821.4ms           10034.8ms           49.0                
+fixnet6             SSC-LP              Solved              644.848ms           644.848ms           143.377ms           3983.0              
+egout               ojAlgo-MIP          Stable              20.7945ms           22.525ms            2.53242ms           568.1007            
+set1cl              SSC-LP              Solved              16.9123ms           16.9123ms           16.1603ms           6484.25             
+neos-5192052-neckar SSC-LP              Solved              2.18304ms           2.48625ms           1.66837ms           -1.167E7            
+p0282               SSC-LP              Solved              107.041ms           112.635ms           129.812ms           258411.0            
+prod2               ojAlgo-MIP          Solved              81631.8ms           74009.6ms           24778.1ms           -62.0               
+blend2              ojAlgo-MIP          Stable              445.015ms           445.015ms           71.7666ms           7.598985            
+supportcase16       ojAlgo-MIP          Solved              27.5365ms           32.1385ms           23.6893ms           288.0               
+22433               ojAlgo-MIP          Solved              88.9865ms           96.1666ms           39.9614ms           21477.0             
+mod008              ojAlgo-MIP          Stable              92.665ms            92.665ms            11.9598ms           307.0               
+mik-250-20-75-5     ojAlgo-MIP          Solved              13384.8ms           13384.8ms           4471.9ms            -51532.0            
+neos-3610040-iskar  ojAlgo-MIP          Solved              5341.6ms            5341.6ms            1583.38ms           37.0                
+misc03              ojAlgo-MIP          Stable              52.6199ms           57.1746ms           5.20662ms           3360.0              
+p0282               ojAlgo-MIP          Solved              108.903ms           108.903ms           40.5434ms           258411.0            
+23588               ojAlgo-MIP          Stable              315.478ms           315.478ms           38.0072ms           8090.0              
+ic97_tension        ojAlgo-MIP          Solved              184412.0ms          124984.0ms          76296.4ms           3942.0              
+enlight8            ojAlgo-MIP          Solved              2448.97ms           1031.18ms           1609.82ms           27.0                
+mod008              SSC-LP              Solved              90.3857ms           96.8296ms           94.7317ms           307.0               
+misc03              SSC-LP              Stable              94.0234ms           107.123ms           17.9736ms           3360.0              
+enlight8            SSC-LP              Solved              9125.29ms           16498.6ms           20046.9ms           27.0                
+fixnet3             SSC-LP              Solved              57.378ms            63.2426ms           20.6048ms           51973.0             
+neos-3611447-jijia  ojAlgo-MIP          Solved              9144.9ms            9144.9ms            2960.36ms           107.0               
+misc05              ojAlgo-MIP          Solved              80.5952ms           98.1322ms           33.1228ms           2984.5              
+gen                 ojAlgo-MIP          Solved              12.0695ms           12.4497ms           4.61446ms           112313.36           
+enigma              ojAlgo-MIP          Solved              25.6507ms           25.6507ms           27.9272ms           0.0                 
+set1al              ojAlgo-MIP          Stable              22.3087ms           22.3087ms           1.45117ms           15869.75            
+dcmulti             ojAlgo-MIP          Solved              187.658ms           201.316ms           42.6367ms           188186.5            
+neos-1425699        ojAlgo-MIP          Stable              1.21254ms           1.22521ms           0.173583ms          3.179699E9          
+gt2                 ojAlgo-MIP          Solved              79.4077ms           74.4773ms           54.4407ms           21166.0             
+fixnet3             ojAlgo-MIP          Solved              233.143ms           247.409ms           97.9183ms           51973.0             
+vpm1                SSC-LP              Stable              124.572ms           129.144ms           15.342ms            20.0                
+gen                 SSC-LP              Solved              15.1322ms           16.9976ms           4.53504ms           112313.36           
+graphdraw-gemcutter SSC-LP              Solved              115354.0ms          115354.0ms          47751.9ms           7118.5              
+enigma              SSC-LP              Solved              72.568ms            72.568ms            99.0501ms           0.0                 
+rout                SSC-LP              Solved              118711.0ms          99527.5ms           34169.1ms           1077.56             
+set1al              SSC-LP              Stable              73.5179ms           73.5179ms           7.25883ms           15869.75            
+neos-1425699        SSC-LP              Solved              0.9995ms            0.9995ms            0.424499ms          3.179699E9          
+p0201               ojAlgo-MIP          Solved              81.72ms             87.9901ms           40.451ms            7615.0              
+gt2                 SSC-LP              Stable              29.4709ms           29.4709ms           1.34196ms           21166.0             
+bppc8-02            SSC-LP              Solved              2809.93ms           2809.93ms           853.015ms           507.0               
+bienst2             ojAlgo-MIP          Stable              58821.7ms           59277.5ms           766.646ms           54.6                
+fixnet4             ojAlgo-MIP          Stable              1151.72ms           1151.72ms           87.2707ms           8936.0              
+ran13x13            SSC-LP              Solved              67820.4ms           56257.5ms           12229.0ms           3252.0              
+ran12x21            ojAlgo-MIP          UNSTABLE            
+vpm1                ojAlgo-MIP          Solved              81.9775ms           30.7662ms           51.2126ms           20.0                
+neos-5192052-neckar ojAlgo-MIP          Solved              8.22483ms           2.91621ms           5.84254ms           -1.167E7            
+air01               SSC-LP              Solved              12.803ms            6.06883ms           9.19554ms           6796.0              
+rout                ojAlgo-MIP          Solved              245209.0ms          245209.0ms          84648.0ms           1077.56             
+neos-3611689-kaihu  ojAlgo-MIP          Solved              6716.13ms           6716.13ms           1905.35ms           119.0               
+misc07              SSC-LP              Solved              4429.97ms           4429.97ms           1864.62ms           2810.0              
+fixnet6             ojAlgo-MIP          Stable              1608.34ms           1784.53ms           284.744ms           3983.0              
+p0201               SSC-LP              Solved              210.775ms           223.468ms           74.0681ms           7615.0              
+supportcase14       ojAlgo-MIP          Stable              16.484ms            14.0878ms           2.67363ms           288.0               
+air01               ojAlgo-MIP          Solved              16.9105ms           11.4503ms           6.96833ms           6796.0              
+neos-3610173-itata  ojAlgo-MIP          Solved              9686.51ms           9686.51ms           5067.66ms           148.0               
+mik-250-20-75-2     ojAlgo-MIP          Solved              13738.2ms           13738.2ms           8861.3ms            -50768.0            
+neos-3611689-kaihu  SSC-LP              Solved              7622.94ms           7622.94ms           2058.75ms           119.0               
+
+Iteration 5 with 48 model/solver pairs remaining 2026-12-18T15:03:19.628588Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              13.3138ms           16.1737ms           4.72804ms           6484.25             
+supportcase16       SSC-LP              Solved              35.925ms            35.925ms            8.15504ms           288.0               
+egout               SSC-LP              Stable              5.95883ms           6.633ms             1.28337ms           568.1007            
+cracpb1             ojAlgo-MIP          Stable              31.7604ms           28.439ms            4.8615ms            22199.0             
+prod2               ojAlgo-MIP          Stable              82259.7ms           81631.8ms           8250.07ms           -62.0               
+rgn                 ojAlgo-MIP          Stable              117.103ms           117.103ms           12.9814ms           82.199999           
+neos-3610051-istra  ojAlgo-MIP          Solved              16175.3ms           16175.3ms           10034.8ms           49.0                
+fixnet6             SSC-LP              Solved              576.257ms           644.848ms           138.967ms           3983.0              
+set1cl              SSC-LP              Stable              16.1325ms           16.3071ms           0.779833ms          6484.25             
+neos-5192052-neckar SSC-LP              Solved              1.85321ms           2.18304ms           0.633042ms          -1.167E7            
+p0282               SSC-LP              Stable              95.4789ms           107.041ms           17.1566ms           258411.0            
+blend2              SSC-LP              Solved              54646.8ms           51742.5ms           54377.3ms           7.598985            
+supportcase16       ojAlgo-MIP          Solved              25.597ms            27.5365ms           25.6289ms           288.0               
+22433               ojAlgo-MIP          Solved              88.7408ms           88.9865ms           40.2071ms           21477.0             
+mik-250-20-75-5     ojAlgo-MIP          Solved              11968.5ms           13384.8ms           3125.95ms           -51532.0            
+neos-3610040-iskar  ojAlgo-MIP          Stable              5910.54ms           5910.54ms           656.679ms           37.0                
+p0282               ojAlgo-MIP          Stable              108.144ms           108.144ms           9.88138ms           258411.0            
+enlight8            SSC-LP              Solved              15731.6ms           15731.6ms           20046.9ms           27.0                
+enlight8            ojAlgo-MIP          Solved              1434.23ms           1434.23ms           1609.82ms           27.0                
+mod008              SSC-LP              Solved              89.0352ms           90.3857ms           96.0822ms           307.0               
+ic97_tension        ojAlgo-MIP          Solved              171370.0ms          171370.0ms          59427.3ms           3942.0              
+fixnet3             SSC-LP              Stable              57.985ms            57.985ms            5.86463ms           51973.0             
+misc05              ojAlgo-MIP          Solved              101.558ms           98.1322ms           20.963ms            2984.5              
+gen                 ojAlgo-MIP          Solved              17.252ms            12.4497ms           5.18242ms           112313.36           
+enigma              ojAlgo-MIP          Solved              93.4832ms           45.3143ms           67.8325ms           0.0                 
+dcmulti             ojAlgo-MIP          Stable              218.718ms           201.316ms           31.0596ms           188186.5            
+gt2                 ojAlgo-MIP          Stable              72.0637ms           74.4773ms           7.34396ms           21166.0             
+fixnet3             ojAlgo-MIP          Stable              248.174ms           247.409ms           15.0308ms           51973.0             
+gen                 SSC-LP              Solved              16.6805ms           16.6805ms           4.53504ms           112313.36           
+rout                SSC-LP              Solved              83784.8ms           84542.3ms           34926.5ms           1077.56             
+graphdraw-gemcutter SSC-LP              Solved              118702.0ms          115354.0ms          49579.4ms           7118.5              
+neos-1425699        SSC-LP              Solved              0.685042ms          0.9995ms            0.716124ms          3.179699E9          
+p0201               ojAlgo-MIP          Solved              103.096ms           103.096ms           40.451ms            7615.0              
+enigma              SSC-LP              Solved              115.54ms            115.54ms            56.4648ms           0.0                 
+bppc8-02            SSC-LP              Stable              2536.61ms           2553.79ms           273.322ms           507.0               
+neos-3611447-jijia  ojAlgo-MIP          Stable              9726.76ms           9726.76ms           1994.74ms           107.0               
+ran13x13            SSC-LP              Solved              73102.4ms           67820.4ms           16844.9ms           3252.0              
+vpm1                ojAlgo-MIP          Solved              29.46ms             30.7649ms           52.5175ms           20.0                
+neos-5192052-neckar ojAlgo-MIP          Solved              2.43092ms           2.91621ms           5.79392ms           -1.167E7            
+air01               SSC-LP              Solved              3.70154ms           3.70154ms           9.19554ms           6796.0              
+misc07              SSC-LP              Solved              3706.75ms           4429.97ms           1870.02ms           2810.0              
+neos-3610173-itata  ojAlgo-MIP          Solved              7280.87ms           9686.51ms           5960.36ms           148.0               
+neos-3611689-kaihu  ojAlgo-MIP          Solved              9005.82ms           8165.43ms           2289.69ms           119.0               
+p0201               SSC-LP              Solved              278.597ms           223.468ms           67.8217ms           7615.0              
+air01               ojAlgo-MIP          Solved              8.71133ms           9.94213ms           8.19912ms           6796.0              
+mik-250-20-75-2     ojAlgo-MIP          Solved              17202.9ms           17202.9ms           6809.82ms           -50768.0            
+neos-3611689-kaihu  SSC-LP              Solved              11548.0ms           8861.44ms           3925.02ms           119.0               
+rout                ojAlgo-MIP          UNSTABLE            
+
+Iteration 6 with 33 model/solver pairs remaining 2026-12-18T15:14:24.229129Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              28.5433ms           18.0418ms           15.2295ms           6484.25             
+supportcase16       SSC-LP              Solved              85.6155ms           37.8518ms           49.6905ms           288.0               
+ic97_tension        ojAlgo-MIP          Solved              121436.0ms          171370.0ms          62975.4ms           3942.0              
+fixnet6             SSC-LP              Stable              553.684ms           576.257ms           91.1635ms           3983.0              
+neos-5192052-neckar SSC-LP              Solved              3.24125ms           2.18304ms           1.38804ms           -1.167E7            
+neos-3610051-istra  ojAlgo-MIP          Solved              13388.3ms           16175.3ms           11903.7ms           49.0                
+supportcase16       ojAlgo-MIP          Solved              35.1305ms           27.5365ms           9.5335ms            288.0               
+22433               ojAlgo-MIP          Stable              93.9448ms           88.9865ms           5.20404ms           21477.0             
+blend2              SSC-LP              Solved              57470.7ms           54646.8ms           57201.2ms           7.598985            
+enlight8            ojAlgo-MIP          Solved              1781.47ms           1781.47ms           1014.74ms           27.0                
+mik-250-20-75-5     ojAlgo-MIP          Stable              11947.8ms           11968.5ms           1437.03ms           -51532.0            
+mod008              SSC-LP              Stable              102.413ms           90.3857ms           13.3782ms           307.0               
+misc05              ojAlgo-MIP          Solved              75.7827ms           80.5952ms           25.7755ms           2984.5              
+gen                 ojAlgo-MIP          Solved              16.452ms            16.452ms            5.18242ms           112313.36           
+enigma              ojAlgo-MIP          Solved              23.4663ms           25.6507ms           70.0168ms           0.0                 
+gen                 SSC-LP              Solved              19.0649ms           16.6805ms           3.93275ms           112313.36           
+graphdraw-gemcutter SSC-LP              Solved              95334.7ms           115354.0ms          23367.4ms           7118.5              
+enigma              SSC-LP              Solved              97.8904ms           97.8904ms           42.972ms            0.0                 
+neos-1425699        SSC-LP              Solved              1.12183ms           0.9995ms            0.436791ms          3.179699E9          
+p0201               ojAlgo-MIP          Solved              83.8156ms           83.8156ms           21.3763ms           7615.0              
+enlight8            SSC-LP              Solved              10797.3ms           10797.3ms           6606.34ms           27.0                
+rout                SSC-LP              Solved              83932.9ms           83932.9ms           34926.5ms           1077.56             
+vpm1                ojAlgo-MIP          Solved              36.0289ms           36.0289ms           52.5175ms           20.0                
+neos-5192052-neckar ojAlgo-MIP          Solved              2.35321ms           2.43092ms           5.87162ms           -1.167E7            
+air01               SSC-LP              Solved              4.42979ms           4.42979ms           9.1015ms            6796.0              
+neos-3610173-itata  ojAlgo-MIP          Solved              9271.15ms           9271.15ms           2405.64ms           148.0               
+ran13x13            SSC-LP              Solved              53335.4ms           67820.4ms           19767.0ms           3252.0              
+misc07              SSC-LP              Solved              3120.63ms           3706.75ms           1309.33ms           2810.0              
+p0201               SSC-LP              Solved              257.622ms           257.622ms           67.8217ms           7615.0              
+air01               ojAlgo-MIP          Solved              10.3067ms           10.3067ms           8.19912ms           6796.0              
+neos-3611689-kaihu  ojAlgo-MIP          Solved              6530.76ms           6716.13ms           2475.06ms           119.0               
+mik-250-20-75-2     ojAlgo-MIP          Solved              15186.8ms           15186.8ms           3464.7ms            -50768.0            
+neos-3611689-kaihu  SSC-LP              Solved              5901.1ms            7622.94ms           5646.87ms           119.0               
+
+Iteration 7 with 29 model/solver pairs remaining 2026-12-18T15:22:14.043571Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              13.9744ms           13.9744ms           15.2295ms           6484.25             
+supportcase16       SSC-LP              Solved              27.8813ms           35.925ms            57.7343ms           288.0               
+neos-3610051-istra  ojAlgo-MIP          Stable              14327.7ms           14327.7ms           2786.97ms           49.0                
+neos-5192052-neckar SSC-LP              Solved              4.32038ms           3.24125ms           2.46717ms           -1.167E7            
+supportcase16       ojAlgo-MIP          Solved              27.3795ms           27.3795ms           9.5335ms            288.0               
+blend2              SSC-LP              Solved              308.711ms           54646.8ms           57162.0ms           7.598985            
+ic97_tension        ojAlgo-MIP          Solved              147956.0ms          147956.0ms          49934.0ms           3942.0              
+enlight8            SSC-LP              Solved              14272.5ms           14272.5ms           4934.33ms           27.0                
+misc05              ojAlgo-MIP          Solved              105.505ms           101.558ms           29.7225ms           2984.5              
+gen                 ojAlgo-MIP          Stable              16.5211ms           16.5211ms           0.799958ms          112313.36           
+enigma              ojAlgo-MIP          Solved              27.9267ms           27.9267ms           70.0168ms           0.0                 
+gen                 SSC-LP              Solved              34.3378ms           19.0649ms           17.6573ms           112313.36           
+enlight8            ojAlgo-MIP          Solved              889.317ms           1434.23ms           892.148ms           27.0                
+enigma              SSC-LP              Solved              55.7899ms           97.8904ms           59.75ms             0.0                 
+neos-1425699        SSC-LP              Solved              0.804709ms          0.804709ms          0.436791ms          3.179699E9          
+p0201               ojAlgo-MIP          Solved              76.1949ms           83.8156ms           26.9014ms           7615.0              
+graphdraw-gemcutter SSC-LP              Solved              100662.0ms          100662.0ms          23367.4ms           7118.5              
+neos-3610173-itata  ojAlgo-MIP          Solved              9131.12ms           9131.12ms           1990.29ms           148.0               
+vpm1                ojAlgo-MIP          Solved              28.7669ms           29.46ms             7.262ms             20.0                
+neos-5192052-neckar ojAlgo-MIP          Stable              2.10688ms           2.35321ms           0.324042ms          -1.167E7            
+air01               SSC-LP              Stable              4.18742ms           4.18742ms           0.72825ms           6796.0              
+rout                SSC-LP              Stable              91228.8ms           83932.9ms           7444.0ms            1077.56             
+ran13x13            SSC-LP              Solved              46994.6ms           53335.4ms           26107.8ms           3252.0              
+misc07              SSC-LP              Solved              4239.41ms           3706.75ms           1118.78ms           2810.0              
+p0201               SSC-LP              Stable              252.3ms             257.622ms           26.2968ms           7615.0              
+air01               ojAlgo-MIP          Solved              8.33137ms           8.71133ms           1.97529ms           6796.0              
+neos-3611689-kaihu  ojAlgo-MIP          Solved              5975.48ms           6530.76ms           3030.34ms           119.0               
+neos-3611689-kaihu  SSC-LP              Solved              6552.35ms           6552.35ms           5646.87ms           119.0               
+mik-250-20-75-2     ojAlgo-MIP          Solved              14017.9ms           15186.8ms           3184.93ms           -50768.0            
+
+Iteration 8 with 23 model/solver pairs remaining 2026-12-18T15:30:42.987107Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+supportcase16       SSC-LP              Solved              29.4843ms           29.4843ms           57.7343ms           288.0               
+set1cl              ojAlgo-MIP          Solved              40.5378ms           28.5433ms           26.5634ms           6484.25             
+neos-5192052-neckar SSC-LP              Solved              7.90546ms           4.32038ms           4.66421ms           -1.167E7            
+supportcase16       ojAlgo-MIP          Solved              58.7971ms           35.1305ms           31.4176ms           288.0               
+enlight8            SSC-LP              Solved              15289.9ms           14272.5ms           4492.57ms           27.0                
+blend2              SSC-LP              Solved              54078.4ms           54078.4ms           57162.0ms           7.598985            
+enlight8            ojAlgo-MIP          Solved              1133.93ms           1133.93ms           892.148ms           27.0                
+misc05              ojAlgo-MIP          Solved              89.122ms            89.122ms            29.7225ms           2984.5              
+enigma              ojAlgo-MIP          Solved              32.8074ms           27.9267ms           9.34108ms           0.0                 
+gen                 SSC-LP              Solved              23.7573ms           23.7573ms           15.2729ms           112313.36           
+enigma              SSC-LP              Solved              26.9191ms           55.7899ms           70.9713ms           0.0                 
+neos-1425699        SSC-LP              Solved              1.556ms             1.12183ms           0.751291ms          3.179699E9          
+p0201               ojAlgo-MIP          Solved              107.887ms           83.8156ms           31.6917ms           7615.0              
+ic97_tension        ojAlgo-MIP          Solved              195595.0ms          147956.0ms          74158.9ms           3942.0              
+neos-3610173-itata  ojAlgo-MIP          Stable              7625.66ms           9131.12ms           1645.49ms           148.0               
+vpm1                ojAlgo-MIP          Solved              31.644ms            31.644ms            7.262ms             20.0                
+graphdraw-gemcutter SSC-LP              Stable              96714.6ms           96714.6ms           5327.13ms           7118.5              
+misc07              SSC-LP              Solved              7160.73ms           4239.41ms           4040.1ms            2810.0              
+neos-3611689-kaihu  ojAlgo-MIP          Solved              5208.47ms           5975.48ms           1322.29ms           119.0               
+air01               ojAlgo-MIP          Solved              12.5411ms           10.3067ms           4.20971ms           6796.0              
+ran13x13            SSC-LP              Stable              53106.0ms           53106.0ms           6340.79ms           3252.0              
+neos-3611689-kaihu  SSC-LP              Solved              8224.83ms           6552.35ms           2323.74ms           119.0               
+mik-250-20-75-2     ojAlgo-MIP          Solved              12153.6ms           14017.9ms           3033.22ms           -50768.0            
+
+Iteration 9 with 20 model/solver pairs remaining 2026-12-18T15:36:32.770027Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              15.8582ms           15.8582ms           26.5634ms           6484.25             
+supportcase16       SSC-LP              Solved              36.4588ms           29.4843ms           8.57754ms           288.0               
+neos-5192052-neckar SSC-LP              Solved              2.03767ms           4.32038ms           5.86779ms           -1.167E7            
+supportcase16       ojAlgo-MIP          Solved              22.949ms            27.3795ms           35.8482ms           288.0               
+enlight8            SSC-LP              Solved              6033.85ms           14272.5ms           9256.03ms           27.0                
+enlight8            ojAlgo-MIP          Solved              686.134ms           889.317ms           447.793ms           27.0                
+misc05              ojAlgo-MIP          Solved              78.8575ms           89.122ms            26.6477ms           2984.5              
+enigma              ojAlgo-MIP          Solved              44.0636ms           32.8074ms           16.1369ms           0.0                 
+gen                 SSC-LP              Solved              14.1695ms           23.7573ms           20.1683ms           112313.36           
+enigma              SSC-LP              Solved              120.747ms           55.7899ms           93.8282ms           0.0                 
+neos-1425699        SSC-LP              Solved              0.682792ms          0.804709ms          0.873208ms          3.179699E9          
+p0201               ojAlgo-MIP          Solved              84.5569ms           84.5569ms           31.6917ms           7615.0              
+vpm1                ojAlgo-MIP          Stable              26.5271ms           28.7669ms           5.11696ms           20.0                
+misc07              SSC-LP              Solved              4894.28ms           4894.28ms           2921.32ms           2810.0              
+blend2              SSC-LP              Solved              50154.2ms           50154.2ms           53769.7ms           7.598985            
+ic97_tension        ojAlgo-MIP          Solved              226013.0ms          195595.0ms          78057.5ms           3942.0              
+air01               ojAlgo-MIP          Solved              8.77579ms           8.77579ms           4.20971ms           6796.0              
+neos-3611689-kaihu  ojAlgo-MIP          Solved              7698.87ms           5975.48ms           2490.4ms            119.0               
+neos-3611689-kaihu  SSC-LP              Solved              9354.09ms           8224.83ms           2801.74ms           119.0               
+mik-250-20-75-2     ojAlgo-MIP          Stable              14639.3ms           14017.9ms           2485.68ms           -50768.0            
+
+Iteration 10 with 18 model/solver pairs remaining 2026-12-18T15:41:19.982001Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              14.9873ms           15.8582ms           25.5505ms           6484.25             
+supportcase16       SSC-LP              Solved              33.5213ms           33.5213ms           6.9745ms            288.0               
+neos-5192052-neckar SSC-LP              Solved              2.38008ms           2.38008ms           5.86779ms           -1.167E7            
+supportcase16       ojAlgo-MIP          Solved              38.5872ms           38.5872ms           35.8482ms           288.0               
+enlight8            SSC-LP              Solved              12784.1ms           12784.1ms           9256.03ms           27.0                
+ic97_tension        ojAlgo-MIP          Solved              155755.0ms          195595.0ms          70258.3ms           3942.0              
+misc05              ojAlgo-MIP          Stable              73.6469ms           78.8575ms           15.475ms            2984.5              
+enigma              ojAlgo-MIP          Solved              44.4078ms           44.0636ms           11.6004ms           0.0                 
+gen                 SSC-LP              Solved              14.1169ms           14.1695ms           9.64037ms           112313.36           
+enigma              SSC-LP              Solved              38.5864ms           38.5864ms           93.8282ms           0.0                 
+neos-1425699        SSC-LP              Solved              0.693833ms          0.693833ms          0.873208ms          3.179699E9          
+p0201               ojAlgo-MIP          Solved              78.1348ms           84.5569ms           29.7518ms           7615.0              
+misc07              SSC-LP              Solved              4595.51ms           4894.28ms           2565.22ms           2810.0              
+enlight8            ojAlgo-MIP          Solved              1953.24ms           1133.93ms           1267.1ms            27.0                
+air01               ojAlgo-MIP          Solved              6.49975ms           8.77579ms           6.04133ms           6796.0              
+blend2              SSC-LP              Solved              366.7ms             50154.2ms           53711.7ms           7.598985            
+neos-3611689-kaihu  SSC-LP              Stable              8656.93ms           8656.93ms           1129.26ms           119.0               
+neos-3611689-kaihu  ojAlgo-MIP          Solved              7067.74ms           7067.74ms           2490.4ms            119.0               
+
+Iteration 11 with 16 model/solver pairs remaining 2026-12-18T15:44:55.462611Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+supportcase16       SSC-LP              Stable              34.7106ms           34.7106ms           2.9375ms            288.0               
+set1cl              ojAlgo-MIP          Solved              66.6889ms           15.8582ms           51.7016ms           6484.25             
+neos-5192052-neckar SSC-LP              Solved              2.56242ms           2.38008ms           0.524749ms          -1.167E7            
+supportcase16       ojAlgo-MIP          Solved              97.0457ms           38.5872ms           74.0968ms           288.0               
+blend2              SSC-LP              Solved              406.525ms           406.525ms           49787.5ms           7.598985            
+enlight8            ojAlgo-MIP          Solved              1628.68ms           1628.68ms           1267.1ms            27.0                
+enigma              ojAlgo-MIP          Stable              49.9757ms           44.4078ms           5.91217ms           0.0                 
+gen                 SSC-LP              Stable              16.3817ms           14.1695ms           2.26479ms           112313.36           
+enigma              SSC-LP              Solved              36.1545ms           38.5864ms           84.5928ms           0.0                 
+neos-1425699        SSC-LP              Solved              1.22183ms           0.693833ms          0.539041ms          3.179699E9          
+p0201               ojAlgo-MIP          Stable              83.8733ms           83.8733ms           6.42212ms           7615.0              
+misc07              SSC-LP              Stable              4719.84ms           4719.84ms           298.768ms           2810.0              
+enlight8            SSC-LP              Solved              14253.3ms           12784.1ms           8219.41ms           27.0                
+air01               ojAlgo-MIP          Solved              114.993ms           8.77579ms           108.493ms           6796.0              
+neos-3611689-kaihu  ojAlgo-MIP          Solved              6190.29ms           7067.74ms           1508.59ms           119.0               
+ic97_tension        ojAlgo-MIP          Solved              256727.0ms          226013.0ms          100972.0ms          3942.0              
+
+Iteration 12 with 11 model/solver pairs remaining 2026-12-18T15:49:12.332957Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              37.7986ms           37.7986ms           51.7016ms           6484.25             
+neos-5192052-neckar SSC-LP              Solved              7.39717ms           2.56242ms           5.01708ms           -1.167E7            
+supportcase16       ojAlgo-MIP          Solved              61.2695ms           61.2695ms           58.4585ms           288.0               
+blend2              SSC-LP              Solved              312.46ms            366.7ms             94.0647ms           7.598985            
+enlight8            ojAlgo-MIP          Solved              1283.72ms           1628.68ms           669.52ms            27.0                
+enigma              SSC-LP              Solved              26.5338ms           36.1545ms           12.0526ms           0.0                 
+neos-1425699        SSC-LP              Solved              0.672917ms          0.693833ms          0.548916ms          3.179699E9          
+enlight8            SSC-LP              Solved              8692.98ms           12784.1ms           5560.29ms           27.0                
+air01               ojAlgo-MIP          Solved              15.1892ms           15.1892ms           108.493ms           6796.0              
+ic97_tension        ojAlgo-MIP          Solved              159310.0ms          159310.0ms          100972.0ms          3942.0              
+neos-3611689-kaihu  ojAlgo-MIP          Stable              7052.62ms           7052.62ms           877.451ms           119.0               
+
+Iteration 13 with 10 model/solver pairs remaining 2026-12-18T15:52:03.168653Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              15.3446ms           37.7986ms           51.3443ms           6484.25             
+neos-5192052-neckar SSC-LP              Solved              2.26354ms           2.56242ms           5.13363ms           -1.167E7            
+supportcase16       ojAlgo-MIP          Solved              23.6668ms           61.2695ms           73.3789ms           288.0               
+ic97_tension        ojAlgo-MIP          Solved              110642.0ms          159310.0ms          146085.0ms          3942.0              
+blend2              SSC-LP              Solved              48227.6ms           406.525ms           47915.1ms           7.598985            
+enlight8            SSC-LP              Solved              20442.4ms           14253.3ms           11749.5ms           27.0                
+neos-1425699        SSC-LP              Solved              0.8485ms            0.8485ms            0.548916ms          3.179699E9          
+air01               ojAlgo-MIP          Solved              7.99392ms           15.1892ms           106.999ms           6796.0              
+enigma              SSC-LP              Solved              75.8797ms           36.1545ms           49.3459ms           0.0                 
+enlight8            ojAlgo-MIP          Solved              2172.88ms           1628.68ms           889.164ms           27.0                
+
+Iteration 14 with 10 model/solver pairs remaining 2026-12-18T15:54:56.098348Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              19.885ms            19.885ms            22.454ms            6484.25             
+neos-5192052-neckar SSC-LP              Solved              2.41008ms           2.41008ms           5.13363ms           -1.167E7            
+supportcase16       ojAlgo-MIP          Solved              48.758ms            48.758ms            37.6027ms           288.0               
+blend2              SSC-LP              Solved              274.271ms           312.46ms            47953.3ms           7.598985            
+enlight8            SSC-LP              Solved              12542.5ms           12542.5ms           11749.5ms           27.0                
+ic97_tension        ojAlgo-MIP          Solved              152423.0ms          152423.0ms          48668.2ms           3942.0              
+neos-1425699        SSC-LP              Solved              0.625ms             0.672917ms          0.2235ms            3.179699E9          
+air01               ojAlgo-MIP          Solved              7.23458ms           7.99392ms           7.95467ms           6796.0              
+enigma              SSC-LP              Solved              76.5242ms           75.8797ms           49.9904ms           0.0                 
+enlight8            ojAlgo-MIP          Solved              992.01ms            1283.72ms           1180.87ms           27.0                
+
+Iteration 15 with 10 model/solver pairs remaining 2026-12-18T15:59:09.669966Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              42.6692ms           19.885ms            27.3246ms           6484.25             
+neos-5192052-neckar SSC-LP              Solved              8.14917ms           2.41008ms           5.88562ms           -1.167E7            
+supportcase16       ojAlgo-MIP          Solved              89.704ms            48.758ms            66.0372ms           288.0               
+blend2              SSC-LP              Solved              332.006ms           332.006ms           47953.3ms           7.598985            
+enlight8            ojAlgo-MIP          Solved              1607.75ms           1607.75ms           1180.87ms           27.0                
+enlight8            SSC-LP              Solved              14232.1ms           14232.1ms           7899.97ms           27.0                
+neos-1425699        SSC-LP              Solved              1.29183ms           0.8485ms            0.666833ms          3.179699E9          
+air01               ojAlgo-MIP          Solved              18.7931ms           7.99392ms           11.5585ms           6796.0              
+enigma              SSC-LP              Stable              87.7415ms           76.5242ms           11.8618ms           0.0                 
+ic97_tension        ojAlgo-MIP          Solved              251683.0ms          152423.0ms          141041.0ms          3942.0              
+
+Iteration 16 with 9 model/solver pairs remaining 2026-12-18T16:03:21.552760Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              42.4076ms           42.4076ms           22.7842ms           6484.25             
+neos-5192052-neckar SSC-LP              Solved              7.96733ms           7.96733ms           5.73908ms           -1.167E7            
+supportcase16       ojAlgo-MIP          Solved              71.519ms            71.519ms            40.9461ms           288.0               
+blend2              SSC-LP              Solved              358.892ms           332.006ms           84.6211ms           7.598985            
+enlight8            SSC-LP              Stable              11898.3ms           12542.5ms           2333.81ms           27.0                
+neos-1425699        SSC-LP              Solved              1.81942ms           1.29183ms           1.19442ms           3.179699E9          
+air01               ojAlgo-MIP          Solved              17.9507ms           17.9507ms           11.5585ms           6796.0              
+ic97_tension        ojAlgo-MIP          Solved              158751.0ms          158751.0ms          99260.1ms           3942.0              
+enlight8            ojAlgo-MIP          Solved              1585.06ms           1585.06ms           615.743ms           27.0                
+
+Iteration 17 with 8 model/solver pairs remaining 2026-12-18T16:06:00.708192Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              20.6477ms           42.4076ms           22.0215ms           6484.25             
+neos-5192052-neckar SSC-LP              Stable              6.66792ms           7.96733ms           1.48125ms           -1.167E7            
+supportcase16       ojAlgo-MIP          Solved              62.9091ms           71.519ms            26.795ms            288.0               
+enlight8            ojAlgo-MIP          Solved              2023.86ms           1607.75ms           438.8ms             27.0                
+neos-1425699        SSC-LP              Solved              2.65996ms           1.81942ms           1.36813ms           3.179699E9          
+air01               ojAlgo-MIP          Solved              7.20496ms           17.9507ms           11.5881ms           6796.0              
+blend2              SSC-LP              Solved              49883.7ms           358.892ms           49551.7ms           7.598985            
+ic97_tension        ojAlgo-MIP          Solved              161981.0ms          161981.0ms          92931.6ms           3942.0              
+
+Iteration 18 with 7 model/solver pairs remaining 2026-12-18T16:08:42.698293Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              54.0715ms           42.4076ms           33.4238ms           6484.25             
+supportcase16       ojAlgo-MIP          Solved              50.0528ms           62.9091ms           21.4663ms           288.0               
+enlight8            ojAlgo-MIP          Solved              2136.09ms           2023.86ms           551.023ms           27.0                
+neos-1425699        SSC-LP              Solved              1.17904ms           1.81942ms           1.48092ms           3.179699E9          
+air01               ojAlgo-MIP          Solved              10.5116ms           10.5116ms           10.7457ms           6796.0              
+blend2              SSC-LP              Solved              365.027ms           365.027ms           49524.8ms           7.598985            
+ic97_tension        ojAlgo-MIP          Stable              145364.0ms          158751.0ms          16616.7ms           3942.0              
+
+Iteration 19 with 6 model/solver pairs remaining 2026-12-18T16:11:08.067999Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Solved              14.7405ms           20.6477ms           39.331ms            6484.25             
+supportcase16       ojAlgo-MIP          Solved              49.3285ms           50.0528ms           13.5805ms           288.0               
+neos-1425699        SSC-LP              Solved              3.84429ms           2.65996ms           2.66525ms           3.179699E9          
+air01               ojAlgo-MIP          Solved              18.7771ms           10.5116ms           11.5721ms           6796.0              
+enlight8            ojAlgo-MIP          Solved              1059.5ms            2023.86ms           1076.58ms           27.0                
+blend2              SSC-LP              Solved              234.206ms           365.027ms           49649.5ms           7.598985            
+
+Iteration 20 with 6 model/solver pairs remaining 2026-12-18T16:11:59.469996Z
+Model               Solver              Status              Time                Median              Range               Value               
+--------------------------------------------------------------------------------------------------------------------------------------------
+set1cl              ojAlgo-MIP          Capped              13.5606ms           14.7405ms           40.5109ms           6484.25             
+supportcase16       ojAlgo-MIP          Stable              47.4175ms           49.3285ms           2.63525ms           288.0               
+neos-1425699        SSC-LP              Capped              3.33804ms           3.33804ms           2.66525ms           3.179699E9          
+air01               ojAlgo-MIP          Capped              10.8945ms           10.8945ms           8.26546ms           6796.0              
+enlight8            ojAlgo-MIP          Capped              1606.03ms           1606.03ms           1076.58ms           27.0                
+blend2              SSC-LP              Capped              46794.8ms           365.027ms           46560.6ms           7.598985            
+
+Final Results
+Model               Solver              Status              Time                
+================================================================================
+22433               SSC-LP              OPTIMAL             416.915ms           
+22433               ojAlgo-MIP          OPTIMAL             88.9865ms           
+23588               SSC-LP              OPTIMAL             549.632ms           
+23588               ojAlgo-MIP          OPTIMAL             315.478ms           
+aflow30a            SSC-LP              OPTIMAL             86979.8ms           
+aflow30a            ojAlgo-MIP          OPTIMAL             55727.4ms           
+air01               SSC-LP              OPTIMAL             4.18742ms           
+air01               ojAlgo-MIP          OPTIMAL             10.8945ms           
+beavma              SSC-LP              TIMEOUT             
+beavma              ojAlgo-MIP          OPTIMAL             3471.66ms           
+bell3a              SSC-LP              OPTIMAL             949.732ms           
+bell3a              ojAlgo-MIP          OPTIMAL             796.44ms            
+bell3b              SSC-LP              OPTIMAL             264.217ms           
+bell3b              ojAlgo-MIP          OPTIMAL             504.082ms           
+bell4               SSC-LP              OPTIMAL             191.13ms            
+bell4               ojAlgo-MIP          TIMEOUT             
+bell5               SSC-LP              OPTIMAL             12485.8ms           
+bell5               ojAlgo-MIP          OPTIMAL             1009.81ms           
+bienst1             SSC-LP              TIMEOUT             
+bienst1             ojAlgo-MIP          OPTIMAL             6523.26ms           
+bienst2             SSC-LP              TIMEOUT             
+bienst2             ojAlgo-MIP          OPTIMAL             59277.5ms           
+blend2              SSC-LP              OPTIMAL             365.027ms           
+blend2              ojAlgo-MIP          OPTIMAL             445.015ms           
+bppc8-02            SSC-LP              OPTIMAL             2553.79ms           
+bppc8-02            ojAlgo-MIP          OPTIMAL             591.865ms           
+cracpb1             SSC-LP              FAILED              
+cracpb1             ojAlgo-MIP          OPTIMAL             28.439ms            
+dcmulti             SSC-LP              OPTIMAL             273.79ms            
+dcmulti             ojAlgo-MIP          OPTIMAL             201.316ms           
+dfn-gwin-UUM        SSC-LP              OPTIMAL             119401.0ms          
+dfn-gwin-UUM        ojAlgo-MIP          TIMEOUT             
+egout               SSC-LP              OPTIMAL             6.633ms             
+egout               ojAlgo-MIP          OPTIMAL             22.525ms            
+enigma              SSC-LP              OPTIMAL             76.5242ms           
+enigma              ojAlgo-MIP          OPTIMAL             44.4078ms           
+enlight13           SSC-LP              TIMEOUT             
+enlight13           ojAlgo-MIP          TIMEOUT             
+enlight8            SSC-LP              OPTIMAL             12542.5ms           
+enlight8            ojAlgo-MIP          OPTIMAL             1606.03ms           
+enlight_hard        SSC-LP              TIMEOUT             
+enlight_hard        ojAlgo-MIP          UNSTABLE            
+exp-1-500-5-5       SSC-LP              TIMEOUT             
+exp-1-500-5-5       ojAlgo-MIP          TIMEOUT             
+f2gap40400          SSC-LP              OPTIMAL             427.836ms           
+f2gap40400          ojAlgo-MIP          OPTIMAL             69.5041ms           
+fixnet3             SSC-LP              OPTIMAL             57.985ms            
+fixnet3             ojAlgo-MIP          OPTIMAL             247.409ms           
+fixnet4             SSC-LP              OPTIMAL             302.673ms           
+fixnet4             ojAlgo-MIP          OPTIMAL             1151.72ms           
+fixnet6             SSC-LP              OPTIMAL             576.257ms           
+fixnet6             ojAlgo-MIP          OPTIMAL             1784.53ms           
+gen                 SSC-LP              OPTIMAL             14.1695ms           
+gen                 ojAlgo-MIP          OPTIMAL             16.5211ms           
+graphdraw-gemcutter SSC-LP              OPTIMAL             96714.6ms           
+graphdraw-gemcutter ojAlgo-MIP          OPTIMAL             275885.0ms          
+gsvm2rl3            SSC-LP              TIMEOUT             
+gsvm2rl3            ojAlgo-MIP          TIMEOUT             
+gt2                 SSC-LP              OPTIMAL             29.4709ms           
+gt2                 ojAlgo-MIP          OPTIMAL             74.4773ms           
+ic97_tension        SSC-LP              TIMEOUT             
+ic97_tension        ojAlgo-MIP          OPTIMAL             158751.0ms          
+mas76               SSC-LP              OPTIMAL             8759.11ms           
+mas76               ojAlgo-MIP          OPTIMAL             13322.4ms           
+mik-250-1-100-1     SSC-LP              TIMEOUT             
+mik-250-1-100-1     ojAlgo-MIP          TIMEOUT             
+mik-250-20-75-1     SSC-LP              OPTIMAL             20416.9ms           
+mik-250-20-75-1     ojAlgo-MIP          OPTIMAL             8287.44ms           
+mik-250-20-75-2     SSC-LP              OPTIMAL             29139.1ms           
+mik-250-20-75-2     ojAlgo-MIP          OPTIMAL             14017.9ms           
+mik-250-20-75-3     SSC-LP              OPTIMAL             23020.0ms           
+mik-250-20-75-3     ojAlgo-MIP          OPTIMAL             13371.8ms           
+mik-250-20-75-4     SSC-LP              OPTIMAL             144799.0ms          
+mik-250-20-75-4     ojAlgo-MIP          OPTIMAL             68039.5ms           
+mik-250-20-75-5     SSC-LP              OPTIMAL             32059.0ms           
+mik-250-20-75-5     ojAlgo-MIP          OPTIMAL             11968.5ms           
+misc03              SSC-LP              OPTIMAL             107.123ms           
+misc03              ojAlgo-MIP          OPTIMAL             57.1746ms           
+misc05              SSC-LP              OPTIMAL             168.681ms           
+misc05              ojAlgo-MIP          OPTIMAL             78.8575ms           
+misc07              SSC-LP              OPTIMAL             4719.84ms           
+misc07              ojAlgo-MIP          OPTIMAL             4741.44ms           
+mod008              SSC-LP              OPTIMAL             90.3857ms           
+mod008              ojAlgo-MIP          OPTIMAL             92.665ms            
+modglob             SSC-LP              OPTIMAL             32893.6ms           
+modglob             ojAlgo-MIP          TIMEOUT             
+neos-1425699        SSC-LP              OPTIMAL             3.33804ms           
+neos-1425699        ojAlgo-MIP          OPTIMAL             1.22521ms           
+neos-1430701        SSC-LP              TIMEOUT             
+neos-1430701        ojAlgo-MIP          TIMEOUT             
+neos-2624317-amur   SSC-LP              TIMEOUT             
+neos-2624317-amur   ojAlgo-MIP          TIMEOUT             
+neos-3610040-iskar  SSC-LP              OPTIMAL             2325.78ms           
+neos-3610040-iskar  ojAlgo-MIP          OPTIMAL             5910.54ms           
+neos-3610051-istra  SSC-LP              TIMEOUT             
+neos-3610051-istra  ojAlgo-MIP          OPTIMAL             14327.7ms           
+neos-3610173-itata  SSC-LP              TIMEOUT             
+neos-3610173-itata  ojAlgo-MIP          OPTIMAL             9131.12ms           
+neos-3611447-jijia  SSC-LP              OPTIMAL             1396.45ms           
+neos-3611447-jijia  ojAlgo-MIP          OPTIMAL             9726.76ms           
+neos-3611689-kaihu  SSC-LP              OPTIMAL             8656.93ms           
+neos-3611689-kaihu  ojAlgo-MIP          OPTIMAL             7052.62ms           
+neos-5192052-neckar SSC-LP              OPTIMAL             7.96733ms           
+neos-5192052-neckar ojAlgo-MIP          OPTIMAL             2.35321ms           
+neos-911880         SSC-LP              TIMEOUT             
+neos-911880         ojAlgo-MIP          TIMEOUT             
+neos-911970         SSC-LP              TIMEOUT             
+neos-911970         ojAlgo-MIP          TIMEOUT             
+neos17              SSC-LP              TIMEOUT             
+neos17              ojAlgo-MIP          TIMEOUT             
+nexp-50-20-1-1      SSC-LP              TIMEOUT             
+nexp-50-20-1-1      ojAlgo-MIP          TIMEOUT             
+noswot              SSC-LP              TIMEOUT             
+noswot              ojAlgo-MIP          TIMEOUT             
+opt1217             SSC-LP              FAILED              
+opt1217             ojAlgo-MIP          TIMEOUT             
+p0201               SSC-LP              OPTIMAL             257.622ms           
+p0201               ojAlgo-MIP          OPTIMAL             83.8733ms           
+p0282               SSC-LP              OPTIMAL             107.041ms           
+p0282               ojAlgo-MIP          OPTIMAL             108.144ms           
+p0291               SSC-LP              OPTIMAL             13.1224ms           
+p0291               ojAlgo-MIP          OPTIMAL             20.2974ms           
+p0548               SSC-LP              OPTIMAL             124.236ms           
+p0548               ojAlgo-MIP          OPTIMAL             2145.68ms           
+pigeon-08           SSC-LP              TIMEOUT             
+pigeon-08           ojAlgo-MIP          OPTIMAL             190412.0ms          
+pp08a               SSC-LP              OPTIMAL             8338.72ms           
+pp08a               ojAlgo-MIP          OPTIMAL             25135.6ms           
+pp08aCUTS           SSC-LP              OPTIMAL             8449.09ms           
+pp08aCUTS           ojAlgo-MIP          OPTIMAL             18392.2ms           
+prod1               SSC-LP              TIMEOUT             
+prod1               ojAlgo-MIP          OPTIMAL             15221.0ms           
+prod2               SSC-LP              TIMEOUT             
+prod2               ojAlgo-MIP          OPTIMAL             81631.8ms           
+r50x360             SSC-LP              TIMEOUT             
+r50x360             ojAlgo-MIP          TIMEOUT             
+ran12x21            SSC-LP              UNSTABLE            
+ran12x21            ojAlgo-MIP          UNSTABLE            
+ran13x13            SSC-LP              OPTIMAL             53106.0ms           
+ran13x13            ojAlgo-MIP          OPTIMAL             48530.8ms           
+ran16x16            SSC-LP              TIMEOUT             
+ran16x16            ojAlgo-MIP          TIMEOUT             
+rgn                 SSC-LP              OPTIMAL             84.6428ms           
+rgn                 ojAlgo-MIP          OPTIMAL             117.103ms           
+rlp1                SSC-LP              FAILED              
+rlp1                ojAlgo-MIP          TIMEOUT             
+rout                SSC-LP              OPTIMAL             83932.9ms           
+rout                ojAlgo-MIP          UNSTABLE            
+set1al              SSC-LP              OPTIMAL             73.5179ms           
+set1al              ojAlgo-MIP          OPTIMAL             22.3087ms           
+set1ch              SSC-LP              TIMEOUT             
+set1ch              ojAlgo-MIP          TIMEOUT             
+set1cl              SSC-LP              OPTIMAL             16.3071ms           
+set1cl              ojAlgo-MIP          OPTIMAL             14.7405ms           
+sp150x300d          SSC-LP              WRONG               
+sp150x300d          ojAlgo-MIP          TIMEOUT             
+supportcase14       SSC-LP              OPTIMAL             47.8561ms           
+supportcase14       ojAlgo-MIP          OPTIMAL             14.0878ms           
+supportcase16       SSC-LP              OPTIMAL             34.7106ms           
+supportcase16       ojAlgo-MIP          OPTIMAL             49.3285ms           
+timtab1             SSC-LP              TIMEOUT             
+timtab1             ojAlgo-MIP          TIMEOUT             
+timtab1CUTS         SSC-LP              OPTIMAL             135901.0ms          
+timtab1CUTS         ojAlgo-MIP          TIMEOUT             
+vpm1                SSC-LP              OPTIMAL             129.144ms           
+vpm1                ojAlgo-MIP          OPTIMAL             28.7669ms           
+vpm2                SSC-LP              OPTIMAL             11006.0ms           
+vpm2                ojAlgo-MIP          OPTIMAL             23691.1ms           
+
+Models Solved
+Solver              Solved / Total      Share               
+============================================================
+SSC-LP              54 / 84             64%                 
+ojAlgo-MIP          59 / 84             70%                 
